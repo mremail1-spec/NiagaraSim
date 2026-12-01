@@ -1,0 +1,49 @@
+{
+ "building": "075b978531",
+ "names": [
+  "Movieland Wax Museum of Stars",
+  "CrunchiCreme Waffle Cones",
+  "Wendy's",
+  "Great Canadian Midway",
+  "Strike Game Zone",
+  "Boston Pizza"
+ ],
+ "file": "075b978531.glb",
+ "size_kb": 2449,
+ "triangles": 2211,
+ "base_m_cgvd2013": 169.53,
+ "lidar_points": 184128,
+ "lidar_density_per_m2": 30.6,
+ "roof_levels_m": [
+  11.1,
+  12.0,
+  12.5,
+  13.0,
+  13.5,
+  13.8,
+  14.0,
+  16.9,
+  17.7,
+  17.9,
+  18.5,
+  19.0,
+  19.5,
+  20.0,
+  20.5
+ ],
+ "parapet_m": 0.87,
+ "rooftop_units": 96,
+ "measured": [
+  "footprint (City 2018)",
+  "roof heights and levels (lidar 2021)",
+  "parapet height (lidar)",
+  "rooftop units: position, size, height (lidar)",
+  "roof colour and rooftop details (orthophoto 2026)",
+  "ground level along every wall (lidar ground points)"
+ ],
+ "inferred": [
+  "wall material: stucco PBR (CC0), tinted; no straight-on photo of these walls in open imagery",
+  "windows, doors, signage: not modelled (no source)",
+  "parapet and unit materials"
+ ]
+}

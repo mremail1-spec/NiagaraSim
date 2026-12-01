@@ -120,7 +120,8 @@ def main():
         model_dir.mkdir(parents=True, exist_ok=True)
         shutil.copy(DATA / "models" / m["file"], model_dir / m["file"])
         out.setdefault(m["building"], {"walls": {}})["model"] = {"src": f"models/{m['file']}", "scale": m.get("scale", 1),
-                                                                 "rotate_deg": m.get("rotate_deg", 0), "offset": m.get("offset_m", [0, 0, 0])}
+                                                                 "rotate_deg": m.get("rotate_deg", 0), "offset": m.get("offset_m", [0, 0, 0]),
+                                                                 **({"base_m": m["base_m"]} if "base_m" in m else {})}
     for sp in json.loads((DATA / "building_specs.json").read_text())["buildings"]:
         if sp["building"] not in buildings:
             skipped.append(f"spec {sp.get('name')}: building {sp['building']} not found")
