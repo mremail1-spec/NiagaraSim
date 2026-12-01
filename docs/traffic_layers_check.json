@@ -36,9 +36,9 @@
    "nfbc_cars_two_way_per_day": 13041,
    "queenston_cars_from_405_count": 7700,
    "model_visitor_vehicles_at_bridges": {
-    "4209": 748,
-    "2154": 5174,
-    "3104": 4660
+    "4209": 744,
+    "2154": 5089,
+    "3104": 4686
    }
   },
   "trucks": {
@@ -47,36 +47,36 @@
   },
   "qew_through_cars": {
    "south_edge_count": 31300,
-   "already_there": 8307,
-   "added": 22993
+   "already_there": 8314,
+   "added": 22986
   }
  },
  "spending_trips_only": {
   "sections_tested": 77,
-  "correlation_all": 0.836,
+  "correlation_all": 0.833,
   "correlation_regional_roads": 0.625,
-  "median_share_explained_regional_pct": 34.8,
-  "correlation_highways": 0.858,
-  "median_share_explained_highways_pct": 34.4,
-  "typical_error_factor": 5.95
+  "median_share_explained_regional_pct": 35.0,
+  "correlation_highways": 0.855,
+  "median_share_explained_highways_pct": 34.5,
+  "typical_error_factor": 5.93
  },
  "with_commuting_and_through_traffic": {
   "sections_tested": 77,
-  "correlation_all": 0.842,
-  "correlation_regional_roads": 0.728,
-  "median_share_explained_regional_pct": 82.9,
-  "correlation_highways": 0.782,
-  "median_share_explained_highways_pct": 76.9,
-  "typical_error_factor": 4.14
+  "correlation_all": 0.841,
+  "correlation_regional_roads": 0.729,
+  "median_share_explained_regional_pct": 82.7,
+  "correlation_highways": 0.78,
+  "median_share_explained_highways_pct": 76.6,
+  "typical_error_factor": 4.12
  },
  "against_2025_regional_counts": {
   "sections_tested": 77,
-  "correlation_all": 0.849,
+  "correlation_all": 0.848,
   "correlation_regional_roads": 0.745,
-  "median_share_explained_regional_pct": 79.2,
-  "correlation_highways": 0.782,
-  "median_share_explained_highways_pct": 76.9,
-  "typical_error_factor": 4.27
+  "median_share_explained_regional_pct": 78.7,
+  "correlation_highways": 0.78,
+  "median_share_explained_highways_pct": 76.6,
+  "typical_error_factor": 4.25
  },
  "sections": [
   {
@@ -84,7 +84,7 @@
    "section": 48610,
    "where": "",
    "counted_aadt_2019": 8050,
-   "simulated_per_day": 127,
+   "simulated_per_day": 129,
    "share_explained_pct": 1.6
   },
   {
@@ -92,39 +92,39 @@
    "section": 49806,
    "where": "",
    "counted_aadt_2019": 18300,
-   "simulated_per_day": 28244,
-   "share_explained_pct": 154.3
+   "simulated_per_day": 28186,
+   "share_explained_pct": 154.0
   },
   {
    "highway": "420",
    "section": 49810,
    "where": "",
    "counted_aadt_2019": 33000,
-   "simulated_per_day": 37417,
-   "share_explained_pct": 113.4
+   "simulated_per_day": 37400,
+   "share_explained_pct": 113.3
   },
   {
    "highway": "420",
    "section": 49803,
    "where": "",
    "counted_aadt_2019": 51100,
-   "simulated_per_day": 24458,
-   "share_explained_pct": 47.9
+   "simulated_per_day": 24170,
+   "share_explained_pct": 47.3
   },
   {
    "highway": "420",
    "section": 49800,
    "where": "",
    "counted_aadt_2019": 44900,
-   "simulated_per_day": 44722,
-   "share_explained_pct": 99.6
+   "simulated_per_day": 44521,
+   "share_explained_pct": 99.2
   },
   {
    "highway": "QEW",
    "section": 10043,
    "where": "",
    "counted_aadt_2019": 70700,
-   "simulated_per_day": 44589,
+   "simulated_per_day": 44647,
    "share_explained_pct": 63.1
   },
   {
@@ -132,31 +132,31 @@
    "section": 10040,
    "where": "",
    "counted_aadt_2019": 74000,
-   "simulated_per_day": 53381,
-   "share_explained_pct": 72.1
+   "simulated_per_day": 53033,
+   "share_explained_pct": 71.7
   },
   {
    "highway": "QEW",
    "section": 10032,
    "where": "",
    "counted_aadt_2019": 47500,
-   "simulated_per_day": 38860,
-   "share_explained_pct": 81.8
+   "simulated_per_day": 38677,
+   "share_explained_pct": 81.4
   },
   {
    "highway": "QEW",
    "section": 10030,
    "where": "",
    "counted_aadt_2019": 34400,
-   "simulated_per_day": 38379,
-   "share_explained_pct": 111.6
+   "simulated_per_day": 38362,
+   "share_explained_pct": 111.5
   },
   {
    "highway": "QEW",
    "section": 10022,
    "where": "",
    "counted_aadt_2019": 22400,
-   "simulated_per_day": 3108,
+   "simulated_per_day": 3113,
    "share_explained_pct": 13.9
   },
   {
@@ -164,7 +164,7 @@
    "section": 610131,
    "where": "REG. RD. 89 (Glendale Ave.) to REG. RD. 101 (Mountain Rd.)",
    "counted_aadt_2019": 9000,
-   "simulated_per_day": 287,
+   "simulated_per_day": 288,
    "share_explained_pct": 3.2
   },
   {
@@ -173,14 +173,14 @@
    "where": "REG. RD. 100 (St. Paul Ave.) to General Brock Parkway Ramp",
    "counted_aadt_2019": 3200,
    "simulated_per_day": 69,
-   "share_explained_pct": 2.1
+   "share_explained_pct": 2.2
   },
   {
    "highway": "RR101",
    "section": 610135,
    "where": "REG. RD. 70 (Taylor Rd.) to REG. RD. 98 (Kalar Rd.)",
    "counted_aadt_2019": 5900,
-   "simulated_per_day": 11586,
+   "simulated_per_day": 11589,
    "share_explained_pct": 196.4
   },
   {
@@ -188,24 +188,24 @@
    "section": 610136,
    "where": "REG. RD. 98 (Montrose Rd.) to Q.E.W.",
    "counted_aadt_2019": 29400,
-   "simulated_per_day": 21210,
-   "share_explained_pct": 72.1
+   "simulated_per_day": 21307,
+   "share_explained_pct": 72.5
   },
   {
    "highway": "RR57",
    "section": 610137,
    "where": "REG. RD. 70 (Thorold Townline Rd.) to Kalar Road",
    "counted_aadt_2019": 19700,
-   "simulated_per_day": 10902,
-   "share_explained_pct": 55.3
+   "simulated_per_day": 10906,
+   "share_explained_pct": 55.4
   },
   {
    "highway": "RR98",
    "section": 610138,
    "where": "King's Hwy 420 to REG. RD. 20 (Lundy's Lane)",
    "counted_aadt_2019": 12400,
-   "simulated_per_day": 21439,
-   "share_explained_pct": 172.9
+   "simulated_per_day": 21342,
+   "share_explained_pct": 172.1
   },
   {
    "highway": "RR70",
@@ -220,56 +220,56 @@
    "section": 610154,
    "where": "REG. RD. 70 (Thorold Townline Rd.) to Kalar Road",
    "counted_aadt_2019": 14600,
-   "simulated_per_day": 4408,
-   "share_explained_pct": 30.2
+   "simulated_per_day": 4449,
+   "share_explained_pct": 30.5
   },
   {
    "highway": "RR98",
    "section": 610156,
    "where": "REG. RD. 20 (Lundy's Lane) to McLeod Road",
    "counted_aadt_2019": 9200,
-   "simulated_per_day": 8535,
-   "share_explained_pct": 92.8
+   "simulated_per_day": 8550,
+   "share_explained_pct": 92.9
   },
   {
    "highway": "RR49",
    "section": 610157,
    "where": "REG. RD. 98 (Montrose Rd.) to Oakwood Drive",
    "counted_aadt_2019": 22600,
-   "simulated_per_day": 16300,
-   "share_explained_pct": 72.1
+   "simulated_per_day": 16335,
+   "share_explained_pct": 72.3
   },
   {
    "highway": "RR63",
    "section": 610158,
    "where": "REG. RD. 70 (Thorold Townline Rd.) to REG. RD. 98 (Montrose Rd.)",
    "counted_aadt_2019": 2300,
-   "simulated_per_day": 684,
-   "share_explained_pct": 29.7
+   "simulated_per_day": 685,
+   "share_explained_pct": 29.8
   },
   {
    "highway": "RR98",
    "section": 610164,
    "where": "REG. RD. 63 (Chippawa Creek Rd.) to REG. RD. 47 (Lyons Creek Rd.)",
    "counted_aadt_2019": 6400,
-   "simulated_per_day": 1864,
-   "share_explained_pct": 29.1
+   "simulated_per_day": 1889,
+   "share_explained_pct": 29.5
   },
   {
    "highway": "RR47",
    "section": 610167,
    "where": "REG. RD. 98 (Montrose Rd.) to REG. RD. 102 (Stanley Ave.)",
    "counted_aadt_2019": 9000,
-   "simulated_per_day": 18733,
-   "share_explained_pct": 208.1
+   "simulated_per_day": 18744,
+   "share_explained_pct": 208.3
   },
   {
    "highway": "RR116",
    "section": 610168,
    "where": "REG. RD. 47 (Lyons Creek Rd.) to Weinbrenner Road",
    "counted_aadt_2019": 4800,
-   "simulated_per_day": 3221,
-   "share_explained_pct": 67.1
+   "simulated_per_day": 3249,
+   "share_explained_pct": 67.7
   },
   {
    "highway": "RR116",
@@ -284,15 +284,15 @@
    "section": 610177,
    "where": "REG. RD. 27 (Schisler Rd.) to REG. RD. 25 (Netherby Rd.)",
    "counted_aadt_2019": 4100,
-   "simulated_per_day": 388,
-   "share_explained_pct": 9.5
+   "simulated_per_day": 399,
+   "share_explained_pct": 9.7
   },
   {
    "highway": "RR27",
    "section": 610179,
    "where": "REG. RD. 84 (Moyer Rd.) to REG. RD. 98 (Montrose Rd.)",
    "counted_aadt_2019": 7100,
-   "simulated_per_day": 340,
+   "simulated_per_day": 341,
    "share_explained_pct": 4.8
   },
   {
@@ -300,7 +300,7 @@
    "section": 610187,
    "where": "REG. RD. 525 (Townline Tunnel Rd.) to REG. RD. 98 (Montrose Rd.)",
    "counted_aadt_2019": 6900,
-   "simulated_per_day": 70,
+   "simulated_per_day": 71,
    "share_explained_pct": 1.0
   },
   {
@@ -308,23 +308,23 @@
    "section": 610273,
    "where": "Q.E.W. (int. # 101QEN) to Dorchester Road",
    "counted_aadt_2019": 12700,
-   "simulated_per_day": 6670,
-   "share_explained_pct": 52.5
+   "simulated_per_day": 6699,
+   "share_explained_pct": 52.7
   },
   {
    "highway": "RR101",
    "section": 610274,
    "where": "Dorchester Road to REG. RD. 100 (St. Paul Ave.)",
    "counted_aadt_2019": 10300,
-   "simulated_per_day": 4823,
-   "share_explained_pct": 46.8
+   "simulated_per_day": 4845,
+   "share_explained_pct": 47.0
   },
   {
    "highway": "RR100",
    "section": 610275,
    "where": "REG. RD. 61 (Niagara Townline Rd.) to REG. RD. 101 (Mountain Rd.)",
    "counted_aadt_2019": 10800,
-   "simulated_per_day": 712,
+   "simulated_per_day": 713,
    "share_explained_pct": 6.6
   },
   {
@@ -332,23 +332,23 @@
    "section": 610276,
    "where": "REG. RD. 100 (St. Paul Ave.) to REG. RD. 101 (Portage Rd.)",
    "counted_aadt_2019": 2700,
-   "simulated_per_day": 3276,
-   "share_explained_pct": 121.3
+   "simulated_per_day": 3280,
+   "share_explained_pct": 121.5
   },
   {
    "highway": "RR101",
    "section": 610277,
    "where": "REG. RD. 101 (Mountain Rd.) to REG. RD. 102 (Stanley Ave.)",
    "counted_aadt_2019": 3400,
-   "simulated_per_day": 2817,
-   "share_explained_pct": 82.9
+   "simulated_per_day": 2813,
+   "share_explained_pct": 82.7
   },
   {
    "highway": "RR102",
    "section": 610278,
    "where": "REG. RD. 61 (Niagara Townline Rd.) to REG. RD. 101 (Portage Rd.)",
    "counted_aadt_2019": 8200,
-   "simulated_per_day": 844,
+   "simulated_per_day": 843,
    "share_explained_pct": 10.3
   },
   {
@@ -356,15 +356,15 @@
    "section": 610282,
    "where": "Church's Lane to REG. RD. 57 (Thorold Stone Rd.)",
    "counted_aadt_2019": 5600,
-   "simulated_per_day": 14596,
-   "share_explained_pct": 260.6
+   "simulated_per_day": 14555,
+   "share_explained_pct": 259.9
   },
   {
    "highway": "RR57",
    "section": 610283,
    "where": "Q.E.W. to Dorchester Road",
    "counted_aadt_2019": 31300,
-   "simulated_per_day": 26564,
+   "simulated_per_day": 26585,
    "share_explained_pct": 84.9
   },
   {
@@ -372,151 +372,151 @@
    "section": 610284,
    "where": "Dorchester Road to Drummond Road",
    "counted_aadt_2019": 20400,
-   "simulated_per_day": 28888,
-   "share_explained_pct": 141.6
+   "simulated_per_day": 28757,
+   "share_explained_pct": 141.0
   },
   {
    "highway": "RR57",
    "section": 610287,
    "where": "Drummond Road to REG. RD. 102 (Stanley Ave.)",
    "counted_aadt_2019": 17500,
-   "simulated_per_day": 16784,
-   "share_explained_pct": 95.9
+   "simulated_per_day": 16673,
+   "share_explained_pct": 95.3
   },
   {
    "highway": "RR102",
    "section": 610288,
    "where": "REG. RD. 57 (Thorold Stone Rd.) to REG. RD. 43 (Bridge St.)",
    "counted_aadt_2019": 13700,
-   "simulated_per_day": 11645,
-   "share_explained_pct": 85.0
+   "simulated_per_day": 11564,
+   "share_explained_pct": 84.4
   },
   {
    "highway": "RR43",
    "section": 610289,
    "where": "REG. RD. 102 (Stanley Ave.) to Victoria Avenue",
    "counted_aadt_2019": 8800,
-   "simulated_per_day": 10544,
-   "share_explained_pct": 119.8
+   "simulated_per_day": 10463,
+   "share_explained_pct": 118.9
   },
   {
    "highway": "RR43",
    "section": 610292,
    "where": "Victoria Avenue to River Road",
    "counted_aadt_2019": 2300,
-   "simulated_per_day": 2318,
-   "share_explained_pct": 100.8
+   "simulated_per_day": 2300,
+   "share_explained_pct": 100.0
   },
   {
    "highway": "RR102",
    "section": 610304,
    "where": "Morrison Street to REG. RD. 420 (Falls Ave.)",
    "counted_aadt_2019": 16300,
-   "simulated_per_day": 19261,
-   "share_explained_pct": 118.2
+   "simulated_per_day": 19155,
+   "share_explained_pct": 117.5
   },
   {
    "highway": "RR102",
    "section": 610305,
    "where": "REG. RD. 43 (Bridge St.) to Morrison Street",
    "counted_aadt_2019": 10900,
-   "simulated_per_day": 16959,
-   "share_explained_pct": 155.6
+   "simulated_per_day": 16843,
+   "share_explained_pct": 154.5
   },
   {
    "highway": "RR20",
    "section": 610306,
    "where": "REG. RD. 98 (Montrose Rd.) to Dorchester Road",
    "counted_aadt_2019": 23000,
-   "simulated_per_day": 12148,
-   "share_explained_pct": 52.8
+   "simulated_per_day": 12256,
+   "share_explained_pct": 53.3
   },
   {
    "highway": "RR20",
    "section": 610310,
    "where": "Dorchester Road to Drummond Road",
    "counted_aadt_2019": 22300,
-   "simulated_per_day": 20832,
-   "share_explained_pct": 93.4
+   "simulated_per_day": 21172,
+   "share_explained_pct": 94.9
   },
   {
    "highway": "RR20",
    "section": 610312,
    "where": "Drummond Road to Main Street",
    "counted_aadt_2019": 18000,
-   "simulated_per_day": 27080,
-   "share_explained_pct": 150.4
+   "simulated_per_day": 27242,
+   "share_explained_pct": 151.3
   },
   {
    "highway": "RR20",
    "section": 610313,
    "where": "Main Street to REG. RD. 102 (Stanley Ave.)",
    "counted_aadt_2019": 12700,
-   "simulated_per_day": 15649,
-   "share_explained_pct": 123.2
+   "simulated_per_day": 15765,
+   "share_explained_pct": 124.1
   },
   {
    "highway": "RR102",
    "section": 610314,
    "where": "REG. RD. 420 (Falls Ave.) to REG. RD. 20 (Ferry St.)",
    "counted_aadt_2019": 20500,
-   "simulated_per_day": 25260,
-   "share_explained_pct": 123.2
+   "simulated_per_day": 25165,
+   "share_explained_pct": 122.8
   },
   {
    "highway": "RR102",
    "section": 610318,
    "where": "REG. RD. 20 (Ferry St.) to Robinson Street",
    "counted_aadt_2019": 18900,
-   "simulated_per_day": 14565,
-   "share_explained_pct": 77.1
+   "simulated_per_day": 14477,
+   "share_explained_pct": 76.6
   },
   {
    "highway": "RR102",
    "section": 610319,
    "where": "Murray Street to Dunn Street",
    "counted_aadt_2019": 11400,
-   "simulated_per_day": 14553,
-   "share_explained_pct": 127.7
+   "simulated_per_day": 14532,
+   "share_explained_pct": 127.5
   },
   {
    "highway": "RR49",
    "section": 610324,
    "where": "Oakwood Drive to Dorchester Road",
    "counted_aadt_2019": 26800,
-   "simulated_per_day": 16628,
-   "share_explained_pct": 62.0
+   "simulated_per_day": 16674,
+   "share_explained_pct": 62.2
   },
   {
    "highway": "RR49",
    "section": 610325,
    "where": "Dorchester Road to Drummond Road",
    "counted_aadt_2019": 18600,
-   "simulated_per_day": 19347,
-   "share_explained_pct": 104.0
+   "simulated_per_day": 19408,
+   "share_explained_pct": 104.3
   },
   {
    "highway": "RR49",
    "section": 610326,
    "where": "Drummond Road to REG. RD. 102 (Stanley Ave.)",
    "counted_aadt_2019": 13900,
-   "simulated_per_day": 13112,
-   "share_explained_pct": 94.3
+   "simulated_per_day": 13162,
+   "share_explained_pct": 94.7
   },
   {
    "highway": "RR102",
    "section": 610327,
    "where": "Dunn Street to REG. RD. 49 (Marineland Pkwy.)",
    "counted_aadt_2019": 8500,
-   "simulated_per_day": 9177,
-   "share_explained_pct": 108.0
+   "simulated_per_day": 9121,
+   "share_explained_pct": 107.3
   },
   {
    "highway": "RR102",
    "section": 610478,
    "where": "REG. RD. 49 (Marineland Pkwy.) to Chippawa Parkway",
    "counted_aadt_2019": 4300,
-   "simulated_per_day": 7845,
+   "simulated_per_day": 7844,
    "share_explained_pct": 182.4
   },
   {
@@ -524,23 +524,23 @@
    "section": 610503,
    "where": "REG. RD. 98 (Kalar Rd.) to Q.E.W. (int. # 101QEN)",
    "counted_aadt_2019": 12100,
-   "simulated_per_day": 26182,
-   "share_explained_pct": 216.4
+   "simulated_per_day": 26200,
+   "share_explained_pct": 216.5
   },
   {
    "highway": "RR98",
    "section": 610504,
    "where": "Cardinal Drive to REG. RD. 57 (Thorold Stone Rd.)",
    "counted_aadt_2019": 3300,
-   "simulated_per_day": 6690,
-   "share_explained_pct": 202.7
+   "simulated_per_day": 6828,
+   "share_explained_pct": 206.9
   },
   {
    "highway": "RR98",
    "section": 610506,
    "where": "REG. RD. 47 (Lyons Creek Rd.) to REG. RD. 27 (Schisler Rd.)",
    "counted_aadt_2019": 9900,
-   "simulated_per_day": 1134,
+   "simulated_per_day": 1142,
    "share_explained_pct": 11.5
   },
   {
@@ -548,31 +548,31 @@
    "section": 610534,
    "where": "REG. RD. 101 (Portage Rd.) to Church's Lane",
    "counted_aadt_2019": 8300,
-   "simulated_per_day": 4813,
-   "share_explained_pct": 58.0
+   "simulated_per_day": 4802,
+   "share_explained_pct": 57.9
   },
   {
    "highway": "RR98",
    "section": 610557,
    "where": "REG. RD. 57 (Thorold Stone Rd.) to Morrison Street (int. # 098MRR)",
    "counted_aadt_2019": 15400,
-   "simulated_per_day": 7584,
-   "share_explained_pct": 49.2
+   "simulated_per_day": 7559,
+   "share_explained_pct": 49.1
   },
   {
    "highway": "RR98",
    "section": 610579,
    "where": "Canadian Drive to REG. RD. 63 (Chippawa Creek Rd.)",
    "counted_aadt_2019": 6700,
-   "simulated_per_day": 3961,
-   "share_explained_pct": 59.1
+   "simulated_per_day": 4008,
+   "share_explained_pct": 59.8
   },
   {
    "highway": "RR102",
    "section": 610584,
    "where": "Chippawa Parkway to REG. RD. 47 (Lyons Creek Rd.)",
    "counted_aadt_2019": 5100,
-   "simulated_per_day": 5349,
+   "simulated_per_day": 5348,
    "share_explained_pct": 104.9
   },
   {
@@ -580,7 +580,7 @@
    "section": 610589,
    "where": "General Brock Parkway Ramp to REG. RD. 102 (Stanley Ave.)",
    "counted_aadt_2019": 5100,
-   "simulated_per_day": 54,
+   "simulated_per_day": 55,
    "share_explained_pct": 1.1
   },
   {
@@ -588,64 +588,64 @@
    "section": 610590,
    "where": "Kalar Road to REG. RD. 98 (Montrose Rd.)",
    "counted_aadt_2019": 22700,
-   "simulated_per_day": 12878,
-   "share_explained_pct": 56.7
+   "simulated_per_day": 12886,
+   "share_explained_pct": 56.8
   },
   {
    "highway": "RR20",
    "section": 610591,
    "where": "Kalar Road to REG. RD. 98 (Montrose Rd.)",
    "counted_aadt_2019": 23400,
-   "simulated_per_day": 24653,
-   "share_explained_pct": 105.4
+   "simulated_per_day": 24716,
+   "share_explained_pct": 105.6
   },
   {
    "highway": "RR47",
    "section": 610592,
    "where": "REG. RD. 102 (Stanley Ave.) to REG. RD. 116 (Sodom Rd.)",
    "counted_aadt_2019": 5800,
-   "simulated_per_day": 4498,
-   "share_explained_pct": 77.6
+   "simulated_per_day": 4512,
+   "share_explained_pct": 77.8
   },
   {
    "highway": "RR116",
    "section": 610593,
    "where": "Weinbrenner Road to Q.E.W. (int. # 116QEW)",
    "counted_aadt_2019": 2900,
-   "simulated_per_day": 1203,
-   "share_explained_pct": 41.5
+   "simulated_per_day": 1210,
+   "share_explained_pct": 41.7
   },
   {
    "highway": "RR102",
    "section": 610599,
    "where": "Robinson Street to Murray Street",
    "counted_aadt_2019": 15000,
-   "simulated_per_day": 14845,
-   "share_explained_pct": 99.0
+   "simulated_per_day": 14821,
+   "share_explained_pct": 98.8
   },
   {
    "highway": "RR49",
    "section": 610701,
    "where": "REG. RD. 102 (Stanley Ave. N.) to REG. RD. 102 (Stanley Ave. S.)",
    "counted_aadt_2019": 11600,
-   "simulated_per_day": 7549,
-   "share_explained_pct": 65.1
+   "simulated_per_day": 7578,
+   "share_explained_pct": 65.3
   },
   {
    "highway": "RR98",
    "section": 610703,
    "where": "McLeod Road to REG. RD. 98 (Niagara Sq. Dr.)",
    "counted_aadt_2019": 4800,
-   "simulated_per_day": 7015,
-   "share_explained_pct": 146.2
+   "simulated_per_day": 7136,
+   "share_explained_pct": 148.7
   },
   {
    "highway": "RR98",
    "section": 610704,
    "where": "REG. RD. 98 (Niagara Square Dr.) to Canadian Drive",
    "counted_aadt_2019": 5400,
-   "simulated_per_day": 7593,
-   "share_explained_pct": 140.6
+   "simulated_per_day": 7792,
+   "share_explained_pct": 144.3
   },
   {
    "highway": "RR70",
@@ -653,22 +653,22 @@
    "where": "Thorold Townline Road to REG. RD. 57 (Thorold Stone Rd.)",
    "counted_aadt_2019": 8100,
    "simulated_per_day": 3916,
-   "share_explained_pct": 48.4
+   "share_explained_pct": 48.3
   },
   {
    "highway": "RR98",
    "section": 619948,
    "where": "Morrison Street (int. # 098MRR) to King's Hwy 420",
    "counted_aadt_2019": 13200,
-   "simulated_per_day": 13975,
-   "share_explained_pct": 105.9
+   "simulated_per_day": 13890,
+   "share_explained_pct": 105.2
   },
   {
    "highway": "RR98",
    "section": 619949,
    "where": "REG. RD. 98 (Kalar Rd.) to Cardinal Drive",
    "counted_aadt_2019": 5400,
-   "simulated_per_day": 1192,
+   "simulated_per_day": 1193,
    "share_explained_pct": 22.1
   },
   {
@@ -684,16 +684,16 @@
    "section": 699329,
    "where": "Victoria Avenue to Casino Niagara (IPS)",
    "counted_aadt_2019": 4600,
-   "simulated_per_day": 7681,
-   "share_explained_pct": 167.0
+   "simulated_per_day": 7810,
+   "share_explained_pct": 169.8
   },
   {
    "highway": "RR420",
    "section": 699331,
    "where": "REG. RD 102 (Stanley Ave.) to Victoria Ave. (Ramps)",
    "counted_aadt_2019": 8500,
-   "simulated_per_day": 17204,
-   "share_explained_pct": 202.4
+   "simulated_per_day": 17236,
+   "share_explained_pct": 202.8
   }
  ],
  "route_spreading_tried": {

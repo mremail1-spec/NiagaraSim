@@ -128,7 +128,7 @@ def main() -> dict:
                          "tourist_share_model": round(tour.get(i, 0) / max(res.get(i, 0) + tour.get(i, 0), 1), 2)})
     miss.sort(key=lambda x: -abs(math.log(x["reviews_vs_model"])))
     rr = [(rated[i][1], math.log(b["format_weight"][i] / start[i])) for i in rated if b["format_weight"][i] != start[i]]
-    doc = {"_meta": {"what": __doc__.strip().split("\n\n")[0], "source": "Google Places ratings and review counts (data/google_places.json, 2026-11)",
+    doc = {"_meta": {"what": __doc__.strip().split("\n\n")[0], "source": "Google Places ratings and review counts (data/google_places.json, 2026-11 and 2026-12)",
                      "rated_businesses_used": len(rated), "rounds": ROUNDS},
            "by_kind_by_round": hist,
            "rating_vs_pull_change_corr": round(float(np.corrcoef(*zip(*rr))[0, 1]), 3) if len(rr) > 5 else None,
@@ -137,8 +137,27 @@ def main() -> dict:
     CITY.write_text(json.dumps(city, separators=(",", ":")))
     from .default_scenario import fit_brands
     fit_brands(city, beta, rounds=4)                   # chains back on their published sales
+    fit_operators(city, beta)                          # and the public operators on their published revenue
     CITY.write_text(json.dumps(city, separators=(",", ":")))
     return doc
+
+
+def fit_operators(city: dict, beta: float, rounds: int = 3) -> None:
+    """Niagara Parks and the casinos publish their revenue (annual report, hosting fee), like the chains: popularity
+    may shift pull between their own places, but each operator's total is put back on its published figure."""
+    b, t = city["businesses"], city.get("operator_targets") or {}
+    targets = {1: t.get("niagara_parks"), 2: t.get("casino")}
+    for _ in range(rounds):
+        res, tour = year(city, beta)
+        for op, target in targets.items():
+            ids = [i for i, o in enumerate(b["operator"]) if o == op]
+            got = sum(res.get(i, 0) + tour.get(i, 0) for i in ids)
+            if not target or not got:
+                continue
+            f = (target / got) ** 1.2                  # pull to revenue is a little less than proportional
+            for i in ids:
+                b["format_weight"][i] *= f
+            print(f"operator {op}: ${got / 1e6:.1f}M against ${target / 1e6:.1f}M, pull x{f:.3f}", flush=True)
 
 
 if __name__ == "__main__":
