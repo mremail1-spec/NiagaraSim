@@ -119,7 +119,11 @@ def main():
             continue
         model_dir.mkdir(parents=True, exist_ok=True)
         shutil.copy(DATA / "models" / m["file"], model_dir / m["file"])
-        out.setdefault(m["building"], {"walls": {}})["model"] = {"src": f"models/{m['file']}", "scale": m.get("scale", 1),
+        # the published page cannot serve .glb files: a .json copy carries the same bytes as base64
+        if m["file"].endswith(".glb"):
+            import base64
+            (model_dir / (m["file"] + ".json")).write_text(json.dumps({"glb_base64": base64.b64encode((DATA / "models" / m["file"]).read_bytes()).decode()}))
+        out.setdefault(m["building"], {"walls": {}})["model"] = {"src": f"models/{m['file']}" + (".json" if m["file"].endswith(".glb") else ""), "scale": m.get("scale", 1),
                                                                  "rotate_deg": m.get("rotate_deg", 0), "offset": m.get("offset_m", [0, 0, 0]),
                                                                  **({"base_m": m["base_m"]} if "base_m" in m else {})}
     for sp in json.loads((DATA / "building_specs.json").read_text())["buildings"]:

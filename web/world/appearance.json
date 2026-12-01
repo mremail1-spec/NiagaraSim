@@ -158,7 +158,7 @@
   "075b978531": {
    "walls": {},
    "model": {
-    "src": "models/075b978531.glb",
+    "src": "models/075b978531.glb.json",
     "scale": 1,
     "rotate_deg": 0,
     "offset": [
