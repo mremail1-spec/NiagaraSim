@@ -26,7 +26,7 @@ TILE = 1600.0
 RES = 1.0
 
 
-def tile_image(ix: int, iz: int, to_utm, boundary) -> np.ndarray | None:
+def tile_image(ix: int, iz: int, to_utm, boundary, footprints) -> np.ndarray | None:
     from scipy import ndimage
     from shapely import contains_xy
     from nfprep.world3d import LAT0, LON0
@@ -53,9 +53,22 @@ def tile_image(ix: int, iz: int, to_utm, boundary) -> np.ndarray | None:
         dtm = Grid(read_dem("dtm", e0, n0, e1, n1), e0, n1, 1.0)
         hgt = (dsm.at(E, N) - dtm.at(E, N)).reshape(n, n)
         r, g, b = (col[:, k].reshape(n, n) for k in range(3))
-        tall = np.nan_to_num(hgt) > 2.5
-        tall &= ~((2 * g - r - b) > 12)
-        tall = ndimage.binary_dilation(tall, iterations=1)
+        hgt = np.nan_to_num(hgt)
+        # only buildings lean: the City's outlines, plus the strip a tall building's walls cover in the photo;
+        # trees stay as photographed (bare in spring, the ground shows through)
+        from rasterio import features
+        from rasterio.transform import from_origin
+        from shapely.geometry import box
+        tb = box(ix * TILE - 200, -(iz * TILE + TILE) - 200, ix * TILE + TILE + 200, -iz * TILE + 200)
+        polys = [footprints.geometries[i] for i in footprints.query(tb)]
+        fp = np.zeros((n, n), bool)
+        if polys:
+            fp = features.rasterize([(q, 1) for q in polys], out_shape=(n, n), transform=from_origin(ix * TILE, -iz * TILE, RES, RES)).astype(bool)
+        dist = ndimage.distance_transform_edt(~fp) * RES
+        # houses barely lean; only buildings over 12 m get a strip, a third of their height wide
+        hb = np.where(fp & (hgt > 12), hgt, 0.0)
+        lean = 0.33 * ndimage.maximum_filter(hb, size=81)
+        tall = ndimage.binary_dilation(fp, iterations=1) | ((hgt > 2.5) & (dist <= lean))
         if tall.any() and (~tall).any():
             # a soft fill from the ground around (wider blurs for wider gaps), not the nearest pixel's hard shards
             img = col.reshape(n, n, 3)
@@ -94,13 +107,26 @@ def main(only=None):
     tiles = [tuple(map(int, k.split(","))) for k in idx["tiles"]]
     if only:
         tiles = [t for t in tiles if f"{t[0]}_{t[1]}" in only]
+    from shapely.geometry import Polygon
+    from shapely.strtree import STRtree
+    polys = []
+    for b in json.loads((ROOT / "web" / "world" / "world.json").read_text())["buildings"]:
+        r, X, Y, pts = b["r"], 0, 0, []
+        for i in range(0, len(r), 2):
+            X += r[i]; Y += r[i + 1]
+            pts.append((X / 10, Y / 10))                          # game x east, y north
+        if len(pts) >= 3:
+            q = Polygon(pts).buffer(0)
+            if not q.is_empty:
+                polys.append(q)
+    footprints = STRtree(polys)
     OUT.mkdir(parents=True, exist_ok=True)
     t0, done, total = time.time(), [], 0
     for i, (ix, iz) in enumerate(tiles):
         f = OUT / f"{ix}_{iz}.webp"
         if f.exists() and not only:
             done.append(f"{ix}_{iz}"); continue
-        img = tile_image(ix, iz, to_utm, boundary)
+        img = tile_image(ix, iz, to_utm, boundary, footprints)
         if img is None:
             continue
         Image.fromarray(img, "RGBA").save(f, "WEBP", quality=72, method=4)

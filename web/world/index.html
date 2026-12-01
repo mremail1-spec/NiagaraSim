@@ -268,8 +268,11 @@ function groundMaterial(far, photo) {
         {
           // the real ground from the orthophoto; up close, grass texture where it is green, paving where it is not
           vec4 ph = texture2D(gPhoto, vec2((vWPos.x - gBox.x) / gBox.z, 1.0 - (vWPos.z - gBox.y) / gBox.z));
+          // the aerial photo is hazy: a little more saturation and contrast (display only, same colours in order)
+          float lum = dot(ph.rgb, vec3(0.2126, 0.7152, 0.0722));
+          ph.rgb = max(mix(vec3(lum), ph.rgb, 1.45) * 1.05 - 0.012, 0.0);
           float sum = ph.r + ph.g + ph.b;
-          gGreen = smoothstep(0.02, 0.10, (2.0 * ph.g - ph.r - ph.b) / max(sum, 0.03));
+          gGreen = smoothstep(0.0, 0.07, (2.0 * ph.g - ph.r - ph.b) / max(sum, 0.03));
           vec3 pt = texture2D(gPave, vWPos.xz / 4.0).rgb / max(gPaveAvg, vec3(0.05));
           float nd = 1.0 - smoothstep(25.0, 140.0, distance(vWPos, cameraPosition));
           vec3 det = mix(vec3(1.0), mix(mix(pt, vec3(1.0), 0.35), mix(gt, gt2, 0.4), gGreen), nd);
