@@ -114,6 +114,7 @@ button.primary { background: var(--sign); border-color: #fff; color: #fff; }
   <div class="plate">
     <h1><span>Walk Niagara Falls</span></h1>
     <p>The City's 42,000 building outlines, real streets, sidewalks, the river and 31,000 inventoried trees, with the City's street lights, signs and hydrants, and the poles, benches, trash cans and traffic signs Mapillary's street photos found (Mapillary contributors, CC BY-SA 4.0). Cars and people appear in the numbers the simulation predicts for each street. Walk up to a building to see its businesses and their model sales.</p>
+    <p>Roofs and building heights are measured from the 2021 lidar survey (Natural Resources Canada HRDEM, Open Government Licence - Canada); roof and ground colours come from the City of Niagara Falls 2026 aerial photo (government data). House roofs are fitted to standard hip, gable or flat shapes; wall materials and windows are inferred unless a photo shows them.</p>
     <dl>
       <dt>W A S D</dt><dd>Walk (arrow keys work too)</dd>
       <dt>Mouse</dt><dd>Click the view, then move the mouse to look. Wheel zooms</dd>
@@ -226,20 +227,29 @@ float nhash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32
 float vnoise(vec2 p) { vec2 i = floor(p), f = fract(p); vec2 u = f * f * (3.0 - 2.0 * f);
   return mix(mix(nhash(i), nhash(i + vec2(1, 0)), u.x), mix(nhash(i + vec2(0, 1)), nhash(i + vec2(1, 1)), u.x), u.y); }
 float fbm(vec2 p) { float v = 0.0, a = 0.5; for (int k = 0; k < 4; k++) { v += a * vnoise(p); p *= 2.03; a *= 0.5; } return v; }`;
-function groundMaterial(far) {
+// photo: { tex, x0, z0, size } - the City's 2026 orthophoto under this tile (ground/<tile>.webp); its colour is the
+// ground's colour, with grass or paving texture added up close by how green each pixel is
+function groundMaterial(far, photo) {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 });
+  m.customProgramCacheKey = () => "ground:" + (far ? 1 : 0) + ":" + (photo ? 1 : 0);
   if (far) Object.assign(m, { polygonOffset: true, polygonOffsetFactor: 4, polygonOffsetUnits: 8 });
   m.onBeforeCompile = (sh) => {
     sh.uniforms.uTime = U.time; sh.uniforms.uPlayer = U.player; sh.uniforms.uNear = { value: far ? 700.0 : 0.0 };
     const G = pbr("grass"), Rk = pbr("rock");
     Object.assign(sh.uniforms, { gGrass: { value: G.diff }, gGrassN: { value: G.nor }, gGrassAvg: G.avg, gRock: { value: Rk.diff }, gRockN: { value: Rk.nor }, gRockAvg: Rk.avg });
+    if (photo) {
+      const A = pbr("asphalt");
+      Object.assign(sh.uniforms, { gPhoto: { value: photo.tex }, gBox: { value: new THREE.Vector3(photo.x0, photo.z0, photo.size) }, gPave: { value: A.diff }, gPaveAvg: A.avg });
+      sh.fragmentShader = "#define GPHOTO\n" + sh.fragmentShader;
+    }
     sh.vertexShader = sh.vertexShader
       .replace("#include <common>", "#include <common>\nuniform vec3 uPlayer; uniform float uNear; attribute float aKind; varying float vKind; varying vec3 vWPos; varying vec3 vWN;")
       .replace("#include <begin_vertex>", "#include <begin_vertex>\nvKind = aKind; vWPos = (modelMatrix * vec4(position, 1.0)).xyz; vWN = normal;" +
         (far ? "\n{ float dn = distance(vWPos.xz, uPlayer.xz); transformed.y -= 3.0 * (1.0 - smoothstep(uNear, uNear + 250.0, dn)); vWPos.y = transformed.y; }" : ""));
     sh.fragmentShader = sh.fragmentShader
-      .replace("#include <common>", "#include <common>\nuniform float uTime; uniform vec3 uPlayer; uniform float uNear; varying float vKind; varying vec3 vWPos; varying vec3 vWN; float gWater; float gFall; float gRockW; vec3 gTri;" +
-        " uniform sampler2D gGrass, gGrassN, gRock, gRockN; uniform vec3 gGrassAvg, gRockAvg;" + NOISE_GLSL + PERTURB_GLSL)
+      .replace("#include <common>", "#include <common>\nuniform float uTime; uniform vec3 uPlayer; uniform float uNear; varying float vKind; varying vec3 vWPos; varying vec3 vWN; float gWater; float gFall; float gRockW; vec3 gTri; float gGreen = 1.0;" +
+        " uniform sampler2D gGrass, gGrassN, gRock, gRockN; uniform vec3 gGrassAvg, gRockAvg;" +
+        "\n#ifdef GPHOTO\nuniform sampler2D gPhoto, gPave; uniform vec3 gBox, gPaveAvg;\n#endif\n" + NOISE_GLSL + PERTURB_GLSL)
       .replace("#include <clipping_planes_fragment>", `#include <clipping_planes_fragment>
 `)
       .replace("#include <color_fragment>", `#include <color_fragment>
@@ -254,6 +264,19 @@ function groundMaterial(far) {
         vec3 gt2 = texture2D(gGrass, vWPos.xz / 11.0).rgb / max(gGrassAvg, vec3(0.05));
         vec3 land = diffuseColor.rgb * mix(gt, gt2, 0.4) * (0.82 + 0.36 * n1) * (0.95 + 0.1 * n3);
         land = mix(land, land * vec3(1.08, 1.02, 0.8), smoothstep(0.55, 0.8, fbm(vWPos.xz * 0.012)));    // drier patches
+        #ifdef GPHOTO
+        {
+          // the real ground from the orthophoto; up close, grass texture where it is green, paving where it is not
+          vec4 ph = texture2D(gPhoto, vec2((vWPos.x - gBox.x) / gBox.z, 1.0 - (vWPos.z - gBox.y) / gBox.z));
+          float sum = ph.r + ph.g + ph.b;
+          gGreen = smoothstep(0.02, 0.10, (2.0 * ph.g - ph.r - ph.b) / max(sum, 0.03));
+          vec3 pt = texture2D(gPave, vWPos.xz / 4.0).rgb / max(gPaveAvg, vec3(0.05));
+          float nd = 1.0 - smoothstep(25.0, 140.0, distance(vWPos, cameraPosition));
+          vec3 det = mix(vec3(1.0), mix(mix(pt, vec3(1.0), 0.35), mix(gt, gt2, 0.4), gGreen), nd);
+          land = mix(land, ph.rgb * det * (0.96 + 0.08 * n3), ph.a);
+          gGreen = mix(1.0, gGreen, ph.a);
+        }
+        #endif
         float strata = fbm(vec2((vWPos.x + vWPos.z) * 0.08, vWPos.y * 0.9));
         // cliff rock: the rock texture projected from three sides, weighted by which way the slope faces
         gTri = pow(abs(wn), vec3(4.0)); gTri /= (gTri.x + gTri.y + gTri.z);
@@ -273,7 +296,7 @@ function groundMaterial(far) {
           float nd = 1.0 - smoothstep(30.0, 160.0, distance(vWPos, cameraPosition));
           if (nd > 0.0) {
             vec2 guv = vWPos.xz / 3.0;
-            vec3 gm = texture2D(gGrassN, guv).xyz * 2.0 - 1.0; gm.xy *= 0.9 * nd * (1.0 - gRockW);
+            vec3 gm = texture2D(gGrassN, guv).xyz * 2.0 - 1.0; gm.xy *= 0.9 * nd * (1.0 - gRockW) * gGreen;
             normal = pbrPerturb(normal, -vViewPosition, guv, gm);
           }
         }
@@ -1347,12 +1370,25 @@ const crownGeo = cardCrown(34, false);
 const coneGeo = cardCrown(30, true);
 
 
+// the orthophoto ground, per tile (ground/index.json lists the tiles that have one)
+let GPHOTO = null; const GMAT = new Map();
+function groundFor(kx, kz) {
+  const ix = Math.floor(kx * CHUNK / TILE), iz = Math.floor(kz * CHUNK / TILE), k = ix + "_" + iz;
+  if (!GPHOTO || !GPHOTO.has(k)) return M.terrain;
+  let m = GMAT.get(k);
+  if (!m) {
+    const tex = new THREE.TextureLoader().load(`ground/${k}.webp`);
+    tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    GMAT.set(k, m = groundMaterial(false, { tex, x0: ix * TILE, z0: iz * TILE, size: TILE }));
+  }
+  return m;
+}
 function buildChunk(k, kx, kz) {
   const L = chunkLists.get(k); const group = new THREE.Group();
   {
     // this chunk's ground: 2.5 m on steep ground, else 10 m, rows running north so triangles face up
-    const fm = fineMesh(kx, kz, M.terrain);
-    if (fm) group.add(fm); else group.add(chunkGround(kx, kz, M.terrain));
+    const gm = groundFor(kx, kz), fm = fineMesh(kx, kz, gm);
+    if (fm) group.add(fm); else group.add(chunkGround(kx, kz, gm));
   }
   if (L) {
     buildingMeshes(L.b, group);
@@ -2236,6 +2272,7 @@ async function boot() {
   // the index: what is seen from far away; the city itself streams in by tile around you
   const res = await getFile("index.json");
   IDX = await res.json(); origin = IDX._meta.origin; TER = IDX.terrain; bar.style.width = "30%";
+  try { GPHOTO = new Set((await (await getFile("ground/index.json", 2)).json()).tiles); } catch (e) { GPHOTO = null; }
   { const f = await decodePacked(IDX.far.image); FAR = { ...IDX.far, data: f.data }; }
   mapPic = new Image(); mapPic.src = IDX.map.file;
   TOWERS = IDX.skyline.map((b) => addBuilding(b, 0, true));
