@@ -78,6 +78,15 @@ def main():
     tiles = defaultdict(lambda: {"buildings": [], "biz": [], "roads": [], "walks": [], "creeks": [], "trees": [], "lots": [], "parcels": {}})
     facts = W.get("parcels", {})
 
+    # real roofs from the 2021 lidar (nfprep.roofs): each building that has one carries it as "lr"
+    roofs = {}
+    for f in sorted((ROOT / "build" / "roofs").glob("*.json")):
+        roofs.update(json.loads(f.read_text()))
+    for b in W["buildings"]:
+        if b["id"] in roofs:
+            b["lr"] = roofs[b["id"]]
+    print(f"{sum('lr' in b for b in W['buildings'])} of {len(W['buildings'])} buildings with a lidar roof")
+
     # businesses go with their building; remember each one's new place
     biz = W["biz"]
     biz_home = {}

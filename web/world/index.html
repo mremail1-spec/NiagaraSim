@@ -526,7 +526,7 @@ function addBuilding(b, bizOffset, sky) {
   let a = 0, cx = 0, cz = 0;
   for (let i = 0; i < ring.length; i++) { const [x1, z1] = ring[i], [x2, z2] = ring[(i + 1) % ring.length]; const cr = x1 * z2 - x2 * z1; a += cr; cx += (x1 + x2) * cr; cz += (z1 + z2) * cr; }
   a /= 2; if (Math.abs(a) < 1e-6) { cx = ring[0][0]; cz = ring[0][1]; } else { cx /= 6 * a; cz /= 6 * a; }
-  const o = { i: bi, id: b.id, h: b.h, ring, biz: (b.b || []).map((i) => i + bizOffset), hs: b.hs, tn: b.tn, pa: b.pa, pm: b.pm, pp: b.pp, cx, cz, area: Math.abs(a) };
+  const o = { i: bi, id: b.id, h: b.h, ring, biz: (b.b || []).map((i) => i + bizOffset), hs: b.hs, tn: b.tn, pa: b.pa, pm: b.pm, pp: b.pp, lr: b.lr, cx, cz, area: Math.abs(a) };
   o.style = styleOf(o);
   const r = hash01(b.id + "mat");
   o.wallSet = o.style === "house" ? (r < 0.45 ? "siding" : r < 0.8 ? "brick" : "stucco") : o.style === "shop" ? (r < 0.55 ? "brick" : "block") : (r < 0.5 ? "brick" : "stucco");
@@ -754,6 +754,52 @@ function roofGeom(b) {
   g.computeVertexNormals();
   return g;
 }
+// ---------------------------------------------------------------- real roofs from the 2021 lidar (prep/nfprep/roofs.py)
+// b.lr: roof facets as triangles (decimetres; x east, z south of the centroid; y = elevation - zero), a colour per
+// vertex from the City's 2026 orthophoto, and the walls under every facet edge (top and ground per point)
+const b64 = (s, T) => { const bin = atob(s), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); };
+function lidarParts(b, arr, roofs) {
+  const L = b.lrd || (b.lrd = { v: b64(b.lr.v, Int16Array), t: b64(b.lr.t, b.lr.v.length * 3 / 4 / 6 < 65535 ? Uint16Array : Uint32Array), c: b64(b.lr.c, Uint8Array), w: b64(b.lr.w, Int16Array), wl: b.lr.wl });
+  // roof: the facets, coloured from the orthophoto (sRGB -> linear)
+  const n = L.v.length / 3, pos = new Float32Array(n * 3), col = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    pos[i * 3] = b.cx + L.v[i * 3] / 10; pos[i * 3 + 1] = L.v[i * 3 + 1] / 10; pos[i * 3 + 2] = b.cz + L.v[i * 3 + 2] / 10;
+    // towers lean in the aerial photo (it is not a true top-down view), so their sampled colour is wall and shadow:
+    // over 25 m the roof takes a neutral gravel tone instead
+    for (let k = 0; k < 3; k++) col[i * 3 + k] = (b.lr.h || 0) > 25 ? [0.30, 0.29, 0.27][k] : Math.pow(L.c[i * 3 + k] / 255, 2.2);
+  }
+  // triangles as a flat list, each turned to face up (the roof material draws one side)
+  const P = [], C = [];
+  for (let t = 0; t < L.t.length; t += 3) {
+    let i0 = L.t[t], i1 = L.t[t + 1], i2 = L.t[t + 2];
+    const ux = pos[i1 * 3] - pos[i0 * 3], uz = pos[i1 * 3 + 2] - pos[i0 * 3 + 2], vx = pos[i2 * 3] - pos[i0 * 3], vz = pos[i2 * 3 + 2] - pos[i0 * 3 + 2];
+    if (uz * vx - ux * vz < 0) { const k = i1; i1 = i2; i2 = k; }       // normal's y = (u x v).y = uz vx - ux vz
+    for (const i of [i0, i1, i2]) { P.push(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]); C.push(col[i * 3], col[i * 3 + 1], col[i * 3 + 2]); }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); g.setAttribute("color", new THREE.Float32BufferAttribute(C, 3));
+  g.computeVertexNormals();
+  roofs.push(g);
+  // walls: each facet edge from the ground under it up to the facet (inner ones hide inside the building)
+  let o = 0;
+  for (const len of L.wl) {
+    for (let i = 0; i < len; i++) {
+      const a = o + i, c = o + (i + 1) % len;
+      const ax = b.cx + L.w[a * 4] / 10, az = b.cz + L.w[a * 4 + 1] / 10, at = L.w[a * 4 + 2] / 10, ag = L.w[a * 4 + 3] / 10 - 2;
+      const bx = b.cx + L.w[c * 4] / 10, bz = b.cz + L.w[c * 4 + 1] / 10, bt = L.w[c * 4 + 2] / 10, bg = L.w[c * 4 + 3] / 10 - 2;
+      const seg = Math.hypot(bx - ax, bz - az); if (seg < 0.05) continue;
+      const u0 = arr.u, u1 = arr.u + seg / 4;
+      // counter-clockwise outline (east, north) = clockwise in the game's (x, z): same winding as pushWall
+      arr.pos.push(ax, ag, az, bx, bg, bz, bx, bt, bz, ax, ag, az, bx, bt, bz, ax, at, az);
+      const y0 = b.base;                                  // window rows counted from the building's base
+      arr.uv.push(u0, (ag - y0) / 3.2, u1, (bg - y0) / 3.2, u1, (bt - y0) / 3.2, u0, (ag - y0) / 3.2, u1, (bt - y0) / 3.2, u0, (at - y0) / 3.2);
+      const nx = (bz - az) / seg, nz = -(bx - ax) / seg;
+      for (let q = 0; q < 6; q++) { arr.nrm.push(-nx, 0, -nz); arr.col.push(b.color.r, b.color.g, b.color.b); }
+      arr.u = u1;
+    }
+    o += len;
+  }
+}
 function buildingMeshes(ids, group) {
   const arrs = {}, roofs = [], pitched = [];
   for (const bi of ids) {
@@ -768,6 +814,7 @@ function buildingMeshes(ids, group) {
     const wkey = b.style === "tower" ? "tower" : b.style + ":" + b.wallSet;
     const arr = arrs[wkey] || (arrs[wkey] = { pos: [], nrm: [], uv: [], col: [], u: 0 });
     arr.u = hash01(b.id) * 4;
+    if (b.lr) { lidarParts(b, arr, roofs); continue; }
     // houses get a hip roof over their outline's rectangle: the City height is taken as the ridge
     const hip = b.style === "house" && b.h >= 4 ? autoHip(b) : null;
     const wallH = hip ? hip.eave : b.h;
