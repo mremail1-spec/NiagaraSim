@@ -85,6 +85,39 @@ def main():
     for b in W["buildings"]:
         if b["id"] in roofs:
             b["lr"] = roofs[b["id"]]
+    # storeys from the City's Multiple Housing layer (government data): the floor height that puts one row of
+    # windows on each real floor
+    mh = ROOT / "data" / "city_open_data" / "world" / "multiple_housing.geojson"
+    if mh.exists():
+        from shapely.geometry import shape, Point
+        from shapely.strtree import STRtree
+        from nfprep.world3d import LAT0, LON0
+        kx = 111320.0 * math.cos(math.radians(LAT0))
+        sites = []
+        for f in json.loads(mh.read_text())["features"]:
+            try:
+                fs = int(str(f["properties"].get("FullStoreys") or "0").strip() or 0)
+            except ValueError:
+                fs = 0
+            if fs > 0 and f.get("geometry"):
+                sites.append((shape(f["geometry"]), fs))
+        tree = STRtree([g for g, _ in sites])
+        n_fs = 0
+        for b in W["buildings"]:
+            r, X, Y, sx, sy = b["r"], 0, 0, 0.0, 0.0
+            for i in range(0, len(r), 2):
+                X += r[i]; Y += r[i + 1]; sx += X; sy += Y
+            m = len(r) // 2
+            pt = Point(LON0 + sx / m / 10 / kx, LAT0 + sy / m / 10 / 110540.0)
+            for i in tree.query(pt):
+                if sites[i][0].contains(pt):
+                    fs = sites[i][1]
+                    wall = (b["lr"]["h"] if b.get("lr") else b.get("h") or 0) * (0.8 if fs <= 3 else 0.95)
+                    if wall > 2:
+                        b["fl"] = round(min(4.2, max(2.6, wall / fs)), 2)
+                        n_fs += 1
+                    break
+        print(f"storeys: {n_fs} buildings get their floor height from the City's Multiple Housing layer")
     print(f"{sum('lr' in b for b in W['buildings'])} of {len(W['buildings'])} buildings with a lidar roof")
 
     # businesses go with their building; remember each one's new place
@@ -124,7 +157,36 @@ def main():
             rec = dict(item, id=n) if isinstance(item, dict) else {"id": n, "p": item}
             for k in keys:
                 tiles[k][kind].append(rec)
-    tr = W["trees"]
+    # trees: the City's street-tree inventory, measured and completed by the 2021 lidar (nfprep.lidar_trees).
+    # Each tree is [x dm, y dm, height m, code]; code = conifer + 2 * crown radius in half metres (0: unknown).
+    tr = list(W["trees"])
+    lid = []
+    for f in sorted((ROOT / "build" / "trees").glob("*.json")):
+        lid.extend(json.loads(f.read_text()))
+    if lid:
+        cell = {}
+        for j, t in enumerate(lid):
+            cell.setdefault((t[0] // 30, t[1] // 30), []).append(j)
+        used = set()
+        for i in range(0, len(tr), 4):
+            x, y = tr[i], tr[i + 1]
+            best, bd = None, 30 ** 2
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    for j in cell.get((x // 30 + dx, y // 30 + dy), ()):
+                        d = (lid[j][0] - x) ** 2 + (lid[j][1] - y) ** 2
+                        if d <= bd and j not in used:
+                            best, bd = j, d
+            if best is not None:                         # the inventory tree, measured
+                used.add(best)
+                t = lid[best]
+                tr[i + 2] = max(2, round(t[2]))
+                tr[i + 3] = (tr[i + 3] & 1) + 2 * min(30, round(t[3] / 5))
+        n_inv = len(tr) // 4
+        for j, t in enumerate(lid):
+            if j not in used:
+                tr += [t[0], t[1], max(2, round(t[2])), t[4] + 2 * min(30, round(t[3] / 5))]
+        print(f"trees: {n_inv} in the City's inventory ({len(used)} measured by the lidar), {len(tr) // 4 - n_inv} more from the lidar")
     for i in range(0, len(tr), 4):
         tiles[tile_of(tr[i] / 10, -tr[i + 1] / 10)]["trees"].extend(tr[i:i + 4])
     for lot in W.get("lots", []):

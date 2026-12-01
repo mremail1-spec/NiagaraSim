@@ -265,10 +265,22 @@ def house_roof(poly, CE, CN, Z, mask):
         return (float(a), float(b), float(c0))
 
     big = 4 * (L + W)
+    # sloped roofs reach past the walls (eaves, 0.45 m, an assumed typical overhang: inferred); the walls stay on
+    # the City's outline and rise to the roof line, gable ends included
+    EAVE = 0.0 if best == "flat" else 0.45
+    roof_area = poly.buffer(EAVE, join_style=2) if EAVE else poly
+
     def region(pts_uv):
-        return Polygon([to_utm(pu, pv) for pu, pv in pts_uv]).intersection(poly)
+        return Polygon([to_utm(pu, pv) for pu, pv in pts_uv]).intersection(roof_area)
+
+    def surface(pe, pn):
+        uu = (pe - ctr[0]) * eu[0] + (pn - ctr[1]) * eu[1]
+        vv = (pe - ctr[0]) * ev[0] + (pn - ctr[1]) * ev[1]
+        f = {"flat": 0 * uu, "gable": np.abs(vv), "gable_cross": np.abs(uu),
+             "hip": np.maximum(np.abs(vv), np.abs(uu) - (L - W))}[best]
+        return np.clip(hr - sl * f, zlo, zhi)
     if best == "flat":
-        parts = [(poly, (0.0, 0.0, hr))]
+        parts = [(roof_area, (0.0, 0.0, hr))]
     elif best == "gable":
         parts = [(region([(-big, 0), (big, 0), (big, big), (-big, big)]), plane(0, 1, 0)),
                  (region([(-big, 0), (big, 0), (big, -big), (-big, -big)]), plane(0, -1, 0))]
@@ -286,7 +298,27 @@ def house_roof(poly, CE, CN, Z, mask):
         for part in (getattr(g, "geoms", None) or [g]):
             if part.geom_type == "Polygon" and part.area >= 0.5:
                 out.append((part, pl, (zlo, zhi)))
-    return out or None
+    if not out:
+        return None
+    # the walls: the outline every 0.5 m (so a gable end reaches up to the ridge), topped by the roof surface
+    from shapely.geometry.polygon import orient
+    walls = []
+    for ring in [orient(poly, 1.0).exterior] + list(orient(poly, 1.0).interiors):
+        cs = np.array(ring.coords)
+        seq = []
+        for p0, p1 in zip(cs[:-1], cs[1:]):                  # every corner, then points 0.5 m apart along the edge
+            k = max(1, int(np.hypot(*(p1 - p0)) / 0.5))
+            seq.extend(p0 + (p1 - p0) * (np.arange(k) / k)[:, None])
+        pts = np.array(seq)
+        walls.append(np.column_stack([pts, surface(pts[:, 0], pts[:, 1])]))
+    res = Facets(out)
+    res.walls = walls
+    return res
+
+
+class Facets(list):
+    """Roof facets with their own walls (house roofs: the walls follow the outline, not the overhanging roof)."""
+    walls = None
 
 
 
@@ -363,9 +395,12 @@ def encode(facets, dtm: Grid, ortho, oe0, on1, to_game, cx_g, cy_g) -> dict:
         RT.append(tri + base)
         # walls: every edge of the facet, from the ground under it to the facet's height there (inner ones hide
         # inside the building; outer ones are the facade; steps between roof levels come out as short walls)
-        for ring_pts in [ext] + holes:
-            zr = np.clip(a * ring_pts[:, 0] + b * ring_pts[:, 1] + c, zlo, zhi)
-            WV.append(np.column_stack([ring_pts, zr]))
+        if getattr(facets, "walls", None) is None:
+            for ring_pts in [ext] + holes:
+                zr = np.clip(a * ring_pts[:, 0] + b * ring_pts[:, 1] + c, zlo, zhi)
+                WV.append(np.column_stack([ring_pts, zr]))
+    if getattr(facets, "walls", None) is not None:
+        WV = list(facets.walls)
     if not RV:
         return None
     V = np.vstack(RV)

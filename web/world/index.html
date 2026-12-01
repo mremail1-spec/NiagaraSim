@@ -452,7 +452,7 @@ const M = {
   // textured walls by style and material: "house:siding", "shop:brick", ...
   wallPbr: (style, set) => { const k = style + ":" + set; return (M._wp[k] ||= pbrMaterial(set, { uvMode: "wall", overlay: wallTex[style], overlayRough: 0.08, overlayMetal: 0.3, tint: "vertex" })); },
   _wp: {},
-  roof: pbrMaterial("gravelroof", { tint: "vertex", boost: 1.5, noUv: true }),
+  roof: pbrMaterial("gravelroof", { tint: "vertex", boost: 1.5, noUv: true, side: THREE.DoubleSide }),   // both sides: eaves are seen from below
   roofPitched: pbrMaterial("shingles", { tint: "vertex", boost: 2.2, noUv: true, side: THREE.DoubleSide }),
   road: pbrMaterial("asphalt", { overlay: roadTex, overlayRough: 0.6, side: THREE.DoubleSide, extra: { polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 } }),
   roadOne: pbrMaterial("asphalt", { overlay: roadTexOne, overlayRough: 0.6, side: THREE.DoubleSide, extra: { polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 } }),
@@ -552,7 +552,7 @@ function addBuilding(b, bizOffset, sky) {
   let a = 0, cx = 0, cz = 0;
   for (let i = 0; i < ring.length; i++) { const [x1, z1] = ring[i], [x2, z2] = ring[(i + 1) % ring.length]; const cr = x1 * z2 - x2 * z1; a += cr; cx += (x1 + x2) * cr; cz += (z1 + z2) * cr; }
   a /= 2; if (Math.abs(a) < 1e-6) { cx = ring[0][0]; cz = ring[0][1]; } else { cx /= 6 * a; cz /= 6 * a; }
-  const o = { i: bi, id: b.id, h: b.h, ring, biz: (b.b || []).map((i) => i + bizOffset), hs: b.hs, tn: b.tn, pa: b.pa, pm: b.pm, pp: b.pp, lr: b.lr, cx, cz, area: Math.abs(a) };
+  const o = { i: bi, id: b.id, h: b.h, ring, biz: (b.b || []).map((i) => i + bizOffset), hs: b.hs, tn: b.tn, pa: b.pa, pm: b.pm, pp: b.pp, lr: b.lr, fl: b.fl, cx, cz, area: Math.abs(a) };
   o.style = styleOf(o);
   const r = hash01(b.id + "mat");
   o.wallSet = o.style === "house" ? (r < 0.45 ? "siding" : r < 0.8 ? "brick" : "stucco") : o.style === "shop" ? (r < 0.55 ? "brick" : "block") : (r < 0.5 ? "brick" : "stucco");
@@ -746,7 +746,8 @@ function pushWall(arr, b, k, h, skip) {
   if (skip) return;
   const len = Math.hypot(bx - ax, bz - az); if (len < 0.05) return;
   const u0 = arr.u, u1 = arr.u + len / 4;
-  const g0 = b.base - 3, g1 = b.base + h, v0 = -3 / 3.2, v = h / 3.2;   // walls run 3 m into the ground for slopes
+  const FL = b.fl || 3.2;                               // floor height: the City's storey count where known, else 3.2 m
+  const g0 = b.base - 3, g1 = b.base + h, v0 = -3 / FL, v = h / FL;   // walls run 3 m into the ground for slopes
   arr.pos.push(ax, g0, az, bx, g0, bz, bx, g1, bz, ax, g0, az, bx, g1, bz, ax, g1, az);
   arr.uv.push(u0, v0, u1, v0, u1, v, u0, v0, u1, v, u0, v);
   const nx = (bz - az) / len, nz = -(bx - ax) / len;   // outward for this winding
@@ -818,7 +819,8 @@ function lidarParts(b, arr, roofs) {
       // counter-clockwise outline (east, north) = clockwise in the game's (x, z): same winding as pushWall
       arr.pos.push(ax, ag, az, bx, bg, bz, bx, bt, bz, ax, ag, az, bx, bt, bz, ax, at, az);
       const y0 = b.base;                                  // window rows counted from the building's base
-      arr.uv.push(u0, (ag - y0) / 3.2, u1, (bg - y0) / 3.2, u1, (bt - y0) / 3.2, u0, (ag - y0) / 3.2, u1, (bt - y0) / 3.2, u0, (at - y0) / 3.2);
+      const FL = b.fl || 3.2;                              // floor height: the City's storey count where known
+      arr.uv.push(u0, (ag - y0) / FL, u1, (bg - y0) / FL, u1, (bt - y0) / FL, u0, (ag - y0) / FL, u1, (bt - y0) / FL, u0, (at - y0) / FL);
       const nx = (bz - az) / seg, nz = -(bx - ax) / seg;
       for (let q = 0; q < 6; q++) { arr.nrm.push(-nx, 0, -nz); arr.col.push(b.color.r, b.color.g, b.color.b); }
       arr.u = u1;
@@ -1371,6 +1373,10 @@ function cardCrown(n, conifer) {
 }
 const crownGeo = cardCrown(34, false);
 const coneGeo = cardCrown(30, true);
+// far trees (beyond TREE_NEAR): one solid low-poly crown each instead of 30-odd leaf cards, no shadow
+const TREE_NEAR = 300;
+const crownFarGeo = new THREE.IcosahedronGeometry(1.15, 1), coneFarGeo = new THREE.ConeGeometry(0.75, 1, 7).translate(0, 0.5, 0);
+const farLeafMat = new THREE.MeshStandardMaterial({ roughness: 1 }), farNeedleMat = new THREE.MeshStandardMaterial({ roughness: 1 });
 
 
 // the orthophoto ground, per tile (ground/index.json lists the tiles that have one)
@@ -1474,29 +1480,38 @@ function buildChunk(k, kx, kz) {
       const TR = TREES, n = L.t.length;
       const trunks = new THREE.InstancedMesh(trunkGeo, M.trunk, n);
       const leaves = new THREE.InstancedMesh(crownGeo, M.leaf, n), cones = new THREE.InstancedMesh(coneGeo, M.needles, n);
+      const leavesF = new THREE.InstancedMesh(crownFarGeo, farLeafMat, n), conesF = new THREE.InstancedMesh(coneFarGeo, farNeedleMat, n);
       let nl = 0, nc = 0; const mtx = new THREE.Matrix4(), col = new THREE.Color();
       L.t.forEach((ti, j) => {
-        const [x, z] = P(TR[ti], TR[ti + 1]); const h = TR[ti + 2], con = TR[ti + 3], gy = H(x, z);
+        // code: conifer + 2 * crown radius in half metres, measured by the lidar (0: not measured)
+        const [x, z] = P(TR[ti], TR[ti + 1]); const h = TR[ti + 2], con = TR[ti + 3] & 1, cr = (TR[ti + 3] >> 1) / 2, gy = H(x, z);
         const trunkH = con ? h * 0.25 : h * 0.38;
         mtx.compose(new THREE.Vector3(x, gy, z), new THREE.Quaternion(), new THREE.Vector3(1 + h / 25, trunkH, 1 + h / 25)); trunks.setMatrixAt(j, mtx);
         const jitter = hash01(String(ti));
         if (con) {
-          mtx.compose(new THREE.Vector3(x, gy + trunkH * 0.6, z), new THREE.Quaternion(), new THREE.Vector3(h * 0.22, h * 0.85, h * 0.22));
-          cones.setMatrixAt(nc, mtx); cones.setColorAt(nc++, col.setHSL(0.33 + jitter * 0.04, 0.35, 0.24 + jitter * 0.06));
+          const cw = cr ? cr * 0.75 : h * 0.22;
+          mtx.compose(new THREE.Vector3(x, gy + trunkH * 0.6, z), new THREE.Quaternion(), new THREE.Vector3(cw, h * 0.85, cw));
+          col.setHSL(0.33 + jitter * 0.04, 0.35, 0.24 + jitter * 0.06);
+          cones.setMatrixAt(nc, mtx); conesF.setMatrixAt(nc, mtx); conesF.setColorAt(nc, col.clone().multiplyScalar(0.55)); cones.setColorAt(nc++, col);
         } else {
-          const r = Math.max(1.2, h * 0.32);
-          mtx.compose(new THREE.Vector3(x, gy + trunkH + r * 0.75, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, jitter * 6, 0)), new THREE.Vector3(r, r * 0.9, r));
-          leaves.setMatrixAt(nl, mtx); leaves.setColorAt(nl++, col.setHSL(0.24 + jitter * 0.08, 0.38, 0.30 + jitter * 0.1));
+          // the crown: measured width where the lidar saw it; its top at the measured height
+          // (the card crown reaches about 1.25 units out and up from its centre)
+          const r = cr ? Math.max(1.0, Math.min(cr / 1.25, h * 0.5)) : Math.max(1.2, h * 0.32), ry = Math.max(r * 0.5, Math.min(r * 0.9, (h - trunkH) / 2.4));
+          mtx.compose(new THREE.Vector3(x, gy + h - ry * 1.2, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, jitter * 6, 0)), new THREE.Vector3(r, ry, r));
+          col.setHSL(0.24 + jitter * 0.08, 0.38, 0.30 + jitter * 0.1);
+          leaves.setMatrixAt(nl, mtx); leavesF.setMatrixAt(nl, mtx); leavesF.setColorAt(nl, col.clone().multiplyScalar(0.5)); leaves.setColorAt(nl++, col);
         }
       });
-      leaves.count = nl; cones.count = nc;
+      leaves.count = leavesF.count = nl; cones.count = conesF.count = nc;
       for (const m of [trunks, leaves, cones]) { m.castShadow = true; m.receiveShadow = true; group.add(m); }
+      for (const m of [leavesF, conesF]) { m.receiveShadow = true; group.add(m); }
+      group.userData.trees = { near: [leaves, cones], far: [leavesF, conesF] };
     }
   }
   scene.add(group);
   chunks.set(k, { group, kx, kz });
 }
-function disposeGroup(g) { g.traverse((o) => { if (o.geometry && ![trunkGeo, crownGeo, coneGeo, lightGeo, mastGeo, armGeo, headGeo, signPostGeo, ...signFaceGeo, tabGeo, hydrantGeo, poleGeo, canGeo, benchGeo, boxGeo, ...msignFaceGeo].includes(o.geometry)) o.geometry.dispose(); if (o.material && o.material.map && o.material.map.isCanvasTexture === undefined && ![...Object.values(M.walls)].includes(o.material)) { /* photo materials are cached by texture */ } }); }
+function disposeGroup(g) { g.traverse((o) => { if (o.geometry && ![trunkGeo, crownGeo, coneGeo, crownFarGeo, coneFarGeo, lightGeo, mastGeo, armGeo, headGeo, signPostGeo, ...signFaceGeo, tabGeo, hydrantGeo, poleGeo, canGeo, benchGeo, boxGeo, ...msignFaceGeo].includes(o.geometry)) o.geometry.dispose(); if (o.material && o.material.map && o.material.map.isCanvasTexture === undefined && ![...Object.values(M.walls)].includes(o.material)) { /* photo materials are cached by texture */ } }); }
 function updateChunks(px, pz, budget = 2) {
   streamAround(px, pz);
   const [cx, cz] = chunkOf(px, pz), R = Math.ceil(LOAD_R / CHUNK);
@@ -1508,7 +1523,10 @@ function updateChunks(px, pz, budget = 2) {
   want.sort((a, b) => a[0] - b[0]);
   for (const [, kx, kz] of want.slice(0, budget)) buildChunk(key(kx, kz), kx, kz);
   for (const [k, c] of chunks) {
-    if (Math.hypot((c.kx + .5) * CHUNK - px, (c.kz + .5) * CHUNK - pz) > DROP_R) { scene.remove(c.group); disposeGroup(c.group); chunks.delete(k); }
+    const d = Math.hypot((c.kx + .5) * CHUNK - px, (c.kz + .5) * CHUNK - pz);
+    if (d > DROP_R) { scene.remove(c.group); disposeGroup(c.group); chunks.delete(k); continue; }
+    const T = c.group.userData.trees;                  // detailed trees near, simple ones far
+    if (T) { const near = d < TREE_NEAR; for (const m of T.near) m.visible = near; for (const m of T.far) m.visible = !near; }
   }
   return want.length;
 }
