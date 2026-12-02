@@ -49,11 +49,19 @@ def main():
     ap.add_argument("--bbox", required=True, help="west,south,east,north in degrees")
     ap.add_argument("--since", default="2025-01-01", help="only photos taken on or after this date (storefronts change)")
     ap.add_argument("--max", type=int, default=600, help="at most this many photos (6 GB cards: 400-600)")
+    ap.add_argument("--near", type=int, default=30, help="match each photo with at most this many nearest photos")
+    ap.add_argument("--pairs-only", action="store_true", help="only rebuild pairs.txt from photos.json (no download)")
     argv = sys.argv[1:]
     for i in range(len(argv) - 1):                  # "--bbox -79.1,..." starts with a minus: read it as the value
         if argv[i] == "--bbox":
             argv[i], argv[i + 1] = "--bbox=" + argv[i + 1], ""
+    if "--pairs-only" in argv and "--bbox" not in " ".join(argv):
+        argv += ["--bbox=0,0,0,0"]
     a = ap.parse_args([x for x in argv if x != ""])
+    if a.pairs_only:
+        rows = json.loads((Path(a.work) / "photos.json").read_text())["photos"]
+        write_pairs(Path(a.work), rows, a.near)
+        return
     token = os.environ.get("MAPILLARY_TOKEN", "").strip()
     if not token:
         sys.exit("Set your Mapillary token first:  $env:MAPILLARY_TOKEN = '<your token>'  (it is not saved)")
@@ -105,6 +113,13 @@ def main():
             fh.write(f"{r['file']} {r['x']} {r['y']} {z:.3f}\n")
 
     # 4. pairs to match
+    n = write_pairs(work, rows, a.near)
+    print(f"Next: .\\run_all.ps1 {work}")
+
+
+def write_pairs(work, rows, near):
+    """Pairs worth matching: each photo with its nearest photos (within 45 m, facing within 110 degrees, at most
+    `near` of them) and its neighbours in the same sequence."""
     pairs = set()
     by_seq = {}
     for r in rows:
@@ -114,19 +129,25 @@ def main():
         for i in range(len(seq)):
             for j in range(i + 1, min(i + 6, len(seq))):
                 pairs.add(tuple(sorted((seq[i]["file"], seq[j]["file"]))))
-    for i, p in enumerate(rows):
-        for q in rows[i + 1:]:
-            if math.hypot(p["x"] - q["x"], p["y"] - q["y"]) > 45:
+    for p in rows:
+        cand = []
+        for q in rows:
+            if q is p:
+                continue
+            d = math.hypot(p["x"] - q["x"], p["y"] - q["y"])
+            if d > 45:
                 continue
             if p["heading"] is not None and q["heading"] is not None:
-                dh = abs((p["heading"] - q["heading"] + 180) % 360 - 180)
-                if dh > 110:
+                if abs((p["heading"] - q["heading"] + 180) % 360 - 180) > 110:
                     continue
-            pairs.add(tuple(sorted((p["file"], q["file"]))))
+            cand.append((d, q["file"]))
+        for d, f in sorted(cand)[:near]:
+            pairs.add(tuple(sorted((p["file"], f))))
     with open(work / "pairs.txt", "w") as fh:
         for p, q in sorted(pairs):
             fh.write(f"{p} {q}\n")
-    print(f"{len(pairs)} photo pairs to match. Next: .\\run_all.ps1 {work}")
+    print(f"{len(pairs)} photo pairs to match")
+    return len(pairs)
 
 
 if __name__ == "__main__":
