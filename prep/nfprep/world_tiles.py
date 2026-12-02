@@ -85,6 +85,12 @@ def main():
     for b in W["buildings"]:
         if b["id"] in roofs:
             b["lr"] = roofs[b["id"]]
+    # front and garage doors on houses, inferred from the street and the driveway (nfprep.house_fronts)
+    hf = ROOT / "build" / "house_fronts.json"
+    fronts = json.loads(hf.read_text()) if hf.exists() else {}
+    for b in W["buildings"]:
+        if b["id"] in fronts:
+            b["fd"] = fronts[b["id"]]
     # storeys from the City's Multiple Housing layer (government data): the floor height that puts one row of
     # windows on each real floor
     mh = ROOT / "data" / "city_open_data" / "world" / "multiple_housing.geojson"

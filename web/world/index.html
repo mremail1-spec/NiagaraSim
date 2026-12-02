@@ -552,7 +552,7 @@ function addBuilding(b, bizOffset, sky) {
   let a = 0, cx = 0, cz = 0;
   for (let i = 0; i < ring.length; i++) { const [x1, z1] = ring[i], [x2, z2] = ring[(i + 1) % ring.length]; const cr = x1 * z2 - x2 * z1; a += cr; cx += (x1 + x2) * cr; cz += (z1 + z2) * cr; }
   a /= 2; if (Math.abs(a) < 1e-6) { cx = ring[0][0]; cz = ring[0][1]; } else { cx /= 6 * a; cz /= 6 * a; }
-  const o = { i: bi, id: b.id, h: b.h, ring, biz: (b.b || []).map((i) => i + bizOffset), hs: b.hs, tn: b.tn, pa: b.pa, pm: b.pm, pp: b.pp, lr: b.lr, fl: b.fl, cx, cz, area: Math.abs(a) };
+  const o = { i: bi, id: b.id, h: b.h, ring, biz: (b.b || []).map((i) => i + bizOffset), hs: b.hs, tn: b.tn, pa: b.pa, pm: b.pm, pp: b.pp, lr: b.lr, fl: b.fl, fd: b.fd, cx, cz, area: Math.abs(a) };
   o.style = styleOf(o);
   const r = hash01(b.id + "mat");
   o.wallSet = o.style === "house" ? (r < 0.45 ? "siding" : r < 0.8 ? "brick" : "stucco") : o.style === "shop" ? (r < 0.55 ? "brick" : "block") : (r < 0.5 ? "brick" : "stucco");
@@ -828,8 +828,43 @@ function lidarParts(b, arr, roofs) {
     o += len;
   }
 }
+// ---------------------------------------------------------------- front and garage doors on houses (INFERRED:
+// nfprep.house_fronts puts the front on the wall facing the street and the garage where the orthophoto shows the
+// driveway meeting it). b.fd = [edge, door % along it or -1, garage centre % or -1, garage width dm]
+const DOOR_COLS = ["#f4f1ea", "#7a2626", "#2d4a36", "#22324f", "#5a3b26", "#3a3a3a", "#f4f1ea", "#8a6a45"];
+const doorMat = new THREE.MeshStandardMaterial({ roughness: 0.55 }), doorBox = new THREE.BoxGeometry(1, 1, 1);
+// every door piece is one instance of a unit box (position, turn, size, colour): light on memory
+function houseDoors(b, parts) {
+  if (!b.fd || b.style !== "house") return;
+  const [k, dp, gp, gwd] = b.fd, R = b.ring;
+  if (k >= R.length) return;
+  const [ax, az] = R[k], [cx2, cz2] = R[(k + 1) % R.length], L = Math.hypot(cx2 - ax, cz2 - az);
+  if (L < 2) return;
+  const ux = (cx2 - ax) / L, uz = (cz2 - az) / L;
+  let nx = uz, nz = -ux;
+  if (((ax + cx2) / 2 - b.cx) * nx + ((az + cz2) / 2 - b.cz) * nz < 0) { nx = -nx; nz = -nz; }
+  const rot = Math.atan2(-uz, ux);
+  const box = (w, h, d, hex, along, y0, out) => {
+    const px = ax + ux * along + nx * out, pz = az + uz * along + nz * out, gy = Math.max(b.base, H(px, pz));
+    parts.push([px, gy + y0 + h / 2, pz, rot, w, h, d, hex]);
+  };
+  const tint = DOOR_COLS[Math.floor(hash01(b.id + "door") * DOOR_COLS.length)];
+  if (dp >= 0) {
+    const t = dp / 100 * L;
+    box(1.25, 2.4, 0.06, "#f2f0ea", t, 0.15, 0.03);              // frame
+    box(0.95, 2.1, 0.12, tint, t, 0.2, 0.06);                    // door
+    box(0.18, 0.06, 0.04, "#c9b27a", t + 0.3, 1.15, 0.13);       // handle
+    box(1.7, 0.2, 1.1, "#a9a49a", t, 0, 0.55);                   // step
+  }
+  if (gp >= 0) {
+    const t = gp / 100 * L, w = gwd / 10, gc = hash01(b.id + "gar") < 0.7 ? "#ecebe6" : "#d9cfbd";
+    box(w + 0.25, 2.45, 0.05, "#f2f0ea", t, 0, 0.025);           // frame
+    box(w, 2.2, 0.1, gc, t, 0, 0.05);                            // garage door
+    for (const y of [0.55, 1.1, 1.65]) box(w, 0.035, 0.03, "#b9b5ab", t, y, 0.11);   // panel seams
+  }
+}
 function buildingMeshes(ids, group) {
-  const arrs = {}, roofs = [], pitched = [];
+  const arrs = {}, roofs = [], pitched = [], doors = [];
   for (const bi of ids) {
     const b = typeof bi === "number" ? B[bi] : bi;
     if (appearance.models.has(b.id)) { placeModel(b, group); continue; }
@@ -842,6 +877,7 @@ function buildingMeshes(ids, group) {
     const wkey = b.style === "tower" ? "tower" : b.style + ":" + b.wallSet;
     const arr = arrs[wkey] || (arrs[wkey] = { pos: [], nrm: [], uv: [], col: [], u: 0 });
     arr.u = hash01(b.id) * 4;
+    houseDoors(b, doors);
     if (b.lr) { lidarParts(b, arr, roofs); continue; }
     // houses get a hip roof over their outline's rectangle: the City height is taken as the ridge
     const hip = b.style === "house" && b.h >= 4 ? autoHip(b) : null;
@@ -861,6 +897,11 @@ function buildingMeshes(ids, group) {
   }
   if (roofs.length) { const m = new THREE.Mesh(mergeGeometries(roofs), M.roof); m.castShadow = m.receiveShadow = true; group.add(m); }
   if (pitched.length) { const m = new THREE.Mesh(mergeGeometries(pitched), M.roofPitched); m.castShadow = m.receiveShadow = true; group.add(m); }
+  if (doors.length) {
+    const m = new THREE.InstancedMesh(doorBox, doorMat, doors.length), mtx = new THREE.Matrix4(), q = new THREE.Quaternion(), c = new THREE.Color(), up = new THREE.Vector3(0, 1, 0);
+    doors.forEach(([x, y, z, r, w, h, d, hex], i) => { mtx.compose(new THREE.Vector3(x, y, z), q.setFromAxisAngle(up, r), new THREE.Vector3(w, h, d)); m.setMatrixAt(i, mtx); m.setColorAt(i, c.set(hex)); });
+    m.castShadow = m.receiveShadow = true; group.add(m);
+  }
 }
 
 // ---------------------------------------------------------------- 3D models from building specs
@@ -1511,7 +1552,7 @@ function buildChunk(k, kx, kz) {
   scene.add(group);
   chunks.set(k, { group, kx, kz });
 }
-function disposeGroup(g) { g.traverse((o) => { if (o.geometry && ![trunkGeo, crownGeo, coneGeo, crownFarGeo, coneFarGeo, lightGeo, mastGeo, armGeo, headGeo, signPostGeo, ...signFaceGeo, tabGeo, hydrantGeo, poleGeo, canGeo, benchGeo, boxGeo, ...msignFaceGeo].includes(o.geometry)) o.geometry.dispose(); if (o.material && o.material.map && o.material.map.isCanvasTexture === undefined && ![...Object.values(M.walls)].includes(o.material)) { /* photo materials are cached by texture */ } }); }
+function disposeGroup(g) { g.traverse((o) => { if (o.geometry && ![trunkGeo, crownGeo, coneGeo, crownFarGeo, coneFarGeo, doorBox, lightGeo, mastGeo, armGeo, headGeo, signPostGeo, ...signFaceGeo, tabGeo, hydrantGeo, poleGeo, canGeo, benchGeo, boxGeo, ...msignFaceGeo].includes(o.geometry)) o.geometry.dispose(); if (o.material && o.material.map && o.material.map.isCanvasTexture === undefined && ![...Object.values(M.walls)].includes(o.material)) { /* photo materials are cached by texture */ } }); }
 function updateChunks(px, pz, budget = 2) {
   streamAround(px, pz);
   const [cx, cz] = chunkOf(px, pz), R = Math.ceil(LOAD_R / CHUNK);
@@ -2041,6 +2082,8 @@ function updateHUD() {
     <div class="meta">${b.h.toFixed(1)} m tall (${hsrc}) · ${Math.round(b.area).toLocaleString()} m² footprint</div>
     ${b.pa ? `<div class="meta">Lot: ${esc(b.pa)}${b.pm ? ` · ${b.pm.toLocaleString()} m²` : ""}</div>` : ""}
     ${lotFacts(PARCELS.get(String(b.pp)))}
+    ${b.lr ? `<div class="meta">Roof measured by the 2021 lidar survey (NRCan): ${b.lr.h} m above the ground${b.fl ? ` · floors from the City's storey count` : ""}</div>` : ""}
+    ${b.fd && b.style === "house" ? `<div class="meta">Inferred, not recorded: the front door${b.fd[2] >= 0 ? ` and a ${b.fd[3] > 30 ? "double" : "single"} garage door, placed from the street and the driveway in the City's 2026 aerial photo` : `, placed on the wall facing the street`}</div>` : ""}
     ${items.length ? `<ul>${items.slice(0, 8).map((x) => `<li><div class="n">${esc(x.n)}</div><div class="k">${esc(KINDS_LABEL[x.k] || x.k)} · ${esc(x.a || "")}<br>${x.s ? `Model sales ${fmtMoney(x.s)} a year · ${Math.round(x.t * 100)}% from tourists` : "No sales in the model"}${x.o != null ? ` · open ${x.o}–${x.c}` : ""}</div></li>`).join("")}</ul>${items.length > 8 ? `<div class="meta" style="margin-top:6px">and ${items.length - 8} more</div>` : ""}` : `<div class="meta" style="margin-top:6px">No business listed here.</div>`}
     <div class="row"><span class="id">Building ${esc(b.id)} · wall ${focus.k} faces ${faces}, ${wl.toFixed(1)} m${appearance.specs.has(b.id) ? " · modelled from photos" : ""}</span></div>
     ${appearance.credits.get(wallKey(b.id, focus.k)) ? `<div class="meta">This wall: ${esc(appearance.credits.get(wallKey(b.id, focus.k)))}</div>` : ""}
@@ -2320,7 +2363,7 @@ async function boot() {
   const jl = $("jumpList");
   for (const [name, lat, lon] of JUMPS) { const b = document.createElement("button"); b.textContent = name; b.onclick = () => { const [x, z] = llToXZ(lat, lon); toggleMap(); teleport(x, z); }; jl.appendChild(b); }
   connectLive();
-  window.niagaraGame = { player, cam, teleport, llToXZ, H };   // for scripted checks and screenshots
+  window.niagaraGame = { player, cam, teleport, llToXZ, H, scene, renderer };   // for scripted checks and screenshots
   let last = performance.now(), hudT = 0, spawnT = 0;
   function frame(now) {
     const ms = now - last, dt = Math.min(0.05, ms / 1000); last = now;
