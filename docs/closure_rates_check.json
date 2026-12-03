@@ -1,0 +1,454 @@
+{
+ "_meta": {
+  "what": "Are businesses in Niagara closing faster than elsewhere? St. Catharines-Niagara against Ontario, Canada and every\nother metro area Statistics Canada publishes, by industry.",
+  "source": "Statistics Canada table 33-10-0270-01 (government data)",
+  "rate_months": "2024-09 to 2026-08",
+  "active_months": "2025-09 to 2026-08",
+  "units": "closing and opening rates: % of active businesses a month, times 12 (a year); change: % from the 2019 average",
+  "note": "St. Catharines-Niagara is the whole Niagara metro area; Niagara Falls alone is not published. Closing includes temporary closures."
+ },
+ "niagara": {
+  "closing_rate": 58.3,
+  "closing_rate_2019": 49.3,
+  "opening_rate": 58.3,
+  "net_rate": 0.0,
+  "active_change_since_2019": 2.7,
+  "active_latest": 8956
+ },
+ "ranks_among_metro_areas": {
+  "closing_rate": "11 of 35 (1 = most closings)",
+  "growth_since_2019": "8 of 35 (1 = least growth)",
+  "net_opening_minus_closing": "8 of 35 (1 = weakest)"
+ },
+ "metro_medians": {
+  "closing_rate": 52.8,
+  "closing_rate_2019": 47.5,
+  "opening_rate": 53.4,
+  "net_rate": 0.5,
+  "active_change_since_2019": 5.9
+ },
+ "peers": {
+  "Ontario": {
+   "closing_rate": 63.7,
+   "closing_rate_2019": 56.2,
+   "opening_rate": 63.7,
+   "net_rate": 0.0,
+   "active_change_since_2019": 2.8,
+   "active_latest": 357757
+  },
+  "Canada": {
+   "closing_rate": 58.6,
+   "closing_rate_2019": 55.3,
+   "opening_rate": 58.9,
+   "net_rate": 0.3,
+   "active_change_since_2019": 3.6,
+   "active_latest": 938017
+  },
+  "Victoria, British Columbia": {
+   "closing_rate": 51.8,
+   "closing_rate_2019": 52.0,
+   "opening_rate": 52.4,
+   "net_rate": 0.6,
+   "active_change_since_2019": 5.1,
+   "active_latest": 11329
+  },
+  "Kelowna, British Columbia": {
+   "closing_rate": 55.5,
+   "closing_rate_2019": 55.6,
+   "opening_rate": 56.2,
+   "net_rate": 0.7,
+   "active_change_since_2019": 9.6,
+   "active_latest": 7432
+  },
+  "Barrie, Ontario": {
+   "closing_rate": 60.0,
+   "closing_rate_2019": 51.4,
+   "opening_rate": 60.4,
+   "net_rate": 0.4,
+   "active_change_since_2019": 5.9,
+   "active_latest": 5177
+  },
+  "Kingston, Ontario": {
+   "closing_rate": 53.2,
+   "closing_rate_2019": 43.8,
+   "opening_rate": 53.6,
+   "net_rate": 0.4,
+   "active_change_since_2019": 4.6,
+   "active_latest": 3940
+  },
+  "Hamilton, Ontario": {
+   "closing_rate": 58.3,
+   "closing_rate_2019": 52.0,
+   "opening_rate": 58.6,
+   "net_rate": 0.3,
+   "active_change_since_2019": 3.9,
+   "active_latest": 18319
+  },
+  "Windsor, Ontario": {
+   "closing_rate": 56.5,
+   "closing_rate_2019": 47.3,
+   "opening_rate": 57.1,
+   "net_rate": 0.6,
+   "active_change_since_2019": 22.8,
+   "active_latest": 8897
+  },
+  "Québec, Quebec": {
+   "closing_rate": 33.5,
+   "closing_rate_2019": 36.4,
+   "opening_rate": 34.7,
+   "net_rate": 1.2,
+   "active_change_since_2019": 11.2,
+   "active_latest": 20443
+  },
+  "Halifax, Nova Scotia": {
+   "closing_rate": 50.5,
+   "closing_rate_2019": 45.1,
+   "opening_rate": 53.0,
+   "net_rate": 2.5,
+   "active_change_since_2019": 16.8,
+   "active_latest": 11398
+  }
+ },
+ "most_closings": {
+  "Toronto, Ontario": 68.2,
+  "Calgary, Alberta": 67.8,
+  "Abbotsford - Mission, British Columbia": 67.6,
+  "Oshawa, Ontario": 67.6,
+  "Edmonton, Alberta": 64.4,
+  "Vancouver, British Columbia": 63.3
+ },
+ "least_growth": {
+  "Belleville, Ontario": -3.1,
+  "Saguenay, Quebec": -1.5,
+  "St. John's, Newfoundland and Labrador": -1.4,
+  "Greater Sudbury, Ontario": 0.2,
+  "Thunder Bay, Ontario": 0.4,
+  "Toronto, Ontario": 1.8
+ },
+ "all_metro_areas": {
+  "Abbotsford - Mission, British Columbia": {
+   "closing_rate": 67.6,
+   "closing_rate_2019": 56.7,
+   "opening_rate": 67.7,
+   "net_rate": 0.1,
+   "active_change_since_2019": 9.7,
+   "active_latest": 5838
+  },
+  "Barrie, Ontario": {
+   "closing_rate": 60.0,
+   "closing_rate_2019": 51.4,
+   "opening_rate": 60.4,
+   "net_rate": 0.4,
+   "active_change_since_2019": 5.9,
+   "active_latest": 5177
+  },
+  "Belleville, Ontario": {
+   "closing_rate": 49.5,
+   "closing_rate_2019": 49.1,
+   "opening_rate": 48.5,
+   "net_rate": -1.0,
+   "active_change_since_2019": -3.1,
+   "active_latest": 2291
+  },
+  "Brantford, Ontario": {
+   "closing_rate": 61.6,
+   "closing_rate_2019": 48.0,
+   "opening_rate": 60.9,
+   "net_rate": -0.7,
+   "active_change_since_2019": 6.5,
+   "active_latest": 3324
+  },
+  "Calgary, Alberta": {
+   "closing_rate": 67.8,
+   "closing_rate_2019": 65.9,
+   "opening_rate": 69.8,
+   "net_rate": 2.0,
+   "active_change_since_2019": 9.1,
+   "active_latest": 47049
+  },
+  "Edmonton, Alberta": {
+   "closing_rate": 64.4,
+   "closing_rate_2019": 63.4,
+   "opening_rate": 66.7,
+   "net_rate": 2.3,
+   "active_change_since_2019": 5.9,
+   "active_latest": 39933
+  },
+  "Greater Sudbury, Ontario": {
+   "closing_rate": 46.5,
+   "closing_rate_2019": 41.6,
+   "opening_rate": 47.2,
+   "net_rate": 0.7,
+   "active_change_since_2019": 0.2,
+   "active_latest": 3482
+  },
+  "Guelph, Ontario": {
+   "closing_rate": 53.6,
+   "closing_rate_2019": 47.1,
+   "opening_rate": 53.4,
+   "net_rate": -0.2,
+   "active_change_since_2019": 2.3,
+   "active_latest": 4101
+  },
+  "Halifax, Nova Scotia": {
+   "closing_rate": 50.5,
+   "closing_rate_2019": 45.1,
+   "opening_rate": 53.0,
+   "net_rate": 2.5,
+   "active_change_since_2019": 16.8,
+   "active_latest": 11398
+  },
+  "Hamilton, Ontario": {
+   "closing_rate": 58.3,
+   "closing_rate_2019": 52.0,
+   "opening_rate": 58.6,
+   "net_rate": 0.3,
+   "active_change_since_2019": 3.9,
+   "active_latest": 18319
+  },
+  "Kelowna, British Columbia": {
+   "closing_rate": 55.5,
+   "closing_rate_2019": 55.6,
+   "opening_rate": 56.2,
+   "net_rate": 0.7,
+   "active_change_since_2019": 9.6,
+   "active_latest": 7432
+  },
+  "Kingston, Ontario": {
+   "closing_rate": 53.2,
+   "closing_rate_2019": 43.8,
+   "opening_rate": 53.6,
+   "net_rate": 0.4,
+   "active_change_since_2019": 4.6,
+   "active_latest": 3940
+  },
+  "Kitchener - Cambridge - Waterloo, Ontario": {
+   "closing_rate": 60.3,
+   "closing_rate_2019": 47.3,
+   "opening_rate": 60.4,
+   "net_rate": 0.1,
+   "active_change_since_2019": 3.3,
+   "active_latest": 13297
+  },
+  "Lethbridge, Alberta": {
+   "closing_rate": 49.7,
+   "closing_rate_2019": 45.7,
+   "opening_rate": 51.2,
+   "net_rate": 1.5,
+   "active_change_since_2019": 4.0,
+   "active_latest": 3518
+  },
+  "London, Ontario": {
+   "closing_rate": 54.3,
+   "closing_rate_2019": 46.4,
+   "opening_rate": 55.4,
+   "net_rate": 1.1,
+   "active_change_since_2019": 5.4,
+   "active_latest": 11838
+  },
+  "Moncton, New Brunswick": {
+   "closing_rate": 45.8,
+   "closing_rate_2019": 41.7,
+   "opening_rate": 47.6,
+   "net_rate": 1.8,
+   "active_change_since_2019": 8.0,
+   "active_latest": 4210
+  },
+  "Montréal, Quebec": {
+   "closing_rate": 48.3,
+   "closing_rate_2019": 46.5,
+   "opening_rate": 48.0,
+   "net_rate": -0.3,
+   "active_change_since_2019": 4.0,
+   "active_latest": 105544
+  },
+  "Oshawa, Ontario": {
+   "closing_rate": 67.6,
+   "closing_rate_2019": 54.6,
+   "opening_rate": 67.9,
+   "net_rate": 0.3,
+   "active_change_since_2019": 15.0,
+   "active_latest": 7284
+  },
+  "Ottawa - Gatineau, Ontario/Quebec": {
+   "closing_rate": 51.9,
+   "closing_rate_2019": 48.9,
+   "opening_rate": 52.1,
+   "net_rate": 0.2,
+   "active_change_since_2019": 7.0,
+   "active_latest": 30553
+  },
+  "Peterborough, Ontario": {
+   "closing_rate": 49.0,
+   "closing_rate_2019": 45.6,
+   "opening_rate": 48.9,
+   "net_rate": -0.1,
+   "active_change_since_2019": 11.8,
+   "active_latest": 2995
+  },
+  "Québec, Quebec": {
+   "closing_rate": 33.5,
+   "closing_rate_2019": 36.4,
+   "opening_rate": 34.7,
+   "net_rate": 1.2,
+   "active_change_since_2019": 11.2,
+   "active_latest": 20443
+  },
+  "Regina, Saskatchewan": {
+   "closing_rate": 52.2,
+   "closing_rate_2019": 51.8,
+   "opening_rate": 52.7,
+   "net_rate": 0.5,
+   "active_change_since_2019": 5.7,
+   "active_latest": 6222
+  },
+  "Saguenay, Quebec": {
+   "closing_rate": 31.0,
+   "closing_rate_2019": 36.3,
+   "opening_rate": 31.2,
+   "net_rate": 0.2,
+   "active_change_since_2019": -1.5,
+   "active_latest": 3615
+  },
+  "Saint John, New Brunswick": {
+   "closing_rate": 47.6,
+   "closing_rate_2019": 43.3,
+   "opening_rate": 49.0,
+   "net_rate": 1.4,
+   "active_change_since_2019": 3.8,
+   "active_latest": 3005
+  },
+  "Saskatoon, Saskatchewan": {
+   "closing_rate": 52.8,
+   "closing_rate_2019": 55.5,
+   "opening_rate": 54.4,
+   "net_rate": 1.6,
+   "active_change_since_2019": 7.0,
+   "active_latest": 8335
+  },
+  "Sherbrooke, Quebec": {
+   "closing_rate": 37.6,
+   "closing_rate_2019": 37.0,
+   "opening_rate": 38.2,
+   "net_rate": 0.6,
+   "active_change_since_2019": 10.0,
+   "active_latest": 5548
+  },
+  "St. Catharines - Niagara, Ontario": {
+   "closing_rate": 58.3,
+   "closing_rate_2019": 49.3,
+   "opening_rate": 58.3,
+   "net_rate": 0.0,
+   "active_change_since_2019": 2.7,
+   "active_latest": 8956
+  },
+  "St. John's, Newfoundland and Labrador": {
+   "closing_rate": 50.6,
+   "closing_rate_2019": 47.5,
+   "opening_rate": 50.8,
+   "net_rate": 0.2,
+   "active_change_since_2019": -1.4,
+   "active_latest": 5872
+  },
+  "Thunder Bay, Ontario": {
+   "closing_rate": 46.3,
+   "closing_rate_2019": 43.0,
+   "opening_rate": 47.0,
+   "net_rate": 0.7,
+   "active_change_since_2019": 0.4,
+   "active_latest": 2838
+  },
+  "Toronto, Ontario": {
+   "closing_rate": 68.2,
+   "closing_rate_2019": 61.4,
+   "opening_rate": 67.9,
+   "net_rate": -0.3,
+   "active_change_since_2019": 1.8,
+   "active_latest": 187893
+  },
+  "Trois-Rivières, Quebec": {
+   "closing_rate": 31.8,
+   "closing_rate_2019": 36.7,
+   "opening_rate": 32.3,
+   "net_rate": 0.5,
+   "active_change_since_2019": 6.7,
+   "active_latest": 3747
+  },
+  "Vancouver, British Columbia": {
+   "closing_rate": 63.3,
+   "closing_rate_2019": 59.5,
+   "opening_rate": 62.6,
+   "net_rate": -0.7,
+   "active_change_since_2019": 5.9,
+   "active_latest": 89062
+  },
+  "Victoria, British Columbia": {
+   "closing_rate": 51.8,
+   "closing_rate_2019": 52.0,
+   "opening_rate": 52.4,
+   "net_rate": 0.6,
+   "active_change_since_2019": 5.1,
+   "active_latest": 11329
+  },
+  "Windsor, Ontario": {
+   "closing_rate": 56.5,
+   "closing_rate_2019": 47.3,
+   "opening_rate": 57.1,
+   "net_rate": 0.6,
+   "active_change_since_2019": 22.8,
+   "active_latest": 8897
+  },
+  "Winnipeg, Manitoba": {
+   "closing_rate": 53.0,
+   "closing_rate_2019": 52.7,
+   "opening_rate": 54.1,
+   "net_rate": 1.1,
+   "active_change_since_2019": 7.8,
+   "active_latest": 19328
+  }
+ },
+ "ontario_by_industry": {
+  "All business": {
+   "closing_rate": 63.7,
+   "closing_rate_2019": 56.2,
+   "exit_rate": 24.1,
+   "active_change_since_2019": 2.8
+  },
+  "Tourism industry": {
+   "closing_rate": 58.3,
+   "closing_rate_2019": 48.3,
+   "exit_rate": null,
+   "active_change_since_2019": 3.6
+  },
+  "Accommodation and food services": {
+   "closing_rate": 58.1,
+   "closing_rate_2019": 45.2,
+   "exit_rate": null,
+   "active_change_since_2019": 6.6
+  },
+  "Restaurants and bars": {
+   "closing_rate": 56.4,
+   "closing_rate_2019": 42.4,
+   "exit_rate": null,
+   "active_change_since_2019": 6.7
+  },
+  "Accommodation": {
+   "closing_rate": 58.6,
+   "closing_rate_2019": 62.8,
+   "exit_rate": null,
+   "active_change_since_2019": 3.9
+  },
+  "Recreation and entertainment": {
+   "closing_rate": 65.6,
+   "closing_rate_2019": 69.4,
+   "exit_rate": null,
+   "active_change_since_2019": -0.2
+  },
+  "Retail trade": {
+   "closing_rate": 49.1,
+   "closing_rate_2019": 41.6,
+   "exit_rate": null,
+   "active_change_since_2019": -1.0
+  }
+ }
+}
