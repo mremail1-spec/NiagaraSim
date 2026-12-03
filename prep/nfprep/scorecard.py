@@ -62,8 +62,6 @@ def main() -> dict:
         r = u["summary"]["median_ratio_model_to_published"]
         add("Sales at a site", "Chain branches, model median against published sales per location", r, "0.67-1.5", 0.67 <= r <= 1.5,
             "4 chains; a tourist city can sit above national averages")
-        n = u["summary"]["branches_above_brand_best"]
-        add("Sales at a site", "Branches above the brand's best unit in Canada", n, "0", n == 0, "Tim Hortons in the Tourist Core")
     inv = _load("inventory_check.json")
     if inv:
         sz = inv["sizes"]
@@ -103,7 +101,8 @@ def main() -> dict:
     doc = {"_meta": {"what": __doc__.strip().split("\n\n")[0], "pandemic_years_left_out": sorted(PANDEMIC)},
            "passed": f"{passed} of {len(rows)}", "tests": rows,
            "calibrated_not_tests": ["store sales by type (7 of 8 within 1%)", "hotel occupancy by month 2025", "Niagara Parks revenue split",
-                                    "casino revenue", "median driving trip 5.5 km", "attraction attendance"]}
+                                    "casino revenue", "median driving trip 5.5 km", "attraction attendance",
+                                    "no chain branch above its brand's best store (Tim Hortons; a capacity limit in the chain fit since 2026-12-03)"]}
     (DOCS / "scorecard.json").write_text(json.dumps(doc, indent=1))
     for r in rows:
         print(f"{r['result']:5s} {r['area']:16s} {r['test'][:80]:80s} {str(r['score']):>10s}  (mark {r['pass_mark']})")

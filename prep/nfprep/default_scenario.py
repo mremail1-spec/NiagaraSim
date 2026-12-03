@@ -50,7 +50,10 @@ FIXED = {"beta_mult": 1.0, "outings_mult": 1.0, "visitors_mult": 1.0}
 
 def fit_brands(city: dict, beta: float, rounds: int = 8, hold_out: str | None = None) -> dict:
     """Each chain's pull, fitted so its branches' median sales match its published sales per store.
-    Spending stays in the same kind of business; it moves between the chain and its competitors."""
+    Spending stays in the same kind of business; it moves between the chain and its competitors.
+    Where the brand also publishes its best store (`high`, e.g. Tim Hortons' franchise disclosure), no branch may
+    sell more: a counter serves only so many people, so a branch above it loses pull and its overflow goes to the
+    competitors around it (capacity, not a preference)."""
     import csv, math, re, subprocess, tempfile
     import numpy as np
     bench = json.loads((DATA_DIR / "public_unit_sales_2025.json").read_text())["brands"]
@@ -89,8 +92,13 @@ def fit_brands(city: dict, beta: float, rounds: int = 8, hold_out: str | None = 
             step = (1.0 / max(ratios[k], 1e-3)) ** 0.7          # damped: competitors react
             step = min(max(step, 0.25), 4.0)
             mult[k] *= step
+            high = bench[k].get("high")
             for i in ids:
                 b["format_weight"][i] *= step
+                if high and rev.get(i, 0) > high:                # over the brand's best store: capacity
+                    b["format_weight"][i] *= min(1.0, (high / rev[i]) ** 0.8)
+            if high:
+                ratios[k + " branches over best store"] = sum(rev.get(i, 0) > high * 1.02 for i in ids)
     print("chain sales per store, model / published, by round:")
     for h in hist:
         print("  ", h)
