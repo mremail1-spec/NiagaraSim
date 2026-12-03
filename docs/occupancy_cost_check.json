@@ -1,0 +1,321 @@
+{
+ "_meta": {
+  "what": "Property taxes and rents in Niagara Falls: what businesses pay to occupy space, and how far asking prices have run above the values property is taxed on.",
+  "sources": {
+   "tax_rates": "City of Niagara Falls tax rate tables 2022-2026 (niagarafalls.ca, government data); urban service area totals (City + Region + transit + waste + education)",
+   "listings": "36 commercial properties for sale on MLS, 19 Nov 2026 (data/real_estate/niagara_falls_commercial_listings_2026-11.json): asking price, annual taxes, building area",
+   "rents": "data/real_estate: 41 lease listings and 10 in-place rents (third party)"
+  },
+  "assessment_note": "Ontario has not reassessed since the 2016 valuation date (MPAC values frozen for the 2017-2026 tax years), so a property's taxes follow its 2016 value times the year's rate. Implied assessment = taxes / rate: approximate (mixed-use and partial-year taxes blur it)."
+ },
+ "tax_rate_total_pct": {
+  "commercial_occupied": {
+   "2022": 2.949761,
+   "2023": 3.225695,
+   "2024": 3.342746,
+   "2025": 3.509053,
+   "2026": 3.648706
+  },
+  "commercial_vacant_land": {
+   "2022": 2.639296,
+   "2023": 3.049767,
+   "2025": 3.509053
+  },
+  "residential": {
+   "2022": 1.346015,
+   "2023": 1.505063,
+   "2024": 1.572532,
+   "2025": 1.668391,
+   "2026": 1.748888
+  }
+ },
+ "tax_findings": {
+  "commercial_rate_rise_2022_2026_pct": 23.7,
+  "residential_rate_rise_2022_2026_pct": 29.9,
+  "commercial_over_residential_2026": 2.09,
+  "vacant_land_discount": "2022: vacant commercial land taxed 11% below occupied; by 2025 the same rate (land held empty for development pays full rate)"
+ },
+ "listings": {
+  "n_used": 23,
+  "median_price_over_2016_assessment": 4.89,
+  "median_tax_per_sqft_building": 2.05,
+  "rows": [
+   {
+    "addr": "5936 MAIN Street",
+    "com": "216 - Dorchester",
+    "use": "Commercial Retail",
+    "price": 1689000.0,
+    "taxes": 6839.16,
+    "year": "2026",
+    "assessed_2016": 187441,
+    "price_over_assessed": 9.01,
+    "tax_psf": 0.52,
+    "sqft": 13240.0
+   },
+   {
+    "addr": "4291 Simcoe Street",
+    "com": "210 - Downtown",
+    "use": "Investment",
+    "price": 1800000.0,
+    "taxes": 8272.59,
+    "year": "2026",
+    "assessed_2016": 226727,
+    "price_over_assessed": 7.94,
+    "tax_psf": 2.05,
+    "sqft": 4036.0
+   },
+   {
+    "addr": "5377 Kitchener Street",
+    "com": "214 - Clifton Hill",
+    "use": "Land",
+    "price": 2000000.0,
+    "taxes": 9029.0,
+    "year": "2025",
+    "assessed_2016": 257306,
+    "price_over_assessed": 7.77,
+    "tax_psf": 0.88,
+    "sqft": 10233.0
+   },
+   {
+    "addr": "5932 Carlton Avenue",
+    "com": "216 - Dorchester",
+    "use": "Investment",
+    "price": 520000.0,
+    "taxes": 2636.0,
+    "year": "2025",
+    "assessed_2016": 75120,
+    "price_over_assessed": 6.92,
+    "tax_psf": 2.3,
+    "sqft": 1147.0
+   },
+   {
+    "addr": "4548 Victoria Avenue",
+    "com": "210 - Downtown",
+    "use": "Investment",
+    "price": 399900.0,
+    "taxes": 2059.0,
+    "year": "2025",
+    "assessed_2016": 58677,
+    "price_over_assessed": 6.82,
+    "tax_psf": 1.07,
+    "sqft": 1916.0
+   },
+   {
+    "addr": "5544 Mcleod Road",
+    "com": "220 - Oldfield",
+    "use": "Investment",
+    "price": 5995000.0,
+    "taxes": 31751.0,
+    "year": "2025",
+    "assessed_2016": 904831,
+    "price_over_assessed": 6.63,
+    "tax_psf": null,
+    "sqft": null
+   },
+   {
+    "addr": "4770 Victoria Avenue",
+    "com": "210 - Downtown",
+    "use": "Land",
+    "price": 998000.0,
+    "taxes": 5582.0,
+    "year": "2025",
+    "assessed_2016": 159074,
+    "price_over_assessed": 6.27,
+    "tax_psf": 0.34,
+    "sqft": 16351.0
+   },
+   {
+    "addr": "4020 Main Street",
+    "com": "223 - Chippawa",
+    "use": "Commercial Retail",
+    "price": 669000.0,
+    "taxes": 4105.0,
+    "year": "2026",
+    "assessed_2016": 112506,
+    "price_over_assessed": 5.95,
+    "tax_psf": null,
+    "sqft": null
+   },
+   {
+    "addr": "5815 Main Street",
+    "com": "215 - Hospital",
+    "use": "Commercial Retail",
+    "price": 1249900.0,
+    "taxes": 8069.0,
+    "year": "2026",
+    "assessed_2016": 221147,
+    "price_over_assessed": 5.65,
+    "tax_psf": 5.24,
+    "sqft": 1539.0
+   },
+   {
+    "addr": "Lot 23 Oakwood Drive",
+    "com": "217 - Arad/Fallsview",
+    "use": "Land",
+    "price": 1750000.0,
+    "taxes": 11689.0,
+    "year": "2026",
+    "assessed_2016": 320360,
+    "price_over_assessed": 5.46,
+    "tax_psf": null,
+    "sqft": null
+   },
+   {
+    "addr": "8163 Cummington Square E",
+    "com": "223 - Chippawa",
+    "use": "Investment",
+    "price": 2498800.0,
+    "taxes": 16112.5,
+    "year": "2025",
+    "assessed_2016": 459169,
+    "price_over_assessed": 5.44,
+    "tax_psf": 1.78,
+    "sqft": 9028.0
+   },
+   {
+    "addr": "5024 Centre Street",
+    "com": "214 - Clifton Hill",
+    "use": "Commercial Retail",
+    "price": 899900.0,
+    "taxes": 6459.0,
+    "year": "2025",
+    "assessed_2016": 184067,
+    "price_over_assessed": 4.89,
+    "tax_psf": 10.77,
+    "sqft": 600.0
+   },
+   {
+    "addr": "4107 Portage Road",
+    "com": "211 - Cherrywood",
+    "use": "Commercial Retail",
+    "price": 799000.0,
+    "taxes": 6023.0,
+    "year": "2025",
+    "assessed_2016": 171642,
+    "price_over_assessed": 4.66,
+    "tax_psf": 5.48,
+    "sqft": 1100.0
+   },
+   {
+    "addr": "6535 Thorold Stone Road",
+    "com": "206 - Stamford",
+    "use": "Commercial Retail",
+    "price": 2999000.0,
+    "taxes": 23000.0,
+    "year": "2025",
+    "assessed_2016": 655447,
+    "price_over_assessed": 4.58,
+    "tax_psf": 3.83,
+    "sqft": 6000.0
+   },
+   {
+    "addr": "5470 + 5480 Victoria Avenue",
+    "com": "214 - Clifton Hill",
+    "use": "Commercial Retail",
+    "price": 2888000.0,
+    "taxes": 22177.21,
+    "year": "2025",
+    "assessed_2016": 632000,
+    "price_over_assessed": 4.57,
+    "tax_psf": null,
+    "sqft": null
+   },
+   {
+    "addr": "4898 VICTORIA Avenue",
+    "com": "210 - Downtown",
+    "use": "Commercial Retail",
+    "price": 2300000.0,
+    "taxes": 19753.98,
+    "year": "2026",
+    "assessed_2016": 541397,
+    "price_over_assessed": 4.25,
+    "tax_psf": 1.98,
+    "sqft": 10000.0
+   },
+   {
+    "addr": "5842 Ferry Street S",
+    "com": "216 - Dorchester",
+    "use": "Commercial Retail",
+    "price": 1099999.0,
+    "taxes": 10701.0,
+    "year": "2025",
+    "assessed_2016": 304954,
+    "price_over_assessed": 3.61,
+    "tax_psf": 1.63,
+    "sqft": 6545.0
+   },
+   {
+    "addr": "4880 Victoria Avenue",
+    "com": "210 - Downtown",
+    "use": "Commercial Retail",
+    "price": 1500000.0,
+    "taxes": 15545.1,
+    "year": "2025",
+    "assessed_2016": 443000,
+    "price_over_assessed": 3.39,
+    "tax_psf": 1.57,
+    "sqft": 9900.0
+   },
+   {
+    "addr": "7797 Lundys Lane",
+    "com": "213 - Ascot",
+    "use": "Land",
+    "price": 2799900.0,
+    "taxes": 34160.89,
+    "year": "2025",
+    "assessed_2016": 973507,
+    "price_over_assessed": 2.88,
+    "tax_psf": null,
+    "sqft": null
+   },
+   {
+    "addr": "7004 Lundy’s Lane",
+    "com": "216 - Dorchester",
+    "use": "Commercial Retail",
+    "price": 799900.0,
+    "taxes": 11425.0,
+    "year": "2025",
+    "assessed_2016": 325586,
+    "price_over_assessed": 2.46,
+    "tax_psf": 13.4,
+    "sqft": 852.38
+   },
+   {
+    "addr": "5890 Main Street",
+    "com": "216 - Dorchester",
+    "use": "Commercial Retail",
+    "price": 1499990.0,
+    "taxes": 22876.7,
+    "year": "2026",
+    "assessed_2016": 626981,
+    "price_over_assessed": 2.39,
+    "tax_psf": 2.9,
+    "sqft": 7900.0
+   },
+   {
+    "addr": "0 OAKWOOD DR",
+    "com": "221 - Marineland",
+    "use": "Land",
+    "price": 1499000.0,
+    "taxes": 23789.56,
+    "year": "2026",
+    "assessed_2016": 652000,
+    "price_over_assessed": 2.3,
+    "tax_psf": null,
+    "sqft": null
+   },
+   {
+    "addr": "5400 Portage Road 603-604",
+    "com": "215 - Hospital",
+    "use": "Office",
+    "price": 297000.0,
+    "taxes": 4549.0,
+    "year": "2025",
+    "assessed_2016": 129636,
+    "price_over_assessed": 2.29,
+    "tax_psf": 3.75,
+    "sqft": 1213.0
+   }
+  ]
+ }
+}
