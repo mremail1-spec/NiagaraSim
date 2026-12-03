@@ -284,6 +284,13 @@
      "tex": "tex/a5306f7f64_w4.jpg",
      "bottom_m": 0.0,
      "top_m": 5.4
+    },
+    "5": {
+     "tex": "tex/a5306f7f64_w5.jpg",
+     "bottom_m": 0.0,
+     "top_m": 5.4,
+     "from_m": 62.08,
+     "to_m": 75.09
     }
    }
   },

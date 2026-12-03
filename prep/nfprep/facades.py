@@ -101,6 +101,8 @@ def main():
         ring = buildings[bid]
         (ax, ay), (bx, by) = ring[k], ring[(k + 1) % len(ring)]
         wall_w = math.hypot(bx - ax, by - ay)
+        f0, f1 = float(e.get("from_m", 0)), float(e.get("to_m") or wall_w)   # part of a long wall
+        wall_w = max(0.5, min(f1, wall_w) - f0)
         v0, v1 = float(e.get("bottom_m", 0)), min(heights[bid], float(e.get("top_m") or heights[bid]))
         wall_h = max(0.5, v1 - v0)
         img = ImageOps.exif_transpose(Image.open(DATA / "photos" / e["file"])).convert("RGB")
@@ -113,7 +115,8 @@ def main():
         tex_dir.mkdir(parents=True, exist_ok=True)
         name = f"{bid}_w{k}.jpg"
         tex.save(tex_dir / name, "JPEG", quality=85)          # a fresh file: no GPS or camera details
-        out.setdefault(bid, {"walls": {}})["walls"][str(k)] = {"tex": f"tex/{name}", "bottom_m": v0, "top_m": v1}
+        out.setdefault(bid, {"walls": {}})["walls"][str(k)] = {"tex": f"tex/{name}", "bottom_m": v0, "top_m": v1,
+                                                               **({"from_m": f0, "to_m": f0 + wall_w} if "from_m" in e else {})}
         if src == "mapillary":
             credits.append({"building": bid, "wall": k, "credit": e.get("credit", ""), "image_id": e.get("image_id", ""), "licence": "CC BY-SA 4.0"})
     for m in models:

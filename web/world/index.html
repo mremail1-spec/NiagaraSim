@@ -1195,7 +1195,9 @@ function photoWallMesh(b, k, ph, overlay) {
   if (((ax + bx) / 2 - b.cx) * -nx + ((az + bz) / 2 - b.cz) * -nz < 0) { nx = -nx; nz = -nz; }
   const out = overlay ? 0.08 : 0.04, y0 = ph.v0 ?? 0, y1 = Math.min(b.h, ph.v1 || b.h);
   const g = new THREE.BufferGeometry();
-  const A = [ax - nx * out, az - nz * out], C = [bx - nx * out, bz - nz * out];
+  // a photo of part of a long wall: from f0 to f1 metres along it (from its first corner)
+  const ux = (bx - ax) / len, uz = (bz - az) / len, f0 = ph.f0 ?? 0, f1 = ph.f1 ?? len;
+  const A = [ax + ux * f0 - nx * out, az + uz * f0 - nz * out], C = [ax + ux * f1 - nx * out, az + uz * f1 - nz * out];
   g.setAttribute("position", new THREE.Float32BufferAttribute([A[0], y0, A[1], C[0], y0, C[1], C[0], y1, C[1], A[0], y0, A[1], C[0], y1, C[1], A[0], y1, A[1]], 3));
   g.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1], 2));
   g.computeVertexNormals();
@@ -2359,7 +2361,7 @@ async function boot() {
   TOWERS = IDX.skyline.map((b) => addBuilding(b, 0, true));
   bar.style.width = "45%";
   bar.style.width = "70%";
-  try { const a = await getFile("appearance.json", 3); if (a.ok) { const A = await a.json(); for (const [bid, v] of Object.entries(A.buildings || {})) { for (const [k, w] of Object.entries(v.walls || {})) appearance.walls.set(wallKey(bid, +k), { src: w.tex, v0: w.bottom_m, v1: w.top_m }); if (v.model) appearance.models.set(bid, v.model); if (v.spec) appearance.specs.set(bid, v.spec); } appearance.places = A.places || []; for (const c of (A._meta && A._meta.credits) || []) appearance.credits.set(wallKey(c.building, +c.wall), c.credit); } } catch {}
+  try { const a = await getFile("appearance.json", 3); if (a.ok) { const A = await a.json(); for (const [bid, v] of Object.entries(A.buildings || {})) { for (const [k, w] of Object.entries(v.walls || {})) appearance.walls.set(wallKey(bid, +k), { src: w.tex, v0: w.bottom_m, v1: w.top_m, f0: w.from_m, f1: w.to_m }); if (v.model) appearance.models.set(bid, v.model); if (v.spec) appearance.specs.set(bid, v.spec); } appearance.places = A.places || []; for (const c of (A._meta && A._meta.credits) || []) appearance.credits.set(wallKey(c.building, +c.wall), c.credit); } } catch {}
   buildGlobal();
   const [sx, sz] = llToXZ(JUMPS[0][1], JUMPS[0][2]);
   player.x = sx; player.z = sz;

@@ -1834,6 +1834,44 @@
    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 364742844955676)",
    "coverage": 1.0,
    "status": "rejected by Gemini: The image is oriented vertically upside down and mostly contains sky rather than a building facade."
+  },
+  {
+   "file": "owner/captures/20261203144154_76lz.jpg",
+   "source": "owner",
+   "building": "a5306f7f64",
+   "wall": 5,
+   "corners": [
+    [
+     0.0069,
+     0.3177
+    ],
+    [
+     0.9931,
+     0.2884
+    ],
+    [
+     0.9785,
+     0.6146
+    ],
+    [
+     0.0017,
+     0.6029
+    ]
+   ],
+   "bottom_m": 0,
+   "top_m": 5.4,
+   "from_m": 62.08,
+   "to_m": 75.09,
+   "date": "2026-12-03",
+   "capture_id": "20261203144154_76lz",
+   "credit": "Photo: project owner",
+   "signs": [
+    "Desi Road",
+    "DESI ROAD.",
+    "DESI KHANA."
+   ],
+   "matched": "sign 'Desi Road' = business 'Desi Road - Niagara Falls'; GPS +-14 m",
+   "status": "to check"
   }
  ]
 }
