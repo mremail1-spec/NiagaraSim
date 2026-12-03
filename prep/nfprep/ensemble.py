@@ -217,7 +217,8 @@ class Facts:
                 a = np.argsort(np.argsort([x for x, _ in v])); bb = np.argsort(np.argsort([y for _, y in v]))
                 cs.append(float(np.corrcoef(a, bb)[0, 1])); ws.append(len(v))
         r["staff_rank_corr"] = float(np.average(cs, weights=ws)) if ws else float("nan")
-        # known closures: closed businesses' 2025 revenue rank within their kind (0.5 = no signal)
+        # known closures: closed businesses' 2025 revenue rank within their kind (0.5 = no signal). A diagnostic only, never
+        # a fit target: closures here are often about land, redevelopment or debt, not customers (data/insolvency_cases.json)
         pct = np.full(self.n, np.nan)
         for c in np.unique(self.cat):
             idx = np.where((self.cat == c) & ~self.external)[0]

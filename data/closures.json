@@ -2,7 +2,8 @@
  "_meta": {
   "what": "Businesses known to have closed, with the month they closed (closed_from) where known. Simulations of earlier years keep them; forward estimates (outlooks, forecasts for a new business) treat them as closed from that month. Google Places closures (data/google_places.json, CLOSED_PERMANENTLY) are added by the build with closed_from = the date Google was checked, because Google does not say when they closed.",
   "fields": "key = the business's OpenStreetMap id (or source:name:address); closed_from = YYYY-MM; evidence = what shows it; source = who observed it.",
-  "renamed": "Businesses that changed name or brand but kept trading at the same place: never closed; the build uses the new name (so prices and ratings match the new listing)."
+  "renamed": "Businesses that changed name or brand but kept trading at the same place: never closed; the build uses the new name (so prices and ratings match the new listing).",
+  "cause": "Why it closed, where known: land_or_redevelopment (the site was sold, assembled or repurposed), lease_or_landlord, owner_decision (retirement, franchise not renewed, moved), debt (insolvency driven by financing, not trading), low_sales (shown to have too few customers), unknown. A closure is evidence about customers only when its cause is low_sales: court files and news show many Niagara Falls closures come from land and debt (data/insolvency_cases.json). Google's 'permanently closed' listings carry no cause (unknown)."
  },
  "closures": [
   {
@@ -11,7 +12,9 @@
    "address": "6889 Lundy's Ln",
    "closed_from": "2026-11",
    "evidence": "Closing notice on the door: 'After 19 wonderful years ... we announce the closing of our Johnny Rocco's Niagara Falls' (photo data/sources/closures/johnny_roccos_6889_lundys_ln_2026-11-24.jpg). Google still listed it as open on 2026-11-23.",
-   "source": "owner, first-hand, 2026-11-24"
+   "source": "owner, first-hand, 2026-11-24",
+   "cause": "unknown",
+   "cause_evidence": "no reason given on the notice or sign"
   },
   {
    "key": "licence:RS:Brother's Tiffin And Restaurant:6179 Lundy's Ln",
@@ -19,7 +22,9 @@
    "address": "6179 Lundy's Ln",
    "closed_from": "2026-12",
    "evidence": "The restaurant unit at the front of the Highlander Inn is empty, with a 'FOR RENT - RESTAURANT' sign in the window (photo data/sources/closures/brothers_tiffin_6179_lundys_ln_for_rent_2026-12.jpg). Closing month unknown: the month observed is used.",
-   "source": "owner, first-hand, 2026-12-03"
+   "source": "owner, first-hand, 2026-12-03",
+   "cause": "unknown",
+   "cause_evidence": "no reason given on the notice or sign"
   }
  ],
  "renamed": [

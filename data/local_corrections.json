@@ -49,7 +49,9 @@
    "address": "4950 CLIFTON HL",
    "closed_from": "2026-01",
    "reported_by": "missing from OpenStreetMap; traded about 20 years until 5 Jan 2026",
-   "closed_source": "BlogTO 2026-01 (blogto.com/eat_drink/2026/01/tim-hortons-clifton-hill-ontario-closed), insauga; site redeveloped (now Gizmos Wax Hands), Tim Hortons said not staffing; found by the owner"
+   "closed_source": "BlogTO 2026-01 (blogto.com/eat_drink/2026/01/tim-hortons-clifton-hill-ontario-closed), insauga; site redeveloped (now Gizmos Wax Hands), Tim Hortons said not staffing; found by the owner",
+   "closure_cause": "land_or_redevelopment",
+   "closure_cause_evidence": "space repurposed by the property owner (now Gizmos Wax Hands); Tim Hortons said not staffing"
   }
  ],
  "vacant": [

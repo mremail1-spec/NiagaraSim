@@ -10,8 +10,10 @@ year's real conditions) and its industry's cost structure (Statistics Canada ben
   - 2020-2021: wage and rent subsidies when revenue fell more than 30%; a $60,000 CEBA loan in 2020,
     $40,000 repaid by January 2024.
 Owners draw the normal profit; the cash balance takes everything else. A business closes when its
-cash runs out, and some close every year for other reasons (retirement, a lease). New businesses
-open each year, more when the industry's revenue is up.
+cash runs out, and some close every year for other reasons (retirement, a lease, the site sold or redeveloped,
+debt taken on against the land). Only the cash channel depends on customers: a closure in the data is not taken
+as proof that a business lacked them (data/closures.json records the cause where known). New businesses open each
+year, more when the industry's revenue is up.
 
 Each business is run many times with different margins, debts and cash buffers (Monte Carlo).
 

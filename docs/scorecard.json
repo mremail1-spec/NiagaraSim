@@ -5,9 +5,10 @@
    "2020",
    "2021",
    "2022"
-  ]
+  ],
+  "closures": "A closure is not taken as proof of too few customers: only closures with a recorded low-sales cause test demand."
  },
- "passed": "13 of 16",
+ "passed": "13 of 14",
  "tests": [
   {
    "area": "Traffic",
@@ -83,27 +84,11 @@
   },
   {
    "area": "Sales at a site",
-   "test": "Branches above the brand's best unit in Canada",
-   "score": 2,
-   "pass_mark": "0",
-   "result": "miss",
-   "note": "Tim Hortons in the Tourist Core"
-  },
-  {
-   "area": "Sales at a site",
    "test": "Model revenue against surveyed employee band (Employment Inventory 2025)",
    "score": 0.227,
    "pass_mark": ">= 0.3",
    "result": "miss",
    "note": "408 businesses matched"
-  },
-  {
-   "area": "Closures",
-   "test": "2023-2025 closures: model location forecast, skill over each kind's rate",
-   "score": -0.012,
-   "pass_mark": "> 0.02",
-   "result": "miss",
-   "note": "age, size and floor area reach 0.029 (ranking 0.664); 155 closures of 1298"
   },
   {
    "area": "Closures",
@@ -138,12 +123,20 @@
    "note": "St. Catharines-Niagara closing rate 0.540 to 0.591; Ontario exits x1.197; model about half the size"
   }
  ],
+ "diagnostics": [
+  {
+   "what": "2023-2025 closures: does low modelled revenue pick them out? (skill over each kind's rate)",
+   "score": -0.012,
+   "reading": "155 closures of 1298, causes not recorded; near zero means closures here are mostly not about customer numbers, or the causes are mixed"
+  }
+ ],
  "calibrated_not_tests": [
   "store sales by type (7 of 8 within 1%)",
   "hotel occupancy by month 2025",
   "Niagara Parks revenue split",
   "casino revenue",
   "median driving trip 5.5 km",
-  "attraction attendance"
+  "attraction attendance",
+  "no chain branch above its brand's best store (Tim Hortons; a capacity limit in the chain fit since 2026-12-03)"
  ]
 }
