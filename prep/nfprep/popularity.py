@@ -126,7 +126,7 @@ def main() -> dict:
             miss.append({"name": b["name"][i], "address": b["address"][i], "kind": k, "reviews": n[i], "rating": rated[i][1],
                          "pull_change": round(b["format_weight"][i] / start[i], 2), "reviews_vs_model": round(math.exp(r), 2),
                          "tourist_share_model": round(tour.get(i, 0) / max(res.get(i, 0) + tour.get(i, 0), 1), 2)})
-    miss.sort(key=lambda x: -abs(math.log(x["reviews_vs_model"])))
+    miss.sort(key=lambda x: -abs(math.log(max(x["reviews_vs_model"], 0.005))))
     rr = [(rated[i][1], math.log(b["format_weight"][i] / start[i])) for i in rated if b["format_weight"][i] != start[i]]
     doc = {"_meta": {"what": __doc__.strip().split("\n\n")[0], "source": "Google Places ratings and review counts (data/google_places.json, 2026-11 and 2026-12)",
                      "rated_businesses_used": len(rated), "rounds": ROUNDS},
