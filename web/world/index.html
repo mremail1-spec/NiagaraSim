@@ -171,8 +171,10 @@ import { N8AOPass } from "n8ao";
 
 // ---------------------------------------------------------------- constants
 const CHUNK = 200;              // metres per streaming chunk
-const LOAD_R = 900;             // build chunks within this distance
-const DROP_R = 1250;            // dispose chunks beyond this
+// "low" quality (older phones): half the view distance and no shadows
+const LOW = (() => { try { return localStorage.getItem("nf-quality") === "low"; } catch { return false; } })();
+const LOAD_R = LOW ? 450 : 900; // build chunks within this distance
+const DROP_R = LOW ? 650 : 1250;  // dispose chunks beyond this
 const TALL = 22;                // buildings this tall live in the always-on skyline
 const KINDS_LABEL = { accommodation: "Hotel", restaurant: "Restaurant", fast_food: "Fast food", cafe: "Cafe", bar_pub: "Bar", grocery_food: "Grocery", attraction: "Attraction", souvenir_gift: "Souvenirs", casino: "Casino", fuel: "Gas station", pharmacy: "Pharmacy", apparel: "Clothing", general_merchandise: "Store", leisure_paid: "Leisure", entertainment: "Entertainment", nightlife: "Nightlife", health: "Health", bank: "Bank", office: "Office", parking: "Parking", personal_services: "Services", auto_service: "Auto service", auto_dealer: "Car dealer", home_electronics: "Home and electronics", liquor: "Liquor", tobacco_cannabis: "Cannabis", tobacconist: "Tobacco", free_sight: "Free sight", childcare: "Childcare", craft: "Craft", services: "Services", retail_other: "Store", pet: "Pet store", atm: "ATM", car_rental: "Car rental" };
 const JUMPS = [
@@ -216,6 +218,7 @@ const sun = new THREE.DirectionalLight("#fff1dc", 3.2);
 sun.castShadow = true;
 const QUALITY = (() => { try { return localStorage.getItem("nf-quality") || "high"; } catch { return "high"; } })();
 sun.shadow.mapSize.set(QUALITY === "high" ? 4096 : 2048, QUALITY === "high" ? 4096 : 2048);
+if (QUALITY === "low") renderer.shadowMap.enabled = false;
 Object.assign(sun.shadow.camera, { left: -140, right: 140, top: 140, bottom: -140, near: 1, far: 900 });
 sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.5;
 scene.add(sun, sun.target);
@@ -878,7 +881,12 @@ function buildingMeshes(ids, group) {
     const arr = arrs[wkey] || (arrs[wkey] = { pos: [], nrm: [], uv: [], col: [], u: 0 });
     arr.u = hash01(b.id) * 4;
     houseDoors(b, doors);
-    if (b.lr) { lidarParts(b, arr, roofs); continue; }
+    if (b.lr) {
+      lidarParts(b, arr, roofs);
+      // a real photo of a wall (Mapillary's, checked) goes just in front of the lidar wall
+      for (let k = 0; k < b.ring.length; k++) { const ph = wallPhoto(b, k); if (ph) { const pm = photoWallMesh(b, k, ph, true); pm.position.y = b.base; group.add(pm); } }
+      continue;
+    }
     // houses get a hip roof over their outline's rectangle: the City height is taken as the ridge
     const hip = b.style === "house" && b.h >= 4 ? autoHip(b) : null;
     const wallH = hip ? hip.eave : b.h;
@@ -1180,19 +1188,22 @@ function onWall(group, b, k, x, y, w, h, depth, mat, out, full) {
   m.castShadow = true; group.add(m);
   return m;
 }
-function photoWallMesh(b, k, ph) {
+function photoWallMesh(b, k, ph, overlay) {
   const [ax, az] = b.ring[k], [bx, bz] = b.ring[(k + 1) % b.ring.length];
-  const len = Math.hypot(bx - ax, bz - az), nx = (bz - az) / len, nz = -(bx - ax) / len;
-  const out = 0.04, y0 = ph.v0 ?? 0, y1 = Math.min(b.h, ph.v1 || b.h);
+  const len = Math.hypot(bx - ax, bz - az);
+  let nx = (bz - az) / len, nz = -(bx - ax) / len;               // the photo sits at -n: make -n point outward
+  if (((ax + bx) / 2 - b.cx) * -nx + ((az + bz) / 2 - b.cz) * -nz < 0) { nx = -nx; nz = -nz; }
+  const out = overlay ? 0.08 : 0.04, y0 = ph.v0 ?? 0, y1 = Math.min(b.h, ph.v1 || b.h);
   const g = new THREE.BufferGeometry();
   const A = [ax - nx * out, az - nz * out], C = [bx - nx * out, bz - nz * out];
   g.setAttribute("position", new THREE.Float32BufferAttribute([A[0], y0, A[1], C[0], y0, C[1], C[0], y1, C[1], A[0], y0, A[1], C[0], y1, C[1], A[0], y1, A[1]], 3));
   g.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1], 2));
   g.computeVertexNormals();
   const tex = ph.texture || loadTex(ph.src);
-  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex }));
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex, side: THREE.DoubleSide }));
   m.receiveShadow = true;
   const group = new THREE.Group(); group.add(m);
+  if (overlay) return group;                                  // the wall itself is drawn already (lidar walls)
   // the rest of the wall above and below the photo keeps the drawn facade
   const rest = { pos: [], nrm: [], uv: [], col: [], u: 0 };   // (built at base 0; the caller lifts the group)
   if (y0 > 0.05) pushBand(rest, b, k, 0, y0);
@@ -1422,6 +1433,7 @@ const farLeafMat = new THREE.MeshStandardMaterial({ roughness: 1 }), farNeedleMa
 
 // the orthophoto ground, per tile (ground/index.json lists the tiles that have one)
 let GPHOTO = null; const GMAT = new Map();
+let READS = {};          // what Gemini read off each checked street photo of a wall (facade_reads.json)
 function groundFor(kx, kz) {
   const ix = Math.floor(kx * CHUNK / TILE), iz = Math.floor(kz * CHUNK / TILE), k = ix + "_" + iz;
   if (!GPHOTO || !GPHOTO.has(k)) return M.terrain;
@@ -2087,6 +2099,10 @@ function updateHUD() {
     ${items.length ? `<ul>${items.slice(0, 8).map((x) => `<li><div class="n">${esc(x.n)}</div><div class="k">${esc(KINDS_LABEL[x.k] || x.k)} · ${esc(x.a || "")}<br>${x.s ? `Model sales ${fmtMoney(x.s)} a year · ${Math.round(x.t * 100)}% from tourists` : "No sales in the model"}${x.o != null ? ` · open ${x.o}–${x.c}` : ""}</div></li>`).join("")}</ul>${items.length > 8 ? `<div class="meta" style="margin-top:6px">and ${items.length - 8} more</div>` : ""}` : `<div class="meta" style="margin-top:6px">No business listed here.</div>`}
     <div class="row"><span class="id">Building ${esc(b.id)} · wall ${focus.k} faces ${faces}, ${wl.toFixed(1)} m${appearance.specs.has(b.id) ? " · modelled from photos" : ""}</span></div>
     ${appearance.credits.get(wallKey(b.id, focus.k)) ? `<div class="meta">This wall: ${esc(appearance.credits.get(wallKey(b.id, focus.k)))}</div>` : ""}
+    ${(() => { const r = READS[b.id + "_w" + focus.k]; if (!r) return ""; const bits = [];
+      if (r.signs && r.signs.length) bits.push("signs " + r.signs.slice(0, 4).map((s) => "“" + esc(s) + "”").join(", "));
+      if (r.storeys) bits.push(r.storeys + (r.storeys > 1 ? " storeys" : " storey")); if (r.material) bits.push(esc(r.material));
+      return bits.length ? `<div class="meta">In the street photo${r.date ? ` (${esc(r.date)})` : ""}: ${bits.join(" · ")} (read by Google Gemini, not surveyed)</div>` : ""; })()}
     <div class="row"><button id="btnPhoto">Send photos for the 3D model${refsByBuilding.get(b.id) ? ` (${refsByBuilding.get(b.id)} sent)` : ""}</button><button id="btnCopy">Copy building id</button></div>`;
   $("btnPhoto").onclick = openPhoto;
   $("btnCopy").onclick = () => { navigator.clipboard?.writeText(b.id).then(() => flash("Copied " + b.id), () => flash(b.id)); };
@@ -2199,7 +2215,7 @@ async function teleport(x, z) {
   refreshNearby(player.x, player.z);
 }
 $("btnQuality").textContent = `Quality: ${QUALITY}`;
-$("btnQuality").onclick = () => { try { localStorage.setItem("nf-quality", QUALITY === "high" ? "balanced" : "high"); } catch {} location.reload(); };
+$("btnQuality").onclick = () => { try { localStorage.setItem("nf-quality", { high: "balanced", balanced: "low", low: "high" }[QUALITY] || "high"); } catch {} location.reload(); };
 $("btnHelp").onclick = () => { $("help").hidden = !$("help").hidden; };
 $("btnStart").onclick = () => { $("help").hidden = true; view.focus(); if (!isTouch) view.requestPointerLock?.()?.catch?.(() => {}); };
 
@@ -2337,6 +2353,7 @@ async function boot() {
   const res = await getFile("index.json");
   IDX = await res.json(); origin = IDX._meta.origin; TER = IDX.terrain; bar.style.width = "30%";
   try { GPHOTO = new Set((await (await getFile("ground/index.json", 2)).json()).tiles); } catch (e) { GPHOTO = null; }
+  try { READS = (await (await getFile("facade_reads.json", 2)).json()).walls || {}; } catch (e) { READS = {}; }
   { const f = await decodePacked(IDX.far.image); FAR = { ...IDX.far, data: f.data }; }
   mapPic = new Image(); mapPic.src = IDX.map.file;
   TOWERS = IDX.skyline.map((b) => addBuilding(b, 0, true));

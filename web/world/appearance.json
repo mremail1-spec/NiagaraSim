@@ -15,6 +15,111 @@
     "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 791826179935802)",
     "image_id": "791826179935802",
     "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "9358170447",
+    "wall": 3,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 516422849491834)",
+    "image_id": "516422849491834",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "218e8f3a08",
+    "wall": 3,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1232491105274651)",
+    "image_id": "1232491105274651",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "a5306f7f64",
+    "wall": 4,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1356886568230290)",
+    "image_id": "1356886568230290",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "b787880485",
+    "wall": 6,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1457893173017677)",
+    "image_id": "1457893173017677",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "7c20f136a5",
+    "wall": 0,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1101971934097199)",
+    "image_id": "1101971934097199",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "dac13f2580",
+    "wall": 13,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1781413309081440)",
+    "image_id": "1781413309081440",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "d79194ed09",
+    "wall": 3,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 26619897550951927)",
+    "image_id": "26619897550951927",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "2366d23054",
+    "wall": 23,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 808109552021225)",
+    "image_id": "808109552021225",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "2366d23054",
+    "wall": 27,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 2489278821589193)",
+    "image_id": "2489278821589193",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "88f9d6e556",
+    "wall": 5,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1589976362064235)",
+    "image_id": "1589976362064235",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "7929015a56",
+    "wall": 11,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 25136436755975203)",
+    "image_id": "25136436755975203",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "71d17af220",
+    "wall": 8,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 787065206215275)",
+    "image_id": "787065206215275",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "d6aef7254e",
+    "wall": 2,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 976700661980539)",
+    "image_id": "976700661980539",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "669333c020",
+    "wall": 4,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 1613680396401377)",
+    "image_id": "1613680396401377",
+    "licence": "CC BY-SA 4.0"
+   },
+   {
+    "building": "669333c020",
+    "wall": 10,
+    "credit": "Street photos: Mapillary contributors, CC BY-SA 4.0 (images 2749474542091974)",
+    "image_id": "2749474542091974",
+    "licence": "CC BY-SA 4.0"
    }
   ]
  },
@@ -152,6 +257,133 @@
      "tex": "tex/5e67c5d588_w5.jpg",
      "bottom_m": 0.0,
      "top_m": 5.5
+    }
+   }
+  },
+  "9358170447": {
+   "walls": {
+    "3": {
+     "tex": "tex/9358170447_w3.jpg",
+     "bottom_m": 0.0,
+     "top_m": 4.2
+    }
+   }
+  },
+  "218e8f3a08": {
+   "walls": {
+    "3": {
+     "tex": "tex/218e8f3a08_w3.jpg",
+     "bottom_m": 0.0,
+     "top_m": 3.7
+    }
+   }
+  },
+  "a5306f7f64": {
+   "walls": {
+    "4": {
+     "tex": "tex/a5306f7f64_w4.jpg",
+     "bottom_m": 0.0,
+     "top_m": 5.4
+    }
+   }
+  },
+  "b787880485": {
+   "walls": {
+    "6": {
+     "tex": "tex/b787880485_w6.jpg",
+     "bottom_m": 0.0,
+     "top_m": 3.5
+    }
+   }
+  },
+  "7c20f136a5": {
+   "walls": {
+    "0": {
+     "tex": "tex/7c20f136a5_w0.jpg",
+     "bottom_m": 0.0,
+     "top_m": 6.3
+    }
+   }
+  },
+  "dac13f2580": {
+   "walls": {
+    "13": {
+     "tex": "tex/dac13f2580_w13.jpg",
+     "bottom_m": 0.0,
+     "top_m": 5.4
+    }
+   }
+  },
+  "d79194ed09": {
+   "walls": {
+    "3": {
+     "tex": "tex/d79194ed09_w3.jpg",
+     "bottom_m": 0.0,
+     "top_m": 6.0
+    }
+   }
+  },
+  "2366d23054": {
+   "walls": {
+    "23": {
+     "tex": "tex/2366d23054_w23.jpg",
+     "bottom_m": 0.0,
+     "top_m": 29.1
+    },
+    "27": {
+     "tex": "tex/2366d23054_w27.jpg",
+     "bottom_m": 0.0,
+     "top_m": 29.1
+    }
+   }
+  },
+  "88f9d6e556": {
+   "walls": {
+    "5": {
+     "tex": "tex/88f9d6e556_w5.jpg",
+     "bottom_m": 0.0,
+     "top_m": 7.2
+    }
+   }
+  },
+  "7929015a56": {
+   "walls": {
+    "11": {
+     "tex": "tex/7929015a56_w11.jpg",
+     "bottom_m": 0.0,
+     "top_m": 17.1
+    }
+   }
+  },
+  "71d17af220": {
+   "walls": {
+    "8": {
+     "tex": "tex/71d17af220_w8.jpg",
+     "bottom_m": 0.0,
+     "top_m": 10.4
+    }
+   }
+  },
+  "d6aef7254e": {
+   "walls": {
+    "2": {
+     "tex": "tex/d6aef7254e_w2.jpg",
+     "bottom_m": 0.0,
+     "top_m": 5.5
+    }
+   }
+  },
+  "669333c020": {
+   "walls": {
+    "4": {
+     "tex": "tex/669333c020_w4.jpg",
+     "bottom_m": 0.0,
+     "top_m": 4.5
+    },
+    "10": {
+     "tex": "tex/669333c020_w10.jpg",
+     "bottom_m": 0.0,
+     "top_m": 4.5
     }
    }
   },

@@ -87,6 +87,9 @@ def main():
     shutil.rmtree(model_dir, ignore_errors=True)
     out, credits, skipped = {}, [], []
     for e in photos:
+        if str(e.get("status", "")).startswith("rejected"):
+            skipped.append(f"{e.get('file')}: {e['status'][:80]}")
+            continue
         src = e.get("source", "")
         if src in REFUSED or src not in ALLOWED:
             skipped.append(f"{e.get('file')}: source '{src}' not allowed ({REFUSED.get(src, 'use owner or mapillary')})")

@@ -1,0 +1,616 @@
+{
+ "_meta": {
+  "what": "Gemini's reading of projected Mapillary wall photos (nfprep.facade_check)",
+  "source": "Mapillary contributors, CC BY-SA 4.0; read by Google gemini-2.5-flash: observed in a photo, not surveyed"
+ },
+ "walls": {
+  "61b3668e72_w18": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image is a panoramic photo showing an outdoor streetscape with multiple different buildings, a shelter ceiling structure, and sky/ground, rather than a single building facade straight on.",
+   "kept": false,
+   "image_id": "993105016925759",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "88f9d6e556_w5": {
+   "usable": true,
+   "facade_visible_fraction": 0.65,
+   "reason": "The image clearly shows the storefront of Canada Trading Company as the main subject, despite minor foreground obstructions.",
+   "material": "stone and composite panels",
+   "signs": [
+    "CANADA Trading Company"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "1589976362064235",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "88f9d6e556_w7": {
+   "usable": false,
+   "facade_visible_fraction": 0.45,
+   "reason": "The image captures multiple buildings and structures, including a ticket booth and light poles, rather than a single continuous building facade seen straight on.",
+   "storeys": 1,
+   "kept": false,
+   "image_id": "971849465394417",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "71d17af220_w8": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image clearly shows the storefront wall and windows of a Burger King restaurant with visible signs and entrance details.",
+   "material": "concrete",
+   "signs": [
+    "OPEN",
+    "BURGER KING",
+    "WHOPPER",
+    "ENTRANCE"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "787065206215275",
+   "date": "2015-01-01",
+   "checked": "2026-12-03"
+  },
+  "e981628629_w2": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a red safety fence and scaffolding against the sky, not a building facade.",
+   "kept": false,
+   "image_id": "1480776676927320",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "fb0bd33655_w1": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows asphalt or ground instead of a building facade.",
+   "kept": false,
+   "image_id": "182882650359552",
+   "date": "2018-08-06",
+   "checked": "2026-12-03"
+  },
+  "4f5cb8578b_w19": {
+   "usable": false,
+   "facade_visible_fraction": 0.3,
+   "reason": "The image is upside down and sideways, and features a street scene with signs and a gorilla statue rather than a clear straight-on facade.",
+   "storeys": 1,
+   "kept": false,
+   "image_id": "137665255011433",
+   "date": "2016-06-05",
+   "checked": "2026-12-03"
+  },
+  "4f5cb8578b_w27": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image shows an amusement park ride backdrop or structure rather than a building facade, largely obscured by foreground fencing and elements.",
+   "kept": false,
+   "image_id": "968065698997788",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "4f5cb8578b_w29": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image is heavily obstructed by foreground barriers, railings, and signs, and primarily shows a distant modern building rather than a direct, clear single building wall facade suitable for projection mapping.",
+   "kept": false,
+   "image_id": "1443878023605375",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "4f5cb8578b_w31": {
+   "usable": false,
+   "facade_visible_fraction": 0.4,
+   "reason": "The image is heavily obstructed by a large red vehicle in the foreground, showing only a partial and obstructed view of the building wall.",
+   "storeys": 1,
+   "kept": false,
+   "image_id": "1315445093795007",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "d6aef7254e_w0": {
+   "usable": false,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image is dominated by foreground railings and queue barriers blocking the view of the building's base.",
+   "kept": false,
+   "image_id": "1957664268447373",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "d6aef7254e_w2": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image clearly shows a ticket sales booth storefront with visible windows, a prominent sign, and a small portion of the queue area.",
+   "doors": [],
+   "material": "metal",
+   "signs": [
+    "TICKET SALES"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "976700661980539",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "d6aef7254e_w5": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a bridge structure, fencing, and a roadway rather than a building facade.",
+   "kept": false,
+   "image_id": "1530077275308047,980532724936303",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "d6aef7254e_w6": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a ground-level view of a ride track, railings, and background structures, not a building facade or wall.",
+   "kept": false,
+   "image_id": "1642014023703591",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "669333c020_w0": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows sky, a bridge structure, and railings, but does not display a building facade.",
+   "kept": false,
+   "image_id": "1223254393020570",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "669333c020_w4": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image shows a large portion of a single building wall with metal siding, mostly unobstructed by other structures.",
+   "material": "metal",
+   "storeys": 1,
+   "kept": true,
+   "image_id": "1613680396401377",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "669333c020_w10": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image shows a large part of a building wall with a visible washroom sign.",
+   "material": "metal",
+   "signs": [
+    "WASHROOMS"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "2749474542091974",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "669333c020_w11": {
+   "usable": false,
+   "facade_visible_fraction": 0.15,
+   "reason": "The image mainly shows ground, people, and objects, with only a tiny fraction of a shopfront wall visible.",
+   "kept": false,
+   "image_id": "1750949449648494",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "669333c020_w12": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows an amusement park or boardwalk area with railings, poles, and picnic tables rather than a coherent single building facade.",
+   "kept": false,
+   "image_id": "1464195295388097",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "9358170447_w3": {
+   "usable": true,
+   "facade_visible_fraction": 0.8,
+   "reason": "The image clearly shows the storefront facade of a convenience store.",
+   "doors": [
+    {
+     "kind": "glass entrance",
+     "left": 0.0,
+     "right": 0.09
+    }
+   ],
+   "material": "concrete",
+   "signs": [
+    "FALLS CONVENIENCE",
+    "CONVENIENCE",
+    "COUNTRY"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "516422849491834",
+   "date": "2018-08-06",
+   "checked": "2026-12-03"
+  },
+  "218e8f3a08_w0": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a street view with a car, grass, and miscellaneous items rather than a single building wall seen straight on.",
+   "kept": false,
+   "image_id": "959070706536718",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "218e8f3a08_w3": {
+   "usable": true,
+   "facade_visible_fraction": 0.65,
+   "reason": "The image clearly shows a building facade and shopfront, although partly obscured by a tree.",
+   "storeys": 1,
+   "kept": true,
+   "image_id": "1232491105274651",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "72c63ee990_w2": {
+   "usable": false,
+   "facade_visible_fraction": 0.05,
+   "reason": "The image is heavily obscured by trees and does not show a clear building facade.",
+   "kept": false,
+   "image_id": "1009389720950936",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "1e5d1c6de1_w2": {
+   "usable": false,
+   "facade_visible_fraction": 0.05,
+   "reason": "The image is heavily rotated and mainly depicts sky and a light pole instead of a building facade.",
+   "kept": false,
+   "image_id": "487186279370979",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "a5306f7f64_w4": {
+   "usable": true,
+   "facade_visible_fraction": 0.9,
+   "reason": "The image clearly shows a shopfront facade with visible signs and storefront windows.",
+   "storeys": 1,
+   "kept": true,
+   "image_id": "1356886568230290",
+   "date": "2015-01-01",
+   "checked": "2026-12-03"
+  },
+  "a5306f7f64_w8": {
+   "usable": false,
+   "facade_visible_fraction": 0.35,
+   "reason": "The image is heavily angled, displaying mostly the sky with only a small portion of a building visible.",
+   "kept": false,
+   "image_id": "2305076139629663",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "b787880485_w6": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The facade of the restaurant is clearly visible across most of the image.",
+   "doors": [
+    {
+     "kind": "glass entrance",
+     "left": 0.35,
+     "right": 0.42
+    }
+   ],
+   "material": "glass and stone",
+   "signs": [
+    "CLIFTON HILL FAMILY RESTAURANT"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "1457893173017677",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "b787880485_w7": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a sidewalk, trash cans, legs of a statue, and partially obscured background structures, but no clear building facade or shopfront wall.",
+   "kept": false,
+   "image_id": "1627458308489644",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "e494702aa3_w4": {
+   "usable": true,
+   "facade_visible_fraction": 0.8,
+   "reason": "The image shows a clear view of a motel building facade with multiple storeys, visible windows, and parking area.",
+   "storeys": 2,
+   "kept": false,
+   "image_id": "1270852288570848",
+   "date": "2026-04-22",
+   "checked": "2026-12-03",
+   "note": "rejected by eye after Gemini kept it"
+  },
+  "7c20f136a5_w0": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image clearly shows a building facade with a restaurant sign, awnings, and windows.",
+   "storeys": 2,
+   "kept": true,
+   "image_id": "1101971934097199",
+   "date": "2015-01-01",
+   "checked": "2026-12-03"
+  },
+  "7c20f136a5_w7": {
+   "usable": false,
+   "facade_visible_fraction": 0.45,
+   "reason": "The image contains significant occlusions including a traffic light pole, a large round sign, and a car, preventing a clear view of the full facade.",
+   "kept": false,
+   "image_id": "1384347949552377",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "881f7b5e65_w18": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image is heavily distorted, upside down, and mostly consists of sky, vehicles, and billboards rather than a clear building facade view.",
+   "kept": false,
+   "image_id": "307951110779967",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "8f839cdabb_w7": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows striped barriers, not a building facade.",
+   "kept": false,
+   "image_id": "554856009237916",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "8f839cdabb_w11": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image is heavily distorted and angled, showing overlapping projection textures rather than a clear straight-on facade.",
+   "doors": [],
+   "material": "metal",
+   "signs": [],
+   "storeys": 1,
+   "kept": false,
+   "image_id": "554856009237916",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "8f839cdabb_w24": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a street surface and markings, not a building facade.",
+   "kept": false,
+   "image_id": "1018508998557318",
+   "date": "2018-08-06",
+   "checked": "2026-12-03"
+  },
+  "dac13f2580_w11": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image is too close to a sign and does not show enough of the building facade to be usable.",
+   "material": "stucco",
+   "kept": false,
+   "image_id": "1036360648075241",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "dac13f2580_w12": {
+   "usable": false,
+   "facade_visible_fraction": 0.1,
+   "reason": "The image is heavily cropped, showing only a close-up of a sign and not a proper facade view.",
+   "doors": [],
+   "material": "unknown",
+   "signs": [
+    "CHOCOLATE Only $250"
+   ],
+   "storeys": null,
+   "kept": false,
+   "image_id": "1036360648075241",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "dac13f2580_w13": {
+   "usable": true,
+   "facade_visible_fraction": 0.9,
+   "reason": "The image clearly shows a brick building facade with a sign and a small portion of a doorway on the far right.",
+   "material": "brick",
+   "storeys": 1,
+   "kept": true,
+   "image_id": "1781413309081440",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w1": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image is upside down and primarily shows sky and clouds, with no usable building facade visible.",
+   "kept": false,
+   "image_id": "489864622213189",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w3": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image shows a clear, frontal view of a commercial building facade with visible doors and signage.",
+   "doors": [
+    {
+     "kind": "glass entrance",
+     "left": 0.2,
+     "right": 0.3
+    }
+   ],
+   "material": "stucco",
+   "signs": [
+    "Qual"
+   ],
+   "storeys": 1,
+   "kept": true,
+   "image_id": "26619897550951927",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w9": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image is upside down and shows only sky, clouds, and a freestanding hotel sign, with no building facade visible.",
+   "kept": false,
+   "image_id": "502337207876328",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w11": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image only shows clouds and sky, with no building facade visible.",
+   "kept": false,
+   "image_id": "482503912995400",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w19": {
+   "usable": false,
+   "facade_visible_fraction": 0.3,
+   "reason": "The image is heavily dominated by the ground and road area, with only a small portion of the upper wall visible.",
+   "storeys": 1,
+   "kept": false,
+   "image_id": "1429267151761374",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w20": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a wooden fence and foliage, not a building facade.",
+   "kept": false,
+   "image_id": "593364419959340",
+   "date": "2025-05-25",
+   "checked": "2026-12-03"
+  },
+  "d79194ed09_w54": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows only the sky and clouds, not a building facade.",
+   "kept": false,
+   "image_id": "489864622213189",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "2366d23054_w23": {
+   "usable": true,
+   "facade_visible_fraction": 0.95,
+   "reason": "The image clearly shows the facade of a tall building with a visible sign at the bottom.",
+   "storeys": null,
+   "kept": true,
+   "image_id": "808109552021225",
+   "date": "2025-10-18",
+   "checked": "2026-12-03"
+  },
+  "2366d23054_w27": {
+   "usable": true,
+   "facade_visible_fraction": 0.85,
+   "reason": "The image clearly shows the facade of a tall building.",
+   "storeys": 7,
+   "kept": true,
+   "image_id": "2489278821589193",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "075b978531_w5": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a park, trees, and street view with no distinct building facade directly visible or suitable for analysis.",
+   "kept": false,
+   "image_id": "1748297089910501",
+   "date": "2026-04-22",
+   "checked": "2026-12-03"
+  },
+  "075b978531_w8": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows pedestrians on a sidewalk and various background buildings and signs, but no single storefront facade suitable for projection.",
+   "kept": false,
+   "image_id": "796409394638547",
+   "date": "2015-08-14",
+   "checked": "2026-12-03"
+  },
+  "075b978531_w10": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image shows a street with cars and a person in the foreground; no single building facade is visible straight on.",
+   "kept": false,
+   "image_id": "446005493366550",
+   "date": "2015-08-14",
+   "checked": "2026-12-03"
+  },
+  "075b978531_w12": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image captures a crowded pedestrian street with multiple people and arcade attractions, showing very little of a coherent building facade.",
+   "kept": false,
+   "image_id": "5544753632233872",
+   "date": "2015-08-14",
+   "checked": "2026-12-03"
+  },
+  "075b978531_w13": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image captures a crowd of pedestrians walking on a street, blocking the view of any single cohesive building facade.",
+   "kept": false,
+   "image_id": "1089620968231806",
+   "date": "2015-08-14",
+   "checked": "2026-12-03"
+  },
+  "075b978531_w16": {
+   "usable": false,
+   "facade_visible_fraction": 0.2,
+   "reason": "The image is dominated by a street, cars, and large signs rather than a clear view of a single building facade.",
+   "kept": false,
+   "image_id": "890237351537683",
+   "date": "2016-06-05",
+   "checked": "2026-12-03"
+  },
+  "7929015a56_w11": {
+   "usable": true,
+   "facade_visible_fraction": 1.0,
+   "reason": "The image clearly shows a shopfront with a Pizza Hut sign on the ground floor and the apartment building facade above it.",
+   "storeys": 6,
+   "kept": true,
+   "image_id": "25136436755975203",
+   "date": "2025-10-18",
+   "checked": "2026-12-03"
+  },
+  "7929015a56_w14": {
+   "usable": false,
+   "facade_visible_fraction": 0.45,
+   "reason": "The image is taken at a steep oblique angle and contains parked cars obstructing the view of the storefront.",
+   "material": "brick",
+   "signs": [
+    "baskin BR robbins",
+    "a Hut"
+   ],
+   "storeys": 2,
+   "kept": false,
+   "image_id": "886262925288906",
+   "date": "2018-08-06",
+   "checked": "2026-12-03"
+  },
+  "94ff15aef5_w9": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image is oriented vertically or upside down and contains mostly sky, street objects, and distant buildings rather than a single building wall seen straight on.",
+   "kept": false,
+   "image_id": "818931912048366",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  },
+  "4ce499c0eb_w4": {
+   "usable": false,
+   "facade_visible_fraction": 0.0,
+   "reason": "The image is oriented vertically upside down and mostly contains sky rather than a building facade.",
+   "kept": false,
+   "image_id": "364742844955676",
+   "date": "2016-06-06",
+   "checked": "2026-12-03"
+  }
+ }
+}
