@@ -378,37 +378,29 @@ impl Engine {
         self.nearest_branch_only(node, &self.cat_business[c], &self.cat_pull[c], out)
     }
 
-    /// Keep only the nearest branch of each chain among `list` (weights in `out`), and return the total.
-    /// People choose the chain, then go to its nearest branch: the chain keeps the share it would have
-    /// with every branch weighed at its own distance, and all of it goes to the nearest branch.
-    pub(crate) fn nearest_branch_only(&self, node: usize, list: &[u32], _pull: &[f64], out: &mut [f64]) -> f64 {
+    /// Keep one branch of each chain among `list` (weights in `out`), and return the total.
+    /// People choose the chain, then go to one branch: the chain is weighed as its best branch for this trip
+    /// (its own pull at its own distance), not as all its branches at once. Summing every branch's weight onto
+    /// the nearest one made a chain of 19 shops nineteen times as attractive as an independent shop beside it,
+    /// and piled visitors' coffee and fast food onto whichever branch sat nearest the hotels (2026-12-03).
+    pub(crate) fn nearest_branch_only(&self, _node: usize, list: &[u32], _pull: &[f64], out: &mut [f64]) -> f64 {
         let chain = &self.city.businesses.chain;
         if !chain.is_empty() {
-            // chain -> (nearest index, its minutes, the chain's summed weights)
-            let mut best: std::collections::HashMap<i32, (usize, f64, f64)> = std::collections::HashMap::new();
+            // chain -> (best index, its weight)
+            let mut best: std::collections::HashMap<i32, (usize, f64)> = std::collections::HashMap::new();
             for (i, &b) in list.iter().enumerate() {
                 let k = chain.get(b as usize).copied().unwrap_or(-1);
                 if k < 0 {
                     continue;
                 }
-                // a closed branch (no pull) is never the nearest one people go to
-                let t = if out[i] > 0.0 { self.trip_minutes(node, b as usize) } else { f64::INFINITY };
-                let e = best.entry(k).or_insert((i, t, 0.0));
-                e.2 += out[i];
-                if t < e.1 {
-                    e.0 = i;
-                    e.1 = t;
+                let e = best.entry(k).or_insert((i, out[i]));
+                if out[i] > e.1 {
+                    *e = (i, out[i]);
                 }
             }
             for (i, &b) in list.iter().enumerate() {
                 let k = chain.get(b as usize).copied().unwrap_or(-1);
-                if k < 0 {
-                    continue;
-                }
-                let (j, _, total) = best[&k];
-                if i == j {
-                    out[i] = total;
-                } else {
+                if k >= 0 && best[&k].0 != i {
                     out[i] = 0.0;
                 }
             }
