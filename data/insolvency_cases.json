@@ -1,0 +1,83 @@
+{
+ "_meta": {
+  "what": "Insolvency and receivership cases of Niagara Falls businesses and sites, from public court filings and their coverage. Evidence for why businesses close (see docs/closure_rates_check.json for the rates).",
+  "searched": "2026-12-03: trustee and receiver case pages (Albert Gelman, KSV, MNP, Fuller Landau, BDO), Insolvency Insider, Storeys, Connect CRE, CanLII summaries. Not exhaustive: the federal insolvency name search is paid and was not used.",
+  "trust": "court filings and receivers' documents (sworn, audited by the court) rank with measured third-party data"
+ },
+ "cases": [
+  {
+   "site": "6663, 6671, 6683 Stanley Av; 5582, 5640 Dunn St",
+   "business": "Rodeway Inn Fallsview (about 60 rooms, restaurants)",
+   "owner": "Stanley JV Inc. / Stanley Development LP",
+   "plan": "rezoned 2022 for three 30-storey towers on a 5-storey podium: 583 suites and a 300-room hotel with retail",
+   "money": {
+    "bought_2019": 12012000,
+    "loan_2023": 15000000,
+    "interest_rate": "16% a year ($2.4M interest reserve for the first 12 months)",
+    "owing_2025_10_29": 20805571.96,
+    "city_tax_arrears": "mounting (amount in the filing)"
+   },
+   "outcome": "receiver Albert Gelman Inc. from 2026-09-01 (Ontario Superior Court, St. Catharines, CV-25-00063746-0000)",
+   "reading": "the operating hotel was carried on land financed as a tower site; interest alone exceeded what a 60-room hotel plausibly takes in (about $2M a year at the market's occupancy and rates: our estimate, not in the filing)",
+   "sources": [
+    "https://www.albertgelman.com/filedocuments/file-document/stanley",
+    "https://insolvencyinsider.ca/p/niagara-falls-hotel-site-placed-into-receivership",
+    "https://www.connectcre.ca/stories/niagara-falls-3-tower-site-falls-into-receivership-over-20-8m-debt/"
+   ]
+  },
+  {
+   "site": "5528 Ferry St (2.71 acres, Ferry at Stanley)",
+   "business": "development site ('The Stanley District')",
+   "owner": "La Pue International Inc.",
+   "plan": "towers of 16, 14 and 30 storeys: 889 homes and 20,210 sq ft of commercial space",
+   "money": {
+    "loan_2021": 18000000,
+    "demand_2023": 12975281
+   },
+   "outcome": "receiver KSV Advisory from October 2023; court-approved sale (June 2024) terminated when the buyer failed its conditions",
+   "sources": [
+    "https://storeys.com/la-pue-stanley-district-receivership-sale/",
+    "https://www.ksvadvisory.com/docs/default-source/insolvency-case-documents/la-pue-international/receivership-proceedings/court-orders/sale-approval-order-dated-june-21-2024.pdf"
+   ]
+  },
+  {
+   "site": "4950 Clifton Hill",
+   "business": "Tim Hortons (about 20 years)",
+   "outcome": "closed 2026-01-05; space redeveloped (now Gizmos Wax Hands); Tim Hortons said not staffing",
+   "reading": "a closure decided by the property, not by customers",
+   "sources": [
+    "https://www.blogto.com/eat_drink/2026/01/tim-hortons-clifton-hill-ontario-closed/",
+    "https://www.insauga.com/closure-tim-hortons-shuts-down-in-iconic-part-of-ontario/"
+   ]
+  },
+  {
+   "site": "Niagara Falls brewery (Bucephalas Stables Corp., Indie Alehouse Brewing Co.)",
+   "business": "craft brewery supplying 150+ outlets, brewpub in Toronto",
+   "money": {
+    "liabilities": 6800000,
+    "BDC": "nearly 3,000,000",
+    "BMO": "about 800,000"
+   },
+   "outcome": "notice of intention to make a proposal 2025-07-07 (Fuller Landau); court-approved sale",
+   "reading": "a production business with province-wide sales, not tourist trade",
+   "sources": [
+    "https://www.airdberlis.com/what-we-do/representative-matters/matter/indie-alehouse-brewing-co.-seeks-creditor-protection",
+    "https://www.millerthomson.com/en/deals-cases/bucephalas-stables-corp-obtains-court-approved-sale/"
+   ]
+  },
+  {
+   "site": "Niagara Falls Craft Distillers Ltd.",
+   "outcome": "notice of intention 2024-05-21; deemed bankrupt 2024-10-05 (MNP); BMO demand",
+   "sources": [
+    "https://mnpdebt.ca/en/corporate/corporate-engagements/niagara-falls-craft-distillers-ltd"
+   ]
+  }
+ ],
+ "tests": {
+  "closed_near_current_development_application": {
+   "within_40m": "5 of 72 businesses closed (6.9%)",
+   "elsewhere": "96 of 1970 (4.9%)",
+   "reading": "too few to conclude; the City lists only 75 current applications"
+  }
+ }
+}
