@@ -30,6 +30,18 @@
    "lon": -79.1015406,
    "address_hint": "3641 Portage Rd Unit 21",
    "reported_by": "project owner (A N Myer students buy from it at lunch, 2026-11); Google Places: operational; no City bake-shop licence found"
+  },
+  {
+   "name": "The Highlander Inn",
+   "category": "accommodation",
+   "address": "6179 LUNDY'S LN",
+   "reported_by": "project owner, photos 2026-12-03 (sign 'The Highlander Inn', 6179; two-storey motel, VACANCY sign lit)"
+  },
+  {
+   "name": "Passion Nails",
+   "category": "personal_services",
+   "address": "5846 DRUMMOND RD",
+   "reported_by": "project owner, photos 2026-12-03 (Drummond Heights Plaza pylon sign)"
   }
  ]
 }
