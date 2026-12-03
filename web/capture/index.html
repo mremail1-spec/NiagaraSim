@@ -47,7 +47,7 @@ button:disabled{opacity:.45;cursor:default}
   <h1>Wall Capture</h1>
   <p class="lead">Turns one building photo into a small, straightened wall picture for the 3D city, keeping the location, compass direction and lens the phone recorded.</p>
   <ol class="steps">
-    <li>Tap <b>Choose photos</b>, then <b>Browse</b> / Files and pick the originals (the Photos picker may remove the location).</li>
+    <li>Tap <b>Choose photos</b> and pick the photos, or a zip of them from Files (Select, then Compress): a zip always keeps each photo's location.</li>
     <li>Tap the wall's four corners: top left, top right, bottom right, bottom left. Drag a corner to adjust it.</li>
     <li>Tap <b>Save</b>. About 150-300 KB is kept per photo instead of 4 MB.</li>
   </ol>
@@ -55,7 +55,7 @@ button:disabled{opacity:.45;cursor:default}
     <div>
       <div class="stage" id="stage"><div class="empty" id="empty">No photo yet. Choose one or several building photos.</div><canvas id="cv" hidden></canvas></div>
       <div class="row">
-        <label class="btn main" style="margin:0">Choose photos<input id="pick" type="file" accept="image/*,.heic,.heif" multiple></label>
+        <label class="btn main" style="margin:0">Choose photos<input id="pick" type="file" accept="image/*,.heic,.heif,.zip,application/zip" multiple></label>
         <button id="undo" disabled>Undo corner</button>
         <button id="clear" disabled>Clear corners</button>
         <button id="next" disabled>Skip photo</button>
@@ -108,7 +108,22 @@ let db = null, assets = null, downloads = null;
 })();
 
 // ---- picking and decoding
-$("pick").onchange = (e) => { files = [...e.target.files]; e.target.value = ""; nextPhoto(); };
+// photos, or zips of photos (a zip keeps every photo's location, whatever the browser does to single photos)
+let zipLib = null;
+function loadZip() { return zipLib || (zipLib = new Promise((res, rej) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"; s.onload = () => res(window.JSZip); s.onerror = rej; document.head.appendChild(s); })); }
+$("pick").onchange = async (e) => {
+  const picked = [...e.target.files]; e.target.value = ""; files = [];
+  for (const f of picked) {
+    if (/\.zip$/i.test(f.name) || f.type.includes("zip")) {
+      msg("Opening " + f.name + "...");
+      try { const Z = await loadZip(), z = await Z.loadAsync(f);
+        for (const ent of Object.values(z.files)) { const n = ent.name.split("/").pop(); if (ent.dir || n.startsWith("._") || ent.name.includes("__MACOSX") || !/\.(heic|heif|jpe?g|png)$/i.test(n)) continue;
+          const b = await ent.async("blob"); files.push(new File([b], n, { type: /\.hei[cf]$/i.test(n) ? "image/heic" : "image/jpeg" })); }
+      } catch (err) { msg("Could not open " + f.name, true); }
+    } else files.push(f);
+  }
+  files.sort((a, b) => a.name.localeCompare(b.name)); nextPhoto();
+};
 $("next").onclick = () => nextPhoto();
 let heicLib = null;
 function loadHeic() {
@@ -132,7 +147,7 @@ async function nextPhoto() {
   showFacts(); refresh();
 }
 async function readMeta(f) {
-  const x = await exifr.parse(f, { gps: true, tiff: true, exif: true, pick: ["latitude", "longitude", "GPSImgDirection", "GPSImgDirectionRef", "GPSHPositioningError", "GPSAltitude", "FocalLengthIn35mmFormat", "FocalLength", "DateTimeOriginal", "OffsetTimeOriginal", "Make", "Model", "LensModel", "ExifImageWidth", "ExifImageHeight"] }) || {};
+  const x = await exifr.parse(f, { gps: true, tiff: true, exif: true, pick: ["GPSLatitude", "GPSLatitudeRef", "GPSLongitude", "GPSLongitudeRef", "latitude", "longitude", "GPSImgDirection", "GPSImgDirectionRef", "GPSHPositioningError", "GPSAltitude", "FocalLengthIn35mmFormat", "FocalLength", "DateTimeOriginal", "OffsetTimeOriginal", "Make", "Model", "LensModel", "ExifImageWidth", "ExifImageHeight"] }) || {};
   const r = (v, d) => (typeof v === "number" && isFinite(v) ? Math.round(v * 10 ** d) / 10 ** d : null);
   return {
     lat: r(x.latitude, 7), lon: r(x.longitude, 7), accuracy_m: r(x.GPSHPositioningError, 1), heading_deg: r(x.GPSImgDirection, 1),
