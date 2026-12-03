@@ -43,5 +43,14 @@
    "address": "5846 DRUMMOND RD",
    "reported_by": "project owner, photos 2026-12-03 (Drummond Heights Plaza pylon sign)"
   }
+ ],
+ "vacant": [
+  {
+   "address": "5485 Victoria Av",
+   "building": "50a6c546cb",
+   "what": "Former stone church, vacant: leasing sign (18,000 sq ft indoor, 2,000 sq ft patio, pre-approved zoning for daycare, banquet, restaurant, grocery, fitness, B&B, place of worship, convention, vacation rental, boutique hotel, adult store, private club)",
+   "seen": "2026-12-03",
+   "source": "owner, first-hand; placed from the photo's GPS (43.09510 N, 79.07291 W, facing 270 degrees)"
+  }
  ]
 }

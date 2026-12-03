@@ -1,0 +1,255 @@
+<title>Wall Capture</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a field tool used standing on a sidewalk
+   IDEA a surveyor's field sheet: one photo, four corners, the facts the camera recorded
+   PICTURE the photo itself, large, with the wall's outline drawn on it and its straightened result
+   COLOUR white ground, slate ink, brick red for corners and the main action; night slate
+   TYPE Archivo + Inter
+   LAYOUT phone: title, photo, facts, actions in one column; laptop: photo left, facts and result right */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12161b);--ink:light-dark(#151a20,#e9ecef);--mut:light-dark(#5b6470,#9aa4b0);--line:light-dark(#d9dde2,#2b323b);--soft:light-dark(#f3f4f6,#1a2028);--acc:light-dark(#b5432a,#e26a4c);--ok:light-dark(#1f7a4d,#4fbf86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:20px 40px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+h1{font:800 clamp(30px,6vw,44px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.lead{color:var(--mut);margin:0 0 18px;max-width:62ch}
+.grid{display:grid;gap:20px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.stage{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:8px;overflow:hidden;min-height:260px;display:grid;place-items:center;touch-action:none}
+.stage canvas{display:block;width:100%;height:auto}
+.empty{padding:40px 20px;text-align:center;color:var(--mut)}
+.panel{border:1px solid var(--line);border-radius:8px;padding:16px;background:var(--bg)}
+.panel h2{font:700 18px/1.2 Archivo,sans-serif;margin:0 0 10px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:15px}
+dt{color:var(--mut)}dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.warn{color:var(--acc);font-weight:600}.good{color:var(--ok);font-weight:600}
+label{display:block;font-size:14px;color:var(--mut);margin:12px 0 4px}
+input[type=text],input[type=number],textarea{width:100%;font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+button,.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 16px;border-radius:6px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+button.main,.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.btn input{display:none}
+#result{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.steps{margin:0 0 14px;padding-left:20px;color:var(--mut);font-size:15px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:10px}
+.item{border:1px solid var(--line);border-radius:6px;overflow:hidden;font-size:13px}
+.item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--soft)}
+.item div{padding:6px 8px}
+.msg{min-height:1.5em;margin-top:10px;font-size:15px}
+.queue{font-size:14px;color:var(--mut);margin-top:8px}
+</style>
+
+<div class="band">
+  <h1>Wall Capture</h1>
+  <p class="lead">Turns one building photo into a small, straightened wall picture for the 3D city, keeping the location, compass direction and lens the phone recorded.</p>
+  <ol class="steps">
+    <li>Tap <b>Choose photos</b>, then <b>Browse</b> / Files and pick the originals (the Photos picker may remove the location).</li>
+    <li>Tap the wall's four corners: top left, top right, bottom right, bottom left. Drag a corner to adjust it.</li>
+    <li>Tap <b>Save</b>. About 150-300 KB is kept per photo instead of 4 MB.</li>
+  </ol>
+  <div class="grid">
+    <div>
+      <div class="stage" id="stage"><div class="empty" id="empty">No photo yet. Choose one or several building photos.</div><canvas id="cv" hidden></canvas></div>
+      <div class="row">
+        <label class="btn main" style="margin:0">Choose photos<input id="pick" type="file" accept="image/*,.heic,.heif" multiple></label>
+        <button id="undo" disabled>Undo corner</button>
+        <button id="clear" disabled>Clear corners</button>
+        <button id="next" disabled>Skip photo</button>
+      </div>
+      <div class="queue" id="queue"></div>
+    </div>
+    <div class="grid" style="grid-template-columns:minmax(0,1fr);align-content:start">
+      <div class="panel">
+        <h2>What the phone recorded</h2>
+        <dl id="facts"><dt>Photo</dt><dd>none chosen</dd></dl>
+      </div>
+      <div class="panel">
+        <h2>Wall</h2>
+        <img id="result" alt="Straightened wall" hidden>
+        <p class="queue" id="rnote">Mark four corners to see the straightened wall.</p>
+        <label for="addr">Address or business name (helps if the location is missing)</label>
+        <input id="addr" type="text" placeholder="e.g. 5485 Victoria Ave">
+        <label for="note">Note</label>
+        <input id="note" type="text" placeholder="e.g. vacant, for lease; side wall faces Magdalen St">
+        <div class="row">
+          <button id="save" class="main" disabled>Save</button>
+          <button id="dl" disabled>Download file</button>
+        </div>
+        <div class="msg" id="msg"></div>
+      </div>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:20px">
+    <h2>Saved walls</h2>
+    <div class="list" id="saved"><p class="queue">Nothing saved yet.</p></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/exifr@7.1.3/dist/full.umd.js"></script>
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const cv = $("cv"), ctx = cv.getContext("2d");
+let files = [], cur = null, img = null, meta = {}, pts = [], drag = -1, wall = null;
+let db = null, assets = null, downloads = null;
+
+// ---- capabilities (light up when available)
+(async () => {
+  try { db = await claude.use("db"); } catch (e) {}
+  try { assets = await claude.use("assets"); } catch (e) {}
+  try { downloads = await claude.use("downloads"); } catch (e) {}
+  if (db) db.collection("captures").orderBy("taken_saved", "desc").limit(60).onSnapshot((s) => showSaved(s.docs.map((d) => d.data())), () => {});
+  refresh();
+})();
+
+// ---- picking and decoding
+$("pick").onchange = (e) => { files = [...e.target.files]; e.target.value = ""; nextPhoto(); };
+$("next").onclick = () => nextPhoto();
+let heicLib = null;
+function loadHeic() {
+  return heicLib || (heicLib = new Promise((res, rej) => { const s = document.createElement("script"); s.src = "https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"; s.onload = () => res(window.heic2any); s.onerror = rej; document.head.appendChild(s); }));
+}
+function toImage(blob) {
+  return new Promise((res, rej) => { const u = URL.createObjectURL(blob), im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error("decode")); im.src = u; });
+}
+async function nextPhoto() {
+  cur = files.shift() || null; pts = []; wall = null; $("result").hidden = true; $("rnote").textContent = "Mark four corners to see the straightened wall.";
+  $("queue").textContent = files.length ? files.length + " more photo" + (files.length > 1 ? "s" : "") + " waiting" : "";
+  if (!cur) { img = null; cv.hidden = true; $("empty").hidden = false; refresh(); return; }
+  msg("Reading " + cur.name + "...");
+  try { meta = await readMeta(cur); } catch (e) { meta = {}; }
+  try { img = await toImage(cur); }
+  catch (e) {
+    try { const H = await loadHeic(); img = await toImage(await H({ blob: cur, toType: "image/jpeg", quality: 0.85 })); }
+    catch (e2) { msg("This browser cannot open that photo. Try Safari on the iPhone.", true); img = null; }
+  }
+  if (img) { $("empty").hidden = true; cv.hidden = false; draw(); msg(""); }
+  showFacts(); refresh();
+}
+async function readMeta(f) {
+  const x = await exifr.parse(f, { gps: true, tiff: true, exif: true, pick: ["latitude", "longitude", "GPSImgDirection", "GPSImgDirectionRef", "GPSHPositioningError", "GPSAltitude", "FocalLengthIn35mmFormat", "FocalLength", "DateTimeOriginal", "OffsetTimeOriginal", "Make", "Model", "LensModel", "ExifImageWidth", "ExifImageHeight"] }) || {};
+  const r = (v, d) => (typeof v === "number" && isFinite(v) ? Math.round(v * 10 ** d) / 10 ** d : null);
+  return {
+    lat: r(x.latitude, 7), lon: r(x.longitude, 7), accuracy_m: r(x.GPSHPositioningError, 1), heading_deg: r(x.GPSImgDirection, 1),
+    heading_ref: x.GPSImgDirectionRef === "M" ? "magnetic" : x.GPSImgDirection != null ? "true" : null, altitude_m: r(x.GPSAltitude, 1),
+    focal_35mm: x.FocalLengthIn35mmFormat ?? null, focal_mm: r(x.FocalLength, 2),
+    taken: x.DateTimeOriginal ? new Date(x.DateTimeOriginal).toISOString().slice(0, 19) + (x.OffsetTimeOriginal || "") : null,
+    device: [x.Make, x.Model].filter(Boolean).join(" ") || null, lens: x.LensModel || null,
+  };
+}
+function showFacts() {
+  const m = meta, rows = [["Photo", cur ? cur.name : "none chosen"]];
+  if (cur) {
+    rows.push(["Location", m.lat != null ? `${m.lat.toFixed(6)}, ${m.lon.toFixed(6)}` : null]);
+    rows.push(["Accuracy", m.accuracy_m != null ? `about ${m.accuracy_m} m` : "not recorded"]);
+    rows.push(["Facing", m.heading_deg != null ? `${Math.round(m.heading_deg)}° ${compass(m.heading_deg)} (${m.heading_ref} north)` : "not recorded"]);
+    rows.push(["Lens", m.focal_35mm ? `${m.focal_35mm} mm equivalent` : "not recorded"]);
+    rows.push(["Taken", m.taken || "not recorded"]);
+    rows.push(["Camera", m.device || "not recorded"]);
+    if (img) rows.push(["Size", `${img.naturalWidth} × ${img.naturalHeight}`]);
+  }
+  $("facts").innerHTML = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v == null ? '<span class="warn">missing: add the address below</span>' : k === "Location" ? `<span class="good">${esc(v)}</span>` : esc(v)}</dd>`).join("");
+}
+function compass(d) { return ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][Math.round(d / 45) % 8]; }
+
+// ---- the photo with its corners
+function draw() {
+  if (!img) return;
+  const W = Math.min(img.naturalWidth, 1600), H = Math.round(W * img.naturalHeight / img.naturalWidth);
+  cv.width = W; cv.height = H; ctx.drawImage(img, 0, 0, W, H);
+  const s = W / img.naturalWidth, lw = Math.max(2, W / 300), r = Math.max(9, W / 70);
+  ctx.lineWidth = lw; ctx.strokeStyle = "#e26a4c"; ctx.fillStyle = "rgba(226,106,76,.18)";
+  if (pts.length > 1) { ctx.beginPath(); pts.forEach((p, i) => (i ? ctx.lineTo : ctx.moveTo).call(ctx, p[0] * s, p[1] * s)); if (pts.length === 4) { ctx.closePath(); ctx.fill(); } ctx.stroke(); }
+  pts.forEach((p, i) => { ctx.beginPath(); ctx.arc(p[0] * s, p[1] * s, r, 0, 7); ctx.fillStyle = "#b5432a"; ctx.fill(); ctx.strokeStyle = "#fff"; ctx.stroke();
+    ctx.fillStyle = "#fff"; ctx.font = `700 ${r * 1.1}px Inter,sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(String(i + 1), p[0] * s, p[1] * s); });
+}
+function toImg(e) { const b = cv.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * img.naturalWidth, (e.clientY - b.top) / b.height * img.naturalHeight]; }
+cv.addEventListener("pointerdown", (e) => {
+  if (!img) return; const p = toImg(e), near = img.naturalWidth / 25;
+  drag = pts.findIndex((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < near);
+  if (drag < 0 && pts.length < 4) { pts.push(p); drag = pts.length - 1; }
+  cv.setPointerCapture(e.pointerId); after();
+});
+cv.addEventListener("pointermove", (e) => { if (drag < 0) return; pts[drag] = toImg(e); draw(); });
+cv.addEventListener("pointerup", () => { if (drag >= 0) { drag = -1; after(); } });
+$("undo").onclick = () => { pts.pop(); after(); };
+$("clear").onclick = () => { pts = []; after(); };
+function after() { draw(); wall = null; if (pts.length === 4) rectify(); else { $("result").hidden = true; } refresh(); }
+
+// ---- straighten: unit square -> the four corners (projective map), sampled into a picture of the wall
+function squareToQuad(q) {
+  const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = q;
+  const sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3;
+  if (Math.abs(sx) < 1e-9 && Math.abs(sy) < 1e-9) return [x1 - x0, x2 - x1, x0, y1 - y0, y2 - y1, y0, 0, 0];
+  const dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2, den = dx1 * dy2 - dx2 * dy1;
+  const g = (sx * dy2 - dx2 * sy) / den, h = (dx1 * sy - sx * dy1) / den;
+  return [x1 - x0 + g * x1, x3 - x0 + h * x3, x0, y1 - y0 + g * y1, y3 - y0 + h * y3, y0, g, h];
+}
+function rectify() {
+  const d = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  let w = (d(pts[0], pts[1]) + d(pts[3], pts[2])) / 2, h = (d(pts[0], pts[3]) + d(pts[1], pts[2])) / 2;
+  const k = Math.min(1, 1024 / Math.max(w, h)); w = Math.max(16, Math.round(w * k)); h = Math.max(16, Math.round(h * k));
+  const src = document.createElement("canvas"); src.width = img.naturalWidth; src.height = img.naturalHeight;
+  const sc = src.getContext("2d"); sc.drawImage(img, 0, 0); const S = sc.getImageData(0, 0, src.width, src.height).data;
+  const out = document.createElement("canvas"); out.width = w; out.height = h; const oc = out.getContext("2d"), O = oc.createImageData(w, h);
+  const [a, b, c, dd, e, f, g, hh] = squareToQuad(pts), SW = src.width, SH = src.height;
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const u = (i + .5) / w, v = (j + .5) / h, z = g * u + hh * v + 1;
+    const x = (a * u + b * v + c) / z, y = (dd * u + e * v + f) / z;
+    const xi = Math.min(SW - 2, Math.max(0, x | 0)), yi = Math.min(SH - 2, Math.max(0, y | 0)), fx = x - xi, fy = y - yi;
+    const p = (yi * SW + xi) * 4, q = ((j * w) + i) * 4;
+    for (let ch = 0; ch < 3; ch++) O.data[q + ch] = S[p + ch] * (1 - fx) * (1 - fy) + S[p + 4 + ch] * fx * (1 - fy) + S[p + SW * 4 + ch] * (1 - fx) * fy + S[p + SW * 4 + 4 + ch] * fx * fy;
+    O.data[q + 3] = 255;
+  }
+  oc.putImageData(O, 0, 0);
+  out.toBlob((bl) => { wall = bl; $("result").src = URL.createObjectURL(bl); $("result").hidden = false; $("rnote").textContent = `${w} × ${h} px, ${Math.round(bl.size / 1024)} KB`; refresh(); }, "image/jpeg", 0.82);
+}
+function smallPhoto() {
+  return new Promise((res) => { const k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
+    c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); c.toBlob(res, "image/jpeg", 0.72); });
+}
+function record(extra) {
+  return Object.assign({ v: 1, file: cur.name, ...meta, image_w: img.naturalWidth, image_h: img.naturalHeight,
+    corners_px: pts.map((p) => [Math.round(p[0]), Math.round(p[1])]), corner_order: "top-left, top-right, bottom-right, bottom-left",
+    address: $("addr").value.trim() || null, note: $("note").value.trim() || null, taken_saved: new Date().toISOString(), source: "owner" }, extra);
+}
+
+// ---- saving: into the project (assets + db) or as a file to upload in the chat
+$("save").onclick = async () => {
+  if (!wall || !db || !assets) return;
+  $("save").disabled = true; msg("Saving...");
+  try {
+    const t = await assets.upload(wall), ph = await assets.upload(await smallPhoto());
+    const id = (meta.taken || new Date().toISOString()).replace(/[^0-9]/g, "").slice(0, 14) + "_" + Math.random().toString(36).slice(2, 6);
+    await db.collection("captures").doc(id).set(record({ id, wall_asset: t.id, photo_asset: ph.id, wall_kb: Math.round(t.sizeBytes / 1024), photo_kb: Math.round(ph.sizeBytes / 1024) }));
+    msg("Saved. Claude can read it from here; nothing to upload.");
+    $("note").value = ""; setTimeout(nextPhoto, 600);
+  } catch (e) { msg("Could not save here (" + (e.code || e.message || "error") + "). Use Download file instead.", true); }
+  refresh();
+};
+$("dl").onclick = async () => {
+  if (!wall) return;
+  const b64 = (bl) => new Promise((r) => { const fr = new FileReader(); fr.onload = () => r(String(fr.result).split(",")[1]); fr.readAsDataURL(bl); });
+  const doc = record({ wall_jpeg_base64: await b64(wall), photo_jpeg_base64: await b64(await smallPhoto()) });
+  const name = "wall_" + (cur.name.replace(/\.[^.]+$/, "") || "photo") + ".json";
+  try { await downloads.save({ filename: name, data: JSON.stringify(doc) }); msg("Downloaded " + name + ". Upload it in the chat."); }
+  catch (e) { msg("Download was not possible here (" + (e.code || "error") + ").", true); }
+};
+function showSaved(rows) {
+  if (!rows.length) { $("saved").innerHTML = '<p class="queue">Nothing saved yet.</p>'; return; }
+  $("saved").innerHTML = rows.map((r) => `<div class="item"><img src="/_blob/${esc(r.wall_asset)}" alt=""><div>${esc(r.address || (r.lat != null ? r.lat.toFixed(5) + ", " + r.lon.toFixed(5) : r.file))}<br><span style="color:var(--mut)">${esc((r.taken || "").slice(0, 10))} · ${r.heading_deg != null ? Math.round(r.heading_deg) + "° " + compass(r.heading_deg) : "no heading"}</span></div></div>`).join("");
+}
+function refresh() {
+  $("undo").disabled = !pts.length; $("clear").disabled = !pts.length; $("next").disabled = !cur;
+  $("save").disabled = !(wall && db && assets); $("dl").disabled = !(wall && downloads);
+  if (wall && !(db && assets)) $("save").title = "Saving here needs edit access to this page";
+}
+function msg(t, bad) { $("msg").textContent = t; $("msg").className = "msg" + (bad ? " warn" : ""); }
+window.addEventListener("resize", draw);
+}
+</script>
