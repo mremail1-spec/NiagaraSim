@@ -486,8 +486,9 @@ def build_businesses(pack: Pack, seed: int = 1) -> list[dict]:
         if c:
             r["name"], r["rooms"] = c["new_name"], c.get("rooms", r.get("rooms"))
             r["closed_from"], r["closed_source"] = "", "renamed from " + c["old_name"]
+            r.pop("closed_given", None)
             continue
-        r["closed_from"], r["closed_source"] = dated.get(_gkey(r), r.get("closed_given", ("", "")))
+        r["closed_from"], r["closed_source"] = dated.get(_gkey(r), r.pop("closed_given", ("", "")))
     print(f"{sum(1 for r in rows if r['closed_from'])} businesses dated as closed (kept for past years)")
 
     # tract and Tourist Core flags for everything added after the map places
