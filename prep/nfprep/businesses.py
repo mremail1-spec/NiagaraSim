@@ -381,6 +381,8 @@ def build_businesses(pack: Pack, seed: int = 1) -> list[dict]:
         add("correction", c["name"], c["category"], la, lo)
         rows[-1]["address_hint"] = nice_case(c.get("address", ""))
         rows[-1]["format_weight"] *= float(c.get("pull", 1.0))      # measured draw, e.g. Niagara Parks lot counts
+        if c.get("closed_from"):                                   # traded in the base year, closed since
+            rows[-1]["closed_given"] = (c["closed_from"], c.get("closed_source", c.get("reported_by", "")))
 
     # real businesses the map misses, from Niagara Region's Employment Inventory 2025 (each one a named
     # establishment at a surveyed address). These replace the synthetic stand-ins the build used to add
@@ -485,7 +487,7 @@ def build_businesses(pack: Pack, seed: int = 1) -> list[dict]:
             r["name"], r["rooms"] = c["new_name"], c.get("rooms", r.get("rooms"))
             r["closed_from"], r["closed_source"] = "", "renamed from " + c["old_name"]
             continue
-        r["closed_from"], r["closed_source"] = dated.get(_gkey(r), ("", ""))
+        r["closed_from"], r["closed_source"] = dated.get(_gkey(r), r.get("closed_given", ("", "")))
     print(f"{sum(1 for r in rows if r['closed_from'])} businesses dated as closed (kept for past years)")
 
     # tract and Tourist Core flags for everything added after the map places
