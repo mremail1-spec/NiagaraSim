@@ -13,7 +13,7 @@
   {
    "area": "Traffic",
    "test": "Regional roads, correlation with 2019 counts",
-   "score": 0.732,
+   "score": 0.734,
    "pass_mark": ">= 0.6",
    "result": "pass",
    "note": "77 sections; edge counts used as inputs are not scored"
@@ -21,7 +21,7 @@
   {
    "area": "Traffic",
    "test": "Regional roads, correlation with 2025 counts",
-   "score": 0.748,
+   "score": 0.749,
    "pass_mark": ">= 0.6",
    "result": "pass",
    "note": "Region's 2025 counts, 69 sections in the city"
@@ -29,7 +29,7 @@
   {
    "area": "Traffic",
    "test": "Provincial highways, correlation with 2019 counts",
-   "score": 0.775,
+   "score": 0.769,
    "pass_mark": ">= 0.6",
    "result": "pass",
    "note": ""
@@ -85,10 +85,10 @@
   {
    "area": "Sales at a site",
    "test": "Model revenue against surveyed employee band (Employment Inventory 2025)",
-   "score": 0.227,
+   "score": 0.293,
    "pass_mark": ">= 0.3",
    "result": "miss",
-   "note": "408 businesses matched"
+   "note": "762 businesses matched"
   },
   {
    "area": "Closures",
@@ -126,7 +126,7 @@
  "diagnostics": [
   {
    "what": "2023-2025 closures: does low modelled revenue pick them out? (skill over each kind's rate)",
-   "score": -0.012,
+   "score": -0.011,
    "reading": "155 closures of 1298, causes not recorded; near zero means closures here are mostly not about customer numbers, or the causes are mixed"
   }
  ],

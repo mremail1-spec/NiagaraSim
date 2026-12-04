@@ -4,7 +4,7 @@
   "fitted": {
    "cash_buffer_months": 12,
    "dormant_below_share_of_normal_revenue": 0.3,
-   "entry_sensitivity": 0.2,
+   "entry_sensitivity": 0.0,
    "land_redevelopment_hazard": 0.04,
    "land_debt_hazard": 0.0
   },
@@ -15,61 +15,61 @@
    "margin_spread": 0.06
   }
  },
- "rms_log_error_with_cash_model": 0.075,
- "rms_log_error_base_rate_only": 0.099,
- "rms_log_error_without_land_channel": 0.087,
+ "rms_log_error_with_cash_model": 0.077,
+ "rms_log_error_base_rate_only": 0.107,
+ "rms_log_error_without_land_channel": 0.09,
  "placebo_same_closures_spread_evenly": {
-  "rms_log_error": 0.086,
-  "redevelopment_hazard": 0.01,
+  "rms_log_error": 0.085,
+  "redevelopment_hazard": 0.04,
   "debt_hazard": 0.0,
   "note": "the land pressure spread evenly over all businesses: tests whether the land map matters or only the timing"
  },
  "land": {
   "businesses_on_pressured_land": {
-   "full": 322,
-   "half": 93,
+   "full": 333,
+   "half": 85,
    "of": 1077,
-   "in_tourist_core_full": 286
+   "in_tourist_core_full": 301
   },
   "by_year": {
    "2020": {
-    "land_closures": 27.4,
+    "land_closures": 27.9,
     "cash_closures": 0.3,
     "other_closures": 75.4,
-    "land_share_of_closures": 0.266,
-    "land_share_in_tourist_core": 0.464
+    "land_share_of_closures": 0.269,
+    "land_share_in_tourist_core": 0.473
    },
    "2021": {
-    "land_closures": 34.2,
-    "cash_closures": 2.7,
+    "land_closures": 34.8,
+    "cash_closures": 3.0,
     "other_closures": 75.4,
-    "land_share_of_closures": 0.304,
-    "land_share_in_tourist_core": 0.505
+    "land_share_of_closures": 0.308,
+    "land_share_in_tourist_core": 0.512
    },
    "2022": {
-    "land_closures": 24.1,
-    "cash_closures": 3.8,
+    "land_closures": 24.6,
+    "cash_closures": 4.0,
     "other_closures": 75.4,
-    "land_share_of_closures": 0.233,
-    "land_share_in_tourist_core": 0.408
+    "land_share_of_closures": 0.236,
+    "land_share_in_tourist_core": 0.415
    },
    "2023": {
     "land_closures": 0.0,
-    "cash_closures": 1.6,
+    "cash_closures": 2.4,
     "other_closures": 75.4,
     "land_share_of_closures": 0.0,
     "land_share_in_tourist_core": 0.0
    },
    "2024": {
     "land_closures": 2.8,
-    "cash_closures": 0.4,
+    "cash_closures": 0.5,
     "other_closures": 75.4,
-    "land_share_of_closures": 0.035,
-    "land_share_in_tourist_core": 0.08
+    "land_share_of_closures": 0.036,
+    "land_share_in_tourist_core": 0.082
    },
    "2025": {
     "land_closures": 0.0,
-    "cash_closures": 2.1,
+    "cash_closures": 2.4,
     "other_closures": 75.4,
     "land_share_of_closures": 0.0,
     "land_share_in_tourist_core": 0.0
@@ -79,12 +79,12 @@
  "industries": {
   "Restaurants and food service": {
    "simulated": {
-    "2021": 314.0,
-    "2022": 307.8,
-    "2023": 302.8,
-    "2024": 308.8,
-    "2025": 313.9,
-    "2026": 319.6
+    "2021": 318.0,
+    "2022": 314.6,
+    "2023": 310.3,
+    "2024": 316.3,
+    "2025": 321.4,
+    "2026": 327.5
    },
    "actual": {
     "2021": 269.0,
@@ -95,22 +95,22 @@
     "2026": 326.0
    },
    "base_rate_only": {
-    "2021": 307.2,
-    "2022": 310.8,
-    "2023": 316.3,
-    "2024": 322.8,
-    "2025": 329.4,
-    "2026": 335.8
+    "2021": 310.1,
+    "2022": 316.3,
+    "2023": 322.6,
+    "2024": 329.1,
+    "2025": 335.7,
+    "2026": 342.4
    }
   },
   "Hotels and motels": {
    "simulated": {
-    "2021": 85.7,
-    "2022": 81.0,
-    "2023": 77.5,
-    "2024": 78.8,
-    "2025": 79.6,
-    "2026": 80.7
+    "2021": 86.5,
+    "2022": 82.5,
+    "2023": 79.1,
+    "2024": 80.5,
+    "2025": 81.4,
+    "2026": 82.5
    },
    "actual": {
     "2021": 79.0,
@@ -121,22 +121,22 @@
     "2026": 76.0
    },
    "base_rate_only": {
-    "2021": 89.0,
-    "2022": 90.0,
-    "2023": 91.5,
-    "2024": 93.4,
-    "2025": 95.2,
-    "2026": 97.0
+    "2021": 89.8,
+    "2022": 91.6,
+    "2023": 93.4,
+    "2024": 95.3,
+    "2025": 97.2,
+    "2026": 99.1
    }
   },
   "Amusement and gambling": {
    "simulated": {
-    "2021": 53.3,
-    "2022": 51.6,
-    "2023": 49.4,
-    "2024": 50.3,
-    "2025": 51.1,
-    "2026": 51.7
+    "2021": 53.8,
+    "2022": 52.6,
+    "2023": 50.5,
+    "2024": 51.4,
+    "2025": 52.2,
+    "2026": 52.9
    },
    "actual": {
     "2021": 45.0,
@@ -147,22 +147,22 @@
     "2026": 48.0
    },
    "base_rate_only": {
-    "2021": 51.5,
-    "2022": 52.1,
-    "2023": 53.0,
-    "2024": 54.1,
-    "2025": 55.2,
-    "2026": 56.2
+    "2021": 52.0,
+    "2022": 53.1,
+    "2023": 54.1,
+    "2024": 55.2,
+    "2025": 56.3,
+    "2026": 57.4
    }
   },
   "Food stores": {
    "simulated": {
-    "2021": 89.8,
-    "2022": 89.2,
-    "2023": 89.5,
-    "2024": 91.4,
-    "2025": 93.2,
-    "2026": 95.3
+    "2021": 90.3,
+    "2022": 90.1,
+    "2023": 90.6,
+    "2024": 92.4,
+    "2025": 94.1,
+    "2026": 95.9
    },
    "actual": {
     "2021": 85.0,
@@ -173,22 +173,22 @@
     "2026": 98.0
    },
    "base_rate_only": {
-    "2021": 91.3,
-    "2022": 92.8,
-    "2023": 94.6,
-    "2024": 96.6,
-    "2025": 98.7,
-    "2026": 100.9
+    "2021": 91.8,
+    "2022": 93.6,
+    "2023": 95.5,
+    "2024": 97.4,
+    "2025": 99.4,
+    "2026": 101.4
    }
   },
   "Personal services": {
    "simulated": {
-    "2021": 68.2,
-    "2022": 67.0,
-    "2023": 65.6,
-    "2024": 66.4,
-    "2025": 67.5,
-    "2026": 68.2
+    "2021": 70.0,
+    "2022": 68.9,
+    "2023": 66.8,
+    "2024": 66.8,
+    "2025": 67.8,
+    "2026": 68.1
    },
    "actual": {
     "2021": 71.0,
@@ -199,22 +199,22 @@
     "2026": 74.0
    },
    "base_rate_only": {
-    "2021": 66.7,
-    "2022": 67.5,
-    "2023": 68.7,
-    "2024": 70.2,
-    "2025": 71.6,
-    "2026": 73.0
+    "2021": 67.3,
+    "2022": 68.7,
+    "2023": 70.1,
+    "2024": 71.5,
+    "2025": 72.9,
+    "2026": 74.3
    }
   },
   "Health offices": {
    "simulated": {
-    "2021": 197.6,
-    "2022": 199.9,
-    "2023": 203.4,
-    "2024": 207.7,
-    "2025": 212.4,
-    "2026": 217.4
+    "2021": 198.1,
+    "2022": 200.3,
+    "2023": 203.7,
+    "2024": 207.8,
+    "2025": 211.8,
+    "2026": 216.1
    },
    "actual": {
     "2021": 187.0,
@@ -225,12 +225,12 @@
     "2026": 221.0
    },
    "base_rate_only": {
-    "2021": 198.4,
-    "2022": 202.1,
-    "2023": 206.3,
-    "2024": 210.8,
-    "2025": 215.5,
-    "2026": 220.6
+    "2021": 198.9,
+    "2022": 202.9,
+    "2023": 206.9,
+    "2024": 211.1,
+    "2025": 215.3,
+    "2026": 219.6
    }
   }
  }

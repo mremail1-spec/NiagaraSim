@@ -7,15 +7,15 @@
   "by_kind": {
    "home_electronics": {
     "matched": 33,
-    "rank_correlation": 0.186
+    "rank_correlation": 0.275
    },
    "grocery_food": {
     "matched": 88,
-    "rank_correlation": 0.373
+    "rank_correlation": 0.35
    },
    "personal_services": {
     "matched": 99,
-    "rank_correlation": 0.322
+    "rank_correlation": 0.266
    },
    "accommodation": {
     "matched": 62,
@@ -23,23 +23,23 @@
    },
    "fast_food": {
     "matched": 65,
-    "rank_correlation": -0.024
+    "rank_correlation": -0.019
    },
    "health": {
     "matched": 75,
-    "rank_correlation": 0.212
+    "rank_correlation": 0.228
    },
    "restaurant": {
     "matched": 105,
-    "rank_correlation": 0.216
+    "rank_correlation": 0.229
    },
    "pharmacy": {
     "matched": 33,
-    "rank_correlation": 0.655
+    "rank_correlation": 0.517
    },
    "cafe": {
     "matched": 25,
-    "rank_correlation": 0.186
+    "rank_correlation": 0.179
    },
    "auto_service": {
     "matched": 62,
@@ -47,14 +47,14 @@
    },
    "tobacco_cannabis": {
     "matched": 17,
-    "rank_correlation": 0.086
+    "rank_correlation": -0.083
    },
    "auto_dealer": {
     "matched": 19,
     "rank_correlation": 0.768
    }
   },
-  "weighted_rank_correlation": 0.293
+  "weighted_rank_correlation": 0.28
  },
  "closures_2023_2025": {
   "window": "open in 2023, closed by 2025",
@@ -69,10 +69,10 @@
     "ranking": 0.534
    },
    "model_location": {
-    "brier": 0.1069,
+    "brier": 0.107,
     "skill_vs_overall": -0.017,
     "skill_vs_kind_rate": -0.011,
-    "ranking": 0.533
+    "ranking": 0.534
    },
    "facts": {
     "brier": 0.1027,
@@ -82,14 +82,14 @@
    },
    "facts_and_model": {
     "brier": 0.1025,
-    "skill_vs_overall": 0.026,
+    "skill_vs_overall": 0.025,
     "skill_vs_kind_rate": 0.031,
     "ranking": 0.667
    }
   },
   "single_feature_ranking_higher_means_more_closures": {
-   "model forecast rank within kind": 0.494,
-   "model visitor share": 0.503,
+   "model forecast rank within kind": 0.495,
+   "model visitor share": 0.504,
    "log age": 0.41,
    "age unknown": 0.491,
    "employee band": 0.354,
@@ -188,12 +188,12 @@
   "coefficients_standardised": {
    "intercept": -2.204,
    "kind (none here)": 0.0,
-   "model forecast rank within kind": -0.062,
-   "model visitor share": 0.187,
+   "model forecast rank within kind": -0.06,
+   "model visitor share": 0.19,
    "log age": -0.308,
    "age unknown": -0.057,
-   "employee band": -0.646,
-   "log floor area": -0.204
+   "employee band": -0.648,
+   "log floor area": -0.203
   }
  },
  "closures_2016_2019": {
@@ -212,7 +212,7 @@
     "brier": 0.1087,
     "skill_vs_overall": 0.013,
     "skill_vs_kind_rate": -0.005,
-    "ranking": 0.592
+    "ranking": 0.593
    },
    "facts": {
     "brier": 0.1084,
@@ -221,15 +221,15 @@
     "ranking": 0.665
    },
    "facts_and_model": {
-    "brier": 0.1079,
-    "skill_vs_overall": 0.02,
-    "skill_vs_kind_rate": 0.002,
-    "ranking": 0.667
+    "brier": 0.1078,
+    "skill_vs_overall": 0.021,
+    "skill_vs_kind_rate": 0.003,
+    "ranking": 0.669
    }
   },
   "single_feature_ranking_higher_means_more_closures": {
-   "model forecast rank within kind": 0.485,
-   "model visitor share": 0.537,
+   "model forecast rank within kind": 0.483,
+   "model visitor share": 0.539,
    "log age": 0.439,
    "age unknown": 0.485,
    "employee band": 0.407,
@@ -328,11 +328,11 @@
   "coefficients_standardised": {
    "intercept": -2.05,
    "kind (none here)": 0.0,
-   "model forecast rank within kind": -0.117,
-   "model visitor share": 0.212,
-   "log age": -0.178,
-   "age unknown": -0.047,
-   "employee band": -0.464,
+   "model forecast rank within kind": -0.129,
+   "model visitor share": 0.21,
+   "log age": -0.177,
+   "age unknown": -0.048,
+   "employee band": -0.465,
    "log floor area": 0.276
   }
  }

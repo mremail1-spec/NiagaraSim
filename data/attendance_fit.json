@@ -4,41 +4,41 @@
   "last_run": {
    "Butterfly Conservatory": {
     "published": 303791.0,
-    "simulated_before": 305345.0
+    "simulated_before": 304384.0
    },
    "Floral Showhouse": {
     "published": 63488.0,
-    "simulated_before": 62972.0
+    "simulated_before": 63503.0
    },
    "Journey Behind the Falls": {
     "published": 917075.0,
-    "simulated_before": 916676.0
+    "simulated_before": 913756.0
    },
    "Niagara Parks Power Station": {
     "published": 334206.0,
-    "simulated_before": 333065.0
+    "simulated_before": 333785.0
    },
    "Niagara\u2019s Fury": {
     "published": 125476.0,
-    "simulated_before": 125143.0
+    "simulated_before": 126226.0
    },
    "Whirlpool Aero Car": {
     "published": 190481.0,
-    "simulated_before": 189849.0
+    "simulated_before": 190185.0
    },
    "White Water Walk": {
     "published": 211930.0,
-    "simulated_before": 210647.0
+    "simulated_before": 212071.0
    }
   }
  },
  "factor": {
-  "Butterfly Conservatory": 0.9855,
-  "Floral Showhouse": 1.0026,
-  "Journey Behind the Falls": 0.9967,
-  "Niagara Parks Power Station": 1.0005,
-  "Niagara\u2019s Fury": 0.9962,
-  "Whirlpool Aero Car": 0.9879,
-  "White Water Walk": 1.0014
+  "Butterfly Conservatory": 0.9836,
+  "Floral Showhouse": 1.0024,
+  "Journey Behind the Falls": 1.0003,
+  "Niagara Parks Power Station": 1.0018,
+  "Niagara\u2019s Fury": 0.9903,
+  "Whirlpool Aero Car": 0.9894,
+  "White Water Walk": 1.0007
  }
 }
