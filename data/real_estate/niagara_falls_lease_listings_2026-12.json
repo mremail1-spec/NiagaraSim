@@ -1,0 +1,130 @@
+{
+ "_meta": {
+  "what": "Commercial asking rents in Niagara Falls listed in early December 2026 (Kijiji, SquareYards, Ovlix), retail and office only, where the rent per square foot can be worked out: a monthly rent with a size, or a rent stated per square foot.",
+  "label": "Third-party listing sites; asking rents set by landlords, not signed leases. Net or gross mostly unstated.",
+  "dropped": "Industrial units; listings with no size and a monthly rent; bare Kijiji figures that Ovlix shows as monthly but read as per square foot only where the size makes a monthly reading absurd; to-be-built units (8685 Lundy's Ln drive-thru, $35-50).",
+  "read": "2026-12-04"
+ },
+ "listings": [
+  {
+   "address": "4640 Queen St",
+   "sqft": 1560,
+   "rent_month": 2750,
+   "rent_psf_year": 21.2,
+   "use": "retail, corner unit",
+   "terms": "gross: base rent, TMI and HST included"
+  },
+  {
+   "address": "4515 Queen St",
+   "sqft": 1200,
+   "rent_month": 2890,
+   "rent_psf_year": 28.9,
+   "use": "retail, restaurant, office, showroom; main floor",
+   "terms": "not stated"
+  },
+  {
+   "address": "4691 Ontario Av",
+   "sqft": 700,
+   "rent_month": 1600,
+   "rent_psf_year": 27.4,
+   "use": "office",
+   "terms": "not stated"
+  },
+  {
+   "address": "4617 Crysler Av",
+   "sqft": 1000,
+   "rent_month": 1300,
+   "rent_psf_year": 15.6,
+   "use": "retail; ground floor",
+   "terms": "gross"
+  },
+  {
+   "address": "4683 Crysler Av",
+   "sqft": 2425,
+   "rent_month": null,
+   "rent_psf_year": 18.0,
+   "use": "commercial",
+   "terms": "not stated; $18 read as per sq ft a year"
+  },
+  {
+   "address": "4949 Victoria Av",
+   "sqft": 2610,
+   "rent_month": 2800,
+   "rent_psf_year": 12.9,
+   "use": "commercial",
+   "terms": "not stated"
+  },
+  {
+   "address": "5970 Lundy's Ln",
+   "sqft": 4001,
+   "rent_month": 3900,
+   "rent_psf_year": 11.7,
+   "use": "retail; main floor 2,728 plus partial second floor 1,273",
+   "terms": "not stated"
+  },
+  {
+   "address": "5124 Morrison St",
+   "sqft": 1900,
+   "rent_month": 1500,
+   "rent_psf_year": 9.5,
+   "use": "retail; main floor (asking cut 40%)",
+   "terms": "not stated"
+  },
+  {
+   "address": "6510 Lundy's Ln",
+   "sqft": 9500,
+   "rent_month": null,
+   "rent_psf_year": 14.0,
+   "use": "retail",
+   "terms": "tenant pays utilities; $14 read as per sq ft a year"
+  },
+  {
+   "address": "6580 Lundy's Ln",
+   "sqft": 1200,
+   "rent_month": null,
+   "rent_psf_year": 39.0,
+   "use": "retail, restaurant",
+   "terms": "TMI included, tenant pays utilities; $39 read as per sq ft a year"
+  },
+  {
+   "address": "8189 Lundy's Ln",
+   "sqft": 1800,
+   "rent_month": null,
+   "rent_psf_year": 23.0,
+   "use": "retail",
+   "terms": "not stated; per sq ft a year"
+  },
+  {
+   "address": "8685 Lundy's Ln",
+   "sqft": 1591,
+   "rent_month": null,
+   "rent_psf_year": 25.0,
+   "use": "professional office",
+   "terms": "not stated; per sq ft a year"
+  },
+  {
+   "address": "8123 Lundy's Ln",
+   "sqft": 1575,
+   "rent_month": null,
+   "rent_psf_year": 15.0,
+   "use": "professional office",
+   "terms": "not stated; per sq ft a year"
+  },
+  {
+   "address": "6140 William St",
+   "sqft": 600,
+   "rent_month": 1200,
+   "rent_psf_year": 24.0,
+   "use": "office",
+   "terms": "not stated"
+  },
+  {
+   "address": "7950 Portage Rd",
+   "sqft": 1200,
+   "rent_month": 3500,
+   "rent_psf_year": 35.0,
+   "use": "store with apartment or office; ground floor",
+   "terms": "not stated; includes the apartment"
+  }
+ ]
+}

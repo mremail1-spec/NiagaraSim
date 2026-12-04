@@ -53,6 +53,12 @@ MARGIN_SPREAD = 0.06          # spread of normal-year profit margins within an i
 DEBT_RATIO = 0.20             # business debt as a share of normal-year revenue
 BASE_EXIT = 0.07              # yearly closures for reasons other than running out of cash
 BASE_ENTRY = 0.09             # yearly openings as a share of businesses, in a normal year
+# Measured yearly closure rate by industry, 2022-2025 (Niagara Region Employment Inventory; GOVERNMENT DATA;
+# docs/closure_factors_check.json): turnover differs by trade (hair and nail salons 10.5%, food stores 3.4%).
+# Used as each industry's background closures when EXIT_BY_INDUSTRY_ON; openings then keep the same net drift
+# (BASE_ENTRY - BASE_EXIT) so only turnover changes, not growth.
+EXIT_BY_INDUSTRY = {"722": 0.074, "721": 0.050, "713": 0.051, "445": 0.034, "812": 0.105, "621": 0.056}
+EXIT_BY_INDUSTRY_ON = True
 WAGE_LINKED_TO_MINIMUM = {"722": 0.6, "721": 0.5, "713": 0.5, "445": 0.5, "812": 0.4, "621": 0.15}
 
 
@@ -60,6 +66,7 @@ WAGE_LINKED_TO_MINIMUM = {"722": 0.6, "721": 0.5, "713": 0.5, "445": 0.5, "812":
 # "rooms_leased_yearly_average", "low", "high") was tested against the employer counts and fitted worse (rms error
 # 0.087 against 0.080): left off. The guests also spent locally (groceries, phones), so they are not pure noise.
 ASYLUM_CASE = "none"
+REUSE = False                 # True: reuse this city's yearly engine runs when newer than city.json (experiments)
 
 
 def tourist_occupancy(cond: dict, y: str, case: str | None = None) -> float:
@@ -227,8 +234,9 @@ def industry_counts(revenue: dict, naics: list[str], closed: dict, counts: dict,
             fin = closed[y][idx].mean(axis=1).sum() * (level / n)
             lan = float(land[y][idx].sum()) * (level / n) if land else 0.0
             ratio = revenue[y][idx].sum() / r0.sum()
-            entries = BASE_ENTRY * level * np.clip(1 + entry_sensitivity * (ratio - 1), 0, 3)
-            level = level - fin - lan - BASE_EXIT * level + entries
+            ex = EXIT_BY_INDUSTRY.get(code, BASE_EXIT) if EXIT_BY_INDUSTRY_ON else BASE_EXIT
+            entries = (ex + BASE_ENTRY - BASE_EXIT) * level * np.clip(1 + entry_sensitivity * (ratio - 1), 0, 3)
+            level = level - fin - lan - ex * level + entries
             june = str(int(y) + 1)
             series[june] = round(start * (level / n) * active(min(june, "2025")) / max(base, 1e-9), 1)
         out[code] = series
@@ -257,7 +265,7 @@ def main() -> dict:
     cats, b = city["sim_categories"], city["businesses"]
     keep = [i for i in range(len(b["name"])) if not b["external"][i] and b["employer"][i]]
     naics_all = [CATEGORY_NAICS.get(cats[c], "") for c in b["sim_category"]]
-    revenue = yearly_revenue(city_path, "city" if ASYLUM_CASE == "none" else "city_" + ASYLUM_CASE)
+    revenue = yearly_revenue(city_path, "city" if ASYLUM_CASE == "none" else "city_" + ASYLUM_CASE, reuse=REUSE)
     rev = {y: v[keep] for y, v in revenue.items()}
     naics = [naics_all[i] for i in keep]
     rf = location_factors([b["lat"][i] for i in keep], [b["lon"][i] for i in keep])

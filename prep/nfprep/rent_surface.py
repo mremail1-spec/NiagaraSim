@@ -2,7 +2,7 @@
 
 Rent per square foot per year at a point = distance-weighted average of retail and office asking rents
 (and of rents tenants pay, from businesses and buildings for sale: niagara_falls_inplace_rents_2026-11.json)
-within 1.5 km (data/real_estate/niagara_falls_commercial_lease_2026-11.json, placed on the City's
+within 1.5 km (data/real_estate/niagara_falls_commercial_lease_2026-11.json and _lease_listings_2026-12.json, placed on the City's
 address points), leaning toward the city median where listings are few (as if two median listings
 stood at the point). Only 13 asking rents exist, so this separates districts, not blocks: approximate.
 Floor area = Niagara Region's Employment Inventory 2025 indoor floor area for a business matched by
@@ -37,9 +37,18 @@ class RentSurface:
     def __init__(self):
         pts = {p["address"].upper(): p for p in csv.DictReader(open(DATA_DIR / "address_points.csv"))}
         lat, lon, v = [], [], []
-        for r in json.loads((DATA_DIR / "real_estate/niagara_falls_commercial_lease_2026-11.json").read_text())["listings"]:
+        seen = set()
+        listings = (json.loads((DATA_DIR / "real_estate/niagara_falls_commercial_lease_2026-11.json").read_text())["listings"]
+                    + json.loads((DATA_DIR / "real_estate/niagara_falls_lease_listings_2026-12.json").read_text())["listings"])
+        for r in listings:
+            if _key(r["address"]) in seen:          # the same space listed in November and December
+                continue
+            seen.add(_key(r["address"]))
             rent = r.get("rent_psf_year") or r.get("rent_psf_year_from_month")
             if not rent or "industrial" in (r.get("use") or ""):
+                continue
+            size = r.get("sqft") or r.get("size_sqft")
+            if size and float(size) < 400:              # kiosks and one-room office suites price far above a storefront per sq ft
                 continue
             k = _key(r["address"])
             p = pts.get(k) if k else None

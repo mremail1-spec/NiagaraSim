@@ -17,10 +17,10 @@
  },
  "rms_log_error_with_cash_model": 0.08,
  "rms_log_error_base_rate_only": 0.107,
- "rms_log_error_without_land_channel": 0.089,
+ "rms_log_error_without_land_channel": 0.097,
  "placebo_same_closures_spread_evenly": {
-  "rms_log_error": 0.088,
-  "redevelopment_hazard": 0.04,
+  "rms_log_error": 0.09,
+  "redevelopment_hazard": 0.02,
   "debt_hazard": 0.0,
   "note": "the land pressure spread evenly over all businesses: tests whether the land map matters or only the timing"
  },
@@ -108,7 +108,7 @@
     "2021": 86.8,
     "2022": 83.0,
     "2023": 79.8,
-    "2024": 81.1,
+    "2024": 81.2,
     "2025": 82.0,
     "2026": 83.1
    },
@@ -213,7 +213,7 @@
     "2022": 200.5,
     "2023": 203.9,
     "2024": 208.0,
-    "2025": 212.1,
+    "2025": 212.0,
     "2026": 216.3
    },
    "actual": {
