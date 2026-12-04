@@ -1,0 +1,140 @@
+{
+ "_meta": {
+  "what": "How spread out are simulated sales among independent businesses, against Statistics Canada's small businesses?",
+  "rule": "judged trades pass if the simulated average is within 0.67-1.5 of Statistics Canada's average. The median is shown but not judged: Statistics Canada counts home-based one-person businesses the map has few of, which pulls its median far below a storefront median"
+ },
+ "trades": {
+  "722": {
+   "label": "Restaurants, cafes and bars",
+   "n": 385,
+   "simulated": {
+    "p25": 297328,
+    "median": 509119,
+    "p75": 988105,
+    "mean": 793525,
+    "zero_sales": 1,
+    "total": 305507198
+   },
+   "statcan_ontario_small": {
+    "p25": 213000.0,
+    "median": 483000.0,
+    "p75": 992000.0,
+    "mean": 769500.0
+   },
+   "median_ratio": 1.05,
+   "judged": true,
+   "mean_ratio": 1.03,
+   "pass": true
+  },
+  "445": {
+   "label": "Food stores",
+   "n": 202,
+   "simulated": {
+    "p25": 147143,
+    "median": 305689,
+    "p75": 799593,
+    "mean": 875527,
+    "zero_sales": 5,
+    "total": 176856517
+   },
+   "statcan_ontario_small": {
+    "p25": 149000.0,
+    "median": 359000.0,
+    "p75": 807000.0,
+    "mean": 660600.0
+   },
+   "median_ratio": 0.85,
+   "judged": true,
+   "mean_ratio": 1.33,
+   "pass": true
+  },
+  "812": {
+   "label": "Personal services (hair, nails, spas)",
+   "n": 158,
+   "simulated": {
+    "p25": 137573,
+    "median": 192449,
+    "p75": 296998,
+    "mean": 243426,
+    "zero_sales": 0,
+    "total": 38461239
+   },
+   "statcan_ontario_small": {
+    "p25": 50000.0,
+    "median": 84000.0,
+    "p75": 191000.0,
+    "mean": 203200.0
+   },
+   "median_ratio": 2.29,
+   "judged": true,
+   "mean_ratio": 1.2,
+   "pass": true
+  },
+  "811": {
+   "label": "Vehicle repair",
+   "n": 77,
+   "simulated": {
+    "p25": 160252,
+    "median": 282486,
+    "p75": 399638,
+    "mean": 327838,
+    "zero_sales": 0,
+    "total": 25243558
+   },
+   "statcan_ontario_small": {
+    "p25": 80000.0,
+    "median": 200000.0,
+    "p75": 598000.0,
+    "mean": 507500.0
+   },
+   "median_ratio": 1.41,
+   "judged": true,
+   "mean_ratio": 0.65,
+   "pass": false
+  },
+  "459": {
+   "label": "Other retail (gifts, hobby, souvenirs)",
+   "n": 98,
+   "simulated": {
+    "p25": 413873,
+    "median": 870275,
+    "p75": 1663143,
+    "mean": 1309338,
+    "zero_sales": 3,
+    "total": 128315143
+   },
+   "statcan_ontario_small": {
+    "p25": 91000.0,
+    "median": 253000.0,
+    "p75": 739000.0,
+    "mean": 599200.0
+   },
+   "median_ratio": 3.44,
+   "judged": false,
+   "mean_ratio": 2.19,
+   "pass": null
+  },
+  "458": {
+   "label": "Clothing",
+   "n": 17,
+   "simulated": {
+    "p25": 1074266,
+    "median": 1352985,
+    "p75": 1769575,
+    "mean": 2216514,
+    "zero_sales": 0,
+    "total": 37680745
+   },
+   "statcan_ontario_small": {
+    "p25": 86000.0,
+    "median": 220000.0,
+    "p75": 569000.0,
+    "mean": 499300.0
+   },
+   "median_ratio": 6.15,
+   "judged": false,
+   "mean_ratio": 4.44,
+   "pass": null
+  }
+ }
+}

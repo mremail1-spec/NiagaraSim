@@ -9,8 +9,8 @@
    "overseas": 8.4
   },
   "sim": {
-   "domestic": 71.6,
-   "us": 20.0,
+   "domestic": 71.7,
+   "us": 19.9,
    "overseas": 8.4
   }
  },
@@ -29,8 +29,8 @@
    "10+": 0.9
   },
   "sim": {
-   "1": 51.3,
-   "2": 30.7,
+   "1": 51.4,
+   "2": 30.6,
    "3": 10.6,
    "4": 4.0,
    "5": 0.7,
@@ -46,10 +46,10 @@
    "friends_relatives": 25.3
   },
   "sim": {
-   "hotel": 63.0,
+   "hotel": 63.1,
    "rental": 2.1,
    "camping": 2.2,
-   "friends_relatives": 32.7
+   "friends_relatives": 32.6
   }
  },
  "party": {
@@ -88,36 +88,36 @@
    "Q4": 23.3
   },
   "sim_domestic": {
-   "Q1": 14.0,
-   "Q2": 24.2,
+   "Q1": 14.1,
+   "Q2": 24.1,
    "Q3": 38.6,
-   "Q4": 23.2
+   "Q4": 23.3
   }
  },
  "hotels": {
   "rooms_in_model": 16021.0,
-  "occupancy_year_sim": 0.603,
-  "parties_turned_away": 124085,
+  "occupancy_year_sim": 0.601,
+  "parties_turned_away": 122774,
   "by_month": {
    "2024-01": {
     "published": 0.369,
-    "sim": 0.371
+    "sim": 0.368
    },
    "2024-03": {
     "published": 0.533,
-    "sim": 0.443
+    "sim": 0.44
    },
    "2024-06": {
     "published": 0.838,
-    "sim": 0.813
+    "sim": 0.808
    },
    "2024-07": {
     "published": 0.855,
-    "sim": 0.918
+    "sim": 0.917
    },
    "2024-10": {
     "published": 0.72,
-    "sim": 0.638
+    "sim": 0.634
    },
    "2024-11": {
     "published": 0.57,
@@ -125,17 +125,17 @@
    },
    "2025-01": {
     "published": 0.368,
-    "sim": 0.371
+    "sim": 0.368
    },
    "2025-03": {
     "published": 0.474,
-    "sim": 0.443
+    "sim": 0.44
    },
    "2025-11": {
     "published": 0.453,
     "sim": 0.5
    }
   },
-  "median_ratio_sim_to_published": 0.97
+  "median_ratio_sim_to_published": 0.964
  }
 }
