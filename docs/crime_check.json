@@ -1,0 +1,82 @@
+{
+ "_meta": {
+  "what": "Does crime near a business go with closures? Police incidents against the Region's closures, by district and site.",
+  "incidents": 714,
+  "spells": 5364,
+  "radius_m": 150,
+  "label": "Both inputs are GOVERNMENT DATA (Niagara Regional Police; Niagara Region)."
+ },
+ "by_district": {
+  "Big-box (Montrose, McLeod, Oakwood)": {
+   "businesses_2025": 250,
+   "incidents_per_100_businesses": 32.8,
+   "street_crime_per_100_businesses": 30.0,
+   "median_incidents_within_150m": 0.0,
+   "closure_rate_2022_2025": 0.066,
+   "closures_vs_business_mix": 0.95
+  },
+  "Elsewhere": {
+   "businesses_2025": 625,
+   "incidents_per_100_businesses": 31.8,
+   "street_crime_per_100_businesses": 22.1,
+   "median_incidents_within_150m": 0.0,
+   "closure_rate_2022_2025": 0.073,
+   "closures_vs_business_mix": 1.04
+  },
+  "Lundy's Lane": {
+   "businesses_2025": 222,
+   "incidents_per_100_businesses": 32.0,
+   "street_crime_per_100_businesses": 24.8,
+   "median_incidents_within_150m": 2.0,
+   "closure_rate_2022_2025": 0.062,
+   "closures_vs_business_mix": 0.74
+  },
+  "Main St (Drummondville)": {
+   "businesses_2025": 69,
+   "incidents_per_100_businesses": 46.4,
+   "street_crime_per_100_businesses": 30.4,
+   "median_incidents_within_150m": 2.0,
+   "closure_rate_2022_2025": 0.134,
+   "closures_vs_business_mix": 1.61
+  },
+  "Neighbourhood arterials (Portage, Drummond, Thorold Stone)": {
+   "businesses_2025": 382,
+   "incidents_per_100_businesses": 12.8,
+   "street_crime_per_100_businesses": 6.3,
+   "median_incidents_within_150m": 1.0,
+   "closure_rate_2022_2025": 0.076,
+   "closures_vs_business_mix": 1.07
+  },
+  "Queen St (downtown)": {
+   "businesses_2025": 73,
+   "incidents_per_100_businesses": 16.4,
+   "street_crime_per_100_businesses": 9.6,
+   "median_incidents_within_150m": 2.0,
+   "closure_rate_2022_2025": 0.141,
+   "closures_vs_business_mix": 1.5
+  },
+  "Tourist strips (Clifton Hill, Fallsview, Victoria, Stanley, Ferry)": {
+   "businesses_2025": 378,
+   "incidents_per_100_businesses": 46.8,
+   "street_crime_per_100_businesses": 33.3,
+   "median_incidents_within_150m": 4.0,
+   "closure_rate_2022_2025": 0.061,
+   "closures_vs_business_mix": 0.83
+  }
+ },
+ "district_rank_correlation_street_crime_vs_excess_closures": -0.29,
+ "site_level_2022_2025": {
+  "all_incidents": {
+   "auc_alone": 0.482,
+   "odds_ratio_per_sd_given_size_age_trade": 0.89,
+   "likelihood_ratio": 4.18,
+   "significant_at_5pct": true
+  },
+  "street_crime": {
+   "auc_alone": 0.476,
+   "odds_ratio_per_sd_given_size_age_trade": 0.86,
+   "likelihood_ratio": 5.92,
+   "significant_at_5pct": true
+  }
+ }
+}

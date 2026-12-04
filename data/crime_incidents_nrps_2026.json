@@ -1,0 +1,5723 @@
+{
+"_meta": {
+"what": "Police incidents in Niagara Falls published on the Niagara Regional Police crime map (CityProtect), 2025-12-06 to 2026-12-04.",
+"label": "GOVERNMENT DATA (Niagara Regional Police Service), published through CityProtect (ce-portal-service.commandcentral.com public incidents service).",
+"limits": "The police say the map is not an exhaustive list of incidents: a published subset (assault, theft, break and enter, robbery, vehicle theft, property crime, fire and some others). Locations are rounded by the police to a block or an intersection. The service only serves the last 12 months, so these are 2026 incidents, later than the 2022-2025 closures they are compared with.",
+"downloaded": "2026-12-04",
+"count": 714
+},
+"incidents": [
+{
+"date": "2025-12-07T16:30:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "4500 Block PORTAGE RD",
+"lon": -79.095,
+"lat": 43.1091
+},
+{
+"date": "2025-12-07T23:19:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6600 Block NIAGARA RIVER PY",
+"lon": -79.0788,
+"lat": 43.079
+},
+{
+"date": "2025-12-08T00:10:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "KER ST & BARKER ST",
+"lon": -79.1001,
+"lat": 43.0879
+},
+{
+"date": "2025-12-08T01:17:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block KALAR RD",
+"lon": -79.1356,
+"lat": 43.0882
+},
+{
+"date": "2025-12-08T21:31:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4700 Block MORRISON ST",
+"lon": -79.0712,
+"lat": 43.1044
+},
+{
+"date": "2025-12-09T01:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.0849,
+"lat": 43.0895
+},
+{
+"date": "2025-12-09T02:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1174,
+"lat": 43.0693
+},
+{
+"date": "2025-12-09T18:40:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7800 Block THOROLD STONE RD",
+"lon": -79.1285,
+"lat": 43.1142
+},
+{
+"date": "2025-12-09T23:12:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4800 Block LAW AV",
+"lon": -79.0896,
+"lat": 43.1042
+},
+{
+"date": "2025-12-10T01:11:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4900 Block BUCKLEY AV",
+"lon": -79.0711,
+"lat": 43.1034
+},
+{
+"date": "2025-12-10T05:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KITCHENER ST & NORTH ST",
+"lon": -79.0818,
+"lat": 43.0954
+},
+{
+"date": "2025-12-10T19:32:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5900 Block CLARK AV",
+"lon": -79.0814,
+"lat": 43.0892
+},
+{
+"date": "2025-12-10T20:47:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY & HARPER DR",
+"lon": -79.1025,
+"lat": 43.0974
+},
+{
+"date": "2025-12-10T22:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR NB MCLEOD RD EB RAMP & CANADI",
+"lon": -79.1286,
+"lat": 43.067
+},
+{
+"date": "2025-12-11T00:08:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4100 Block BRIDGE ST",
+"lon": -79.0601,
+"lat": 43.1084
+},
+{
+"date": "2025-12-11T17:24:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "3500 Block STANLEY AV",
+"lon": -79.0862,
+"lat": 43.1226
+},
+{
+"date": "2025-12-13T01:45:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MONTROSE RD",
+"lon": -79.1261,
+"lat": 43.0714
+},
+{
+"date": "2025-12-13T05:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LUNDYS LN & SPENCE ST",
+"lon": -79.1084,
+"lat": 43.0879
+},
+{
+"date": "2025-12-13T08:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.0849,
+"lat": 43.0895
+},
+{
+"date": "2025-12-13T12:13:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4500 Block CRYSLER AV",
+"lon": -79.0685,
+"lat": 43.1085
+},
+{
+"date": "2025-12-14T02:17:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KEITH ST & ORLANDO DR",
+"lon": -79.0974,
+"lat": 43.12
+},
+{
+"date": "2025-12-14T03:45:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6300 Block FALLSVIEW BV",
+"lon": -79.0825,
+"lat": 43.0838
+},
+{
+"date": "2025-12-14T05:18:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEONARD AV & HIGHLAND AV",
+"lon": -79.1023,
+"lat": 43.092
+},
+{
+"date": "2025-12-14T08:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5300 Block FERRY ST",
+"lon": -79.0817,
+"lat": 43.0895
+},
+{
+"date": "2025-12-14T10:01:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7100 Block MORRISON ST",
+"lon": -79.1144,
+"lat": 43.1035
+},
+{
+"date": "2025-12-15T02:32:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7000 Block PRESIDENT DR",
+"lon": -79.1164,
+"lat": 43.1289
+},
+{
+"date": "2025-12-15T10:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.0842,
+"lat": 43.0812
+},
+{
+"date": "2025-12-17T00:28:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "4900 Block BUCKLEY AV",
+"lon": -79.0711,
+"lat": 43.1034
+},
+{
+"date": "2025-12-17T07:28:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "5800 Block HILLCREST CR",
+"lon": -79.0919,
+"lat": 43.1333
+},
+{
+"date": "2025-12-18T21:56:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MORRISON ST",
+"lon": -79.1144,
+"lat": 43.1035
+},
+{
+"date": "2025-12-19T22:39:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "5900 Block KALAR RD",
+"lon": -79.1356,
+"lat": 43.0882
+},
+{
+"date": "2025-12-20T17:05:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DUNN ST & LIVINGSTONE ST",
+"lon": -79.0984,
+"lat": 43.0786
+},
+{
+"date": "2025-12-20T17:26:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DIXON ST & PORTAGE RD",
+"lon": -79.09,
+"lat": 43.0809
+},
+{
+"date": "2025-12-21T04:26:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.0996,
+"lat": 43.0912
+},
+{
+"date": "2025-12-22T19:01:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ELLIS ST",
+"lon": -79.0669,
+"lat": 43.1036
+},
+{
+"date": "2025-12-23T04:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block FALLSVIEW BV",
+"lon": -79.0817,
+"lat": 43.0814
+},
+{
+"date": "2025-12-23T15:04:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SAM IORFIDA DR & MCCARTNEY DR",
+"lon": -79.1009,
+"lat": 43.0661
+},
+{
+"date": "2025-12-24T20:55:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5500 Block BUCHANAN AV",
+"lon": -79.0836,
+"lat": 43.0947
+},
+{
+"date": "2025-12-25T10:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAIN ST & LOWELL AV",
+"lon": -79.0944,
+"lat": 43.0915
+},
+{
+"date": "2025-12-27T09:05:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ORCHARD AV & PINE GROVE AV",
+"lon": -79.0951,
+"lat": 43.0845
+},
+{
+"date": "2025-12-28T22:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block FERRY ST",
+"lon": -79.0871,
+"lat": 43.0894
+},
+{
+"date": "2025-12-29T01:31:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "7200 Block NIAGARA RIVER PY",
+"lon": -79.0736,
+"lat": 43.072
+},
+{
+"date": "2025-12-29T06:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.0842,
+"lat": 43.0812
+},
+{
+"date": "2025-12-29T07:43:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5700 Block LEONARD AV",
+"lon": -79.0997,
+"lat": 43.0916
+},
+{
+"date": "2025-12-31T03:51:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONTARIO AV & ST CLAIR AV",
+"lon": -79.0669,
+"lat": 43.1046
+},
+{
+"date": "2025-12-31T06:04:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & ALLENDALE AV",
+"lon": -79.0861,
+"lat": 43.0853
+},
+{
+"date": "2026-01-01T07:44:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4700 Block KENT AV",
+"lon": -79.1203,
+"lat": 43.1067
+},
+{
+"date": "2026-01-01T08:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONTARIO AV & LOVELL PL",
+"lon": -79.0664,
+"lat": 43.1053
+},
+{
+"date": "2026-01-01T08:48:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.0787,
+"lat": 43.0904
+},
+{
+"date": "2026-01-01T11:34:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "REDMOND HT & DRUMMOND RD",
+"lon": -79.0977,
+"lat": 43.0893
+},
+{
+"date": "2026-01-02T15:28:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6500 Block PITTON RD",
+"lon": -79.1315,
+"lat": 43.0804
+},
+{
+"date": "2026-01-03T06:21:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KEITH ST & ORLANDO DR",
+"lon": -79.0974,
+"lat": 43.12
+},
+{
+"date": "2026-01-03T19:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block FALLS AV",
+"lon": -79.0687,
+"lat": 43.0937
+},
+{
+"date": "2026-01-03T20:31:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.0842,
+"lat": 43.0812
+},
+{
+"date": "2026-01-04T06:37:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "RIVER RD SB QUEEN ST WB RAMP & ZIMMERMAN",
+"lon": -79.0669,
+"lat": 43.1066
+},
+{
+"date": "2026-01-04T21:57:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAIN ST & LOWELL AV",
+"lon": -79.0944,
+"lat": 43.0915
+},
+{
+"date": "2026-01-05T04:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "THIBERT ST & OLIVER ST",
+"lon": -79.0544,
+"lat": 43.0564
+},
+{
+"date": "2026-01-05T18:55:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5500 Block PORTAGE RD",
+"lon": -79.0912,
+"lat": 43.0951
+},
+{
+"date": "2026-01-06T03:20:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.1009,
+"lat": 43.0888
+},
+{
+"date": "2026-01-07T02:34:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.0842,
+"lat": 43.0812
+},
+{
+"date": "2026-01-07T10:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5800 Block FALLS AV",
+"lon": -79.0707,
+"lat": 43.0914
+},
+{
+"date": "2026-01-07T11:37:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "7200 Block CASEY ST",
+"lon": -79.118,
+"lat": 43.1279
+},
+{
+"date": "2026-01-07T17:16:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block VICTORIA AV",
+"lon": -79.073,
+"lat": 43.094
+},
+{
+"date": "2026-01-08T03:02:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "8400 Block STANLEY AV",
+"lon": -79.0835,
+"lat": 43.0571
+},
+{
+"date": "2026-01-08T08:52:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAGDALEN ST & FERRY ST",
+"lon": -79.0864,
+"lat": 43.0895
+},
+{
+"date": "2026-01-08T21:56:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "5600 Block MAIN ST",
+"lon": -79.0919,
+"lat": 43.0931
+},
+{
+"date": "2026-01-09T20:16:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4300 Block QUEEN ST",
+"lon": -79.0634,
+"lat": 43.1066
+},
+{
+"date": "2026-01-09T23:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ERIE AV & ONTARIO AV",
+"lon": -79.0658,
+"lat": 43.1
+},
+{
+"date": "2026-01-11T19:11:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5400 Block FERRY ST",
+"lon": -79.0836,
+"lat": 43.0895
+},
+{
+"date": "2026-01-12T04:38:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5700 Block VALLEY WY",
+"lon": -79.0877,
+"lat": 43.0982
+},
+{
+"date": "2026-01-13T06:06:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7700 Block BLACK MAPLE DR",
+"lon": -79.1374,
+"lat": 43.0621
+},
+{
+"date": "2026-01-15T03:59:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5500 Block BUCHANAN AV",
+"lon": -79.0836,
+"lat": 43.0947
+},
+{
+"date": "2026-01-16T08:42:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4400 Block QUEEN ST",
+"lon": -79.0656,
+"lat": 43.1063
+},
+{
+"date": "2026-01-16T11:54:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5800 Block MAIN ST",
+"lon": -79.0926,
+"lat": 43.0905
+},
+{
+"date": "2026-01-16T18:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7200 Block WILSON CR",
+"lon": -79.1023,
+"lat": 43.0706
+},
+{
+"date": "2026-01-16T21:07:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MARGARET ST & ATLEE ST",
+"lon": -79.0998,
+"lat": 43.0757
+},
+{
+"date": "2026-01-16T23:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1174,
+"lat": 43.0693
+},
+{
+"date": "2026-01-17T23:58:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "5300 Block COLLEGE CR",
+"lon": -79.0705,
+"lat": 43.0976
+},
+{
+"date": "2026-01-18T01:49:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONEIDA LN & VICTORIA AV & ALIAS:CLIFTON HL",
+"lon": -79.0748,
+"lat": 43.0921
+},
+{
+"date": "2026-01-18T04:21:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4200 Block CARROLL AV",
+"lon": -79.0957,
+"lat": 43.1127
+},
+{
+"date": "2026-01-18T06:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6700 Block FALLSVIEW BV",
+"lon": -79.0819,
+"lat": 43.0795
+},
+{
+"date": "2026-01-18T07:23:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5800 Block GLADSTONE AV",
+"lon": -79.0877,
+"lat": 43.0905
+},
+{
+"date": "2026-01-20T18:03:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1207,
+"lat": 43.0643
+},
+{
+"date": "2026-01-20T22:41:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1174,
+"lat": 43.0693
+},
+{
+"date": "2026-01-21T09:41:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SINNICKS AV & FRANCES AV",
+"lon": -79.0978,
+"lat": 43.1249
+},
+{
+"date": "2026-01-22T00:24:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONTARIO AV & PALMER AV",
+"lon": -79.0653,
+"lat": 43.1026
+},
+{
+"date": "2026-01-22T05:31:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4900 Block CLIFTON HILL",
+"lon": -79.074,
+"lat": 43.0908
+},
+{
+"date": "2026-01-22T15:44:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7700 Block TUPELO CR",
+"lon": -79.1438,
+"lat": 43.064
+},
+{
+"date": "2026-01-23T05:18:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block GLENHOLME AV",
+"lon": -79.1033,
+"lat": 43.0931
+},
+{
+"date": "2026-01-23T08:45:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.0895,
+"lat": 43.0915
+},
+{
+"date": "2026-01-23T21:06:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SHOVELLER DR & OSPREY AV",
+"lon": -79.1591,
+"lat": 43.0904
+},
+{
+"date": "2026-01-26T13:32:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4600 Block FERGUSON ST",
+"lon": -79.0695,
+"lat": 43.1132
+},
+{
+"date": "2026-01-26T22:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.1009,
+"lat": 43.0888
+},
+{
+"date": "2026-01-27T01:34:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7500 Block PIN OAK DR",
+"lon": -79.1281,
+"lat": 43.0645
+},
+{
+"date": "2026-01-27T18:10:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "ROYAL MANOR DR & ROYAL MANOR DR",
+"lon": -79.1172,
+"lat": 43.0892
+},
+{
+"date": "2026-01-27T18:55:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5200 Block FERRY ST",
+"lon": -79.0803,
+"lat": 43.0893
+},
+{
+"date": "2026-01-27T22:34:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6600 Block NIAGARA RIVER PY",
+"lon": -79.0788,
+"lat": 43.079
+},
+{
+"date": "2026-01-28T10:32:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "4200 Block BRIDGE ST",
+"lon": -79.0619,
+"lat": 43.1086
+},
+{
+"date": "2026-01-28T17:58:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "RIVER LN & ONTARIO AV",
+"lon": -79.067,
+"lat": 43.0972
+},
+{
+"date": "2026-01-28T22:01:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MORRISON ST",
+"lon": -79.1144,
+"lat": 43.1035
+},
+{
+"date": "2026-01-29T03:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block KALAR RD",
+"lon": -79.1356,
+"lat": 43.0882
+},
+{
+"date": "2026-01-29T18:45:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4000 Block FRONT ST",
+"lon": -79.057,
+"lat": 43.0573
+},
+{
+"date": "2026-01-30T04:34:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6300 Block CORWIN CR",
+"lon": -79.0991,
+"lat": 43.0813
+},
+{
+"date": "2026-01-30T13:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6700 Block FALLSVIEW BV",
+"lon": -79.0819,
+"lat": 43.0795
+},
+{
+"date": "2026-01-30T23:25:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.0849,
+"lat": 43.0895
+},
+{
+"date": "2026-01-31T09:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.0895,
+"lat": 43.0915
+},
+{
+"date": "2026-01-31T11:18:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4300 Block BURCH PL",
+"lon": -79.0647,
+"lat": 43.1036
+},
+{
+"date": "2026-02-01T09:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "TEMPERANCE AV & SYLVIA PL",
+"lon": -79.0909,
+"lat": 43.0882
+},
+{
+"date": "2026-02-01T09:49:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "TEMPERANCE AV & SYLVIA PL",
+"lon": -79.0909,
+"lat": 43.0882
+},
+{
+"date": "2026-02-02T15:03:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.1009,
+"lat": 43.0888
+},
+{
+"date": "2026-02-02T19:43:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6100 Block DELAWARE ST",
+"lon": -79.0952,
+"lat": 43.085
+},
+{
+"date": "2026-02-02T23:08:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6200 Block PINE GROVE AV",
+"lon": -79.0949,
+"lat": 43.0849
+},
+{
+"date": "2026-02-03T20:39:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.1009,
+"lat": 43.0888
+},
+{
+"date": "2026-02-03T23:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MUNDARE CR & MUNDARE CR",
+"lon": -79.043,
+"lat": 43.0579
+},
+{
+"date": "2026-02-05T19:37:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5300 Block FERRY ST",
+"lon": -79.0817,
+"lat": 43.0895
+},
+{
+"date": "2026-02-06T20:20:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4900 Block WINDGATE DR",
+"lon": -79.1246,
+"lat": 43.1026
+},
+{
+"date": "2026-02-07T09:23:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST & ALIAS:FALLS VIEW",
+"lon": -79.0806,
+"lat": 43.0836
+},
+{
+"date": "2026-02-08T05:39:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5700 Block RIVER RD",
+"lon": -79.0682,
+"lat": 43.0925
+},
+{
+"date": "2026-02-08T06:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KINGSTON AV & DUKE AV",
+"lon": -79.0907,
+"lat": 43.1027
+},
+{
+"date": "2026-02-08T10:47:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROYAL MANOR DR & BELMONT AV",
+"lon": -79.1169,
+"lat": 43.0903
+},
+{
+"date": "2026-02-08T21:09:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1174,
+"lat": 43.0693
+},
+{
+"date": "2026-02-08T23:42:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7000 Block MCGILL ST",
+"lon": -79.1142,
+"lat": 43.1216
+},
+{
+"date": "2026-02-09T00:38:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MUNDARE CR & MUNDARE CR",
+"lon": -79.043,
+"lat": 43.0579
+},
+{
+"date": "2026-02-11T05:37:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & BEAVERDAMS RD & ALIAS:LUNDY'",
+"lon": -79.123,
+"lat": 43.0477
+},
+{
+"date": "2026-02-11T07:50:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.0895,
+"lat": 43.0915
+},
+{
+"date": "2026-02-12T19:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MCGARRY DR & MCLEOD RD",
+"lon": -79.1269,
+"lat": 43.0701
+},
+{
+"date": "2026-02-14T06:59:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "WESTWOOD ST & HARMONY AV",
+"lon": -79.1283,
+"lat": 43.081
+},
+{
+"date": "2026-02-15T00:38:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.0905,
+"lat": 43.0932
+},
+{
+"date": "2026-02-16T01:21:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HOMEWOOD AV & STANLEY AV",
+"lon": -79.0842,
+"lat": 43.0818
+},
+{
+"date": "2026-02-16T01:56:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "COLE CT & DORCHESTER RD",
+"lon": -79.111,
+"lat": 43.098
+},
+{
+"date": "2026-02-16T06:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KALAR RD & HACKBERRY TL",
+"lon": -79.1365,
+"lat": 43.0971
+},
+{
+"date": "2026-02-16T07:07:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SYMMES ST & MURRAY ST",
+"lon": -79.0933,
+"lat": 43.084
+},
+{
+"date": "2026-02-16T07:50:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7800 Block MCLEOD RD",
+"lon": -79.1291,
+"lat": 43.07
+},
+{
+"date": "2026-02-16T20:50:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.0787,
+"lat": 43.0904
+},
+{
+"date": "2026-02-16T23:07:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WILLOUGHBY DR & BELL CR",
+"lon": -79.0454,
+"lat": 43.0165
+},
+{
+"date": "2026-02-18T05:31:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6800 Block STANLEY AV",
+"lon": -79.0838,
+"lat": 43.0768
+},
+{
+"date": "2026-02-18T07:32:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6800 Block STANLEY AV",
+"lon": -79.0838,
+"lat": 43.0768
+},
+{
+"date": "2026-02-18T15:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MORRISON ST & WILLMOTT ST",
+"lon": -79.0932,
+"lat": 43.1043
+},
+{
+"date": "2026-02-20T20:00:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7000 Block LUNDYS LN",
+"lon": -79.1123,
+"lat": 43.0889
+},
+{
+"date": "2026-02-21T08:52:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HIGH ST & LUNDYS LN",
+"lon": -79.135,
+"lat": 43.0888
+},
+{
+"date": "2026-02-21T18:43:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "3800 Block SINNICKS AV",
+"lon": -79.0944,
+"lat": 43.1197
+},
+{
+"date": "2026-02-22T00:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DUNN ST & LIVINGSTONE ST & ALIAS:FALLS VIE",
+"lon": -79.0831,
+"lat": 43.077
+},
+{
+"date": "2026-02-22T14:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.0853,
+"lat": 43.0862
+},
+{
+"date": "2026-02-23T08:09:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & MAIN ST NB MURRAY ST EB RAM",
+"lon": -79.0842,
+"lat": 43.0818
+},
+{
+"date": "2026-02-23T12:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.0903,
+"lat": 43.0831
+},
+{
+"date": "2026-02-25T16:29:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7700 Block PARKVIEW CR",
+"lon": -79.1263,
+"lat": 43.1015
+},
+{
+"date": "2026-02-25T19:49:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7500 Block PIN OAK DR",
+"lon": -79.1281,
+"lat": 43.0645
+},
+{
+"date": "2026-02-25T21:41:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "SIMCOE ST & ARMOURY ST",
+"lon": -79.0732,
+"lat": 43.1014
+},
+{
+"date": "2026-02-25T22:30:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "FERRY ST & ROBINSON ST & ALIAS:FALLS VIEW",
+"lon": -79.0808,
+"lat": 43.0865
+},
+{
+"date": "2026-02-26T00:15:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6500 Block LEAWOOD CT",
+"lon": -79.1031,
+"lat": 43.0773
+},
+{
+"date": "2026-02-27T20:30:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5900 Block LUNDYS LN",
+"lon": -79.093,
+"lat": 43.0893
+},
+{
+"date": "2026-02-28T21:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7500 Block PIN OAK DR",
+"lon": -79.1281,
+"lat": 43.0645
+},
+{
+"date": "2026-03-02T00:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5100 Block VICTORIA AV",
+"lon": -79.073,
+"lat": 43.1004
+},
+{
+"date": "2026-03-02T07:00:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7000 Block LUNDYS LN",
+"lon": -79.1123,
+"lat": 43.0889
+},
+{
+"date": "2026-03-02T17:05:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "6100 Block FALLSVIEW BV",
+"lon": -79.0831,
+"lat": 43.0863
+},
+{
+"date": "2026-03-02T17:38:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1207,
+"lat": 43.0643
+},
+{
+"date": "2026-03-03T01:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "8400 Block RACEY AV",
+"lon": -79.1383,
+"lat": 43.0922
+},
+{
+"date": "2026-03-04T01:31:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5600 Block MORDEN DR",
+"lon": -79.0881,
+"lat": 43.1022
+},
+{
+"date": "2026-03-05T18:09:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "JUBILEE DR & OAKWOOD DR",
+"lon": -79.114,
+"lat": 43.0674
+},
+{
+"date": "2026-03-06T02:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5100 Block VICTORIA AV",
+"lon": -79.073,
+"lat": 43.1004
+},
+{
+"date": "2026-03-06T10:30:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "8600 Block CHICKORY TL",
+"lon": -79.1444,
+"lat": 43.0657
+},
+{
+"date": "2026-03-06T16:31:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6500 Block ST JOHN ST",
+"lon": -79.1047,
+"lat": 43.117
+},
+{
+"date": "2026-03-06T19:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR NB MCLEOD RD EB RAMP & MONTGO",
+"lon": -79.1286,
+"lat": 43.067
+},
+{
+"date": "2026-03-07T08:50:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.0849,
+"lat": 43.0895
+},
+{
+"date": "2026-03-08T04:43:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.0842,
+"lat": 43.0812
+},
+{
+"date": "2026-03-09T23:08:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6200 Block LUNDYS LN",
+"lon": -79.0976,
+"lat": 43.0891
+},
+{
+"date": "2026-03-10T04:18:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "8200 Block CUMMINGTON SQ E",
+"lon": -79.0509,
+"lat": 43.0592
+},
+{
+"date": "2026-03-10T07:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.0895,
+"lat": 43.0915
+},
+{
+"date": "2026-03-11T00:52:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6000 Block FALLSVIEW BV",
+"lon": -79.0828,
+"lat": 43.0877
+},
+{
+"date": "2026-03-12T05:51:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LUNDYS LN & PEER ST",
+"lon": -79.0895,
+"lat": 43.0877
+},
+{
+"date": "2026-03-12T06:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROYAL MANOR DR & BELMONT AV",
+"lon": -79.1169,
+"lat": 43.0903
+},
+{
+"date": "2026-03-13T19:35:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7500 Block THAMES CR",
+"lon": -79.1063,
+"lat": 43.066
+},
+{
+"date": "2026-03-14T20:27:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.0903,
+"lat": 43.0831
+},
+{
+"date": "2026-03-14T23:40:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "NORTH ST & EMERY ST",
+"lon": -79.0878,
+"lat": 43.0925
+},
+{
+"date": "2026-03-15T04:05:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "FERRY ST & ROBINSON ST & ALIAS:FALLS VIEW",
+"lon": -79.0808,
+"lat": 43.0865
+},
+{
+"date": "2026-03-15T06:12:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MCRAE ST & STAMFORD ST",
+"lon": -79.0799,
+"lat": 43.0971
+},
+{
+"date": "2026-03-16T01:27:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "DRUMMOND RD & FRANKLIN AV",
+"lon": -79.0977,
+"lat": 43.0893
+},
+{
+"date": "2026-03-16T17:30:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "3800 Block PORTAGE RD",
+"lon": -79.099,
+"lat": 43.1175
+},
+{
+"date": "2026-03-16T22:36:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.1009,
+"lat": 43.0888
+},
+{
+"date": "2026-03-16T23:56:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117348,
+"lat": 43.068315
+},
+{
+"date": "2026-03-17T02:42:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "FINLAY AV",
+"lon": -79.0891,
+"lat": 43.0839
+},
+{
+"date": "2026-03-18T08:18:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "5600 Block BELMONT AV",
+"lon": -79.1196,
+"lat": 43.092382
+},
+{
+"date": "2026-03-18T09:58:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.084445,
+"lat": 43.08592
+},
+{
+"date": "2026-03-18T16:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.08334,
+"lat": 43.089148
+},
+{
+"date": "2026-03-18T20:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.089469,
+"lat": 43.092892
+},
+{
+"date": "2026-03-19T21:07:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "4600 Block MONTROSE RD",
+"lon": -79.122334,
+"lat": 43.106369
+},
+{
+"date": "2026-03-19T23:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CASEY ST & CASEY ST",
+"lon": -79.115581,
+"lat": 43.128511
+},
+{
+"date": "2026-03-20T02:57:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PALMER AV & ST CLAIR AV",
+"lon": -79.066192,
+"lat": 43.103549
+},
+{
+"date": "2026-03-20T10:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FERRY ST & ROBINSON ST & ALIAS:FALLS VIEW",
+"lon": -79.079354,
+"lat": 43.086534
+},
+{
+"date": "2026-03-21T06:12:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & ALLENDALE AV",
+"lon": -79.085954,
+"lat": 43.085636
+},
+{
+"date": "2026-03-22T21:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block FERRY ST",
+"lon": -79.087253,
+"lat": 43.089719
+},
+{
+"date": "2026-03-23T00:20:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "8600 Block FORESTVIEW BV",
+"lon": -79.139328,
+"lat": 43.081934
+},
+{
+"date": "2026-03-23T02:55:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.142384,
+"lat": 43.088043
+},
+{
+"date": "2026-03-24T17:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7500 Block LUNDYS LN",
+"lon": -79.121601,
+"lat": 43.088002
+},
+{
+"date": "2026-03-25T22:40:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "3400 Block DORCHESTER RD",
+"lon": -79.110248,
+"lat": 43.123095
+},
+{
+"date": "2026-03-26T02:45:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GLENGATE ST & PETTIT AV",
+"lon": -79.104458,
+"lat": 43.108404
+},
+{
+"date": "2026-03-26T06:13:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "5900 Block PROSPECT ST",
+"lon": -79.09257,
+"lat": 43.093668
+},
+{
+"date": "2026-03-26T15:40:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6300 Block CHURCHILL ST",
+"lon": -79.097496,
+"lat": 43.074177
+},
+{
+"date": "2026-03-26T17:08:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5700 Block VICTORIA AV",
+"lon": -79.074711,
+"lat": 43.091299
+},
+{
+"date": "2026-03-26T17:39:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & AILANTHUS AV",
+"lon": -79.088466,
+"lat": 43.074865
+},
+{
+"date": "2026-03-26T18:32:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BRANT AV & DRUMMOND RD",
+"lon": -79.097753,
+"lat": 43.088616
+},
+{
+"date": "2026-03-26T19:50:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4800 Block BENDER ST",
+"lon": -79.071844,
+"lat": 43.092146
+},
+{
+"date": "2026-03-27T08:00:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6800 Block ST MICHAEL AV",
+"lon": -79.144309,
+"lat": 43.074467
+},
+{
+"date": "2026-03-27T15:45:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.089185,
+"lat": 43.08316
+},
+{
+"date": "2026-03-27T19:30:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "FORSYTHE ST & SPRING ST",
+"lon": -79.08356,
+"lat": 43.088234
+},
+{
+"date": "2026-03-28T00:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block VICTORIA AV",
+"lon": -79.072984,
+"lat": 43.09449
+},
+{
+"date": "2026-03-29T11:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.085225,
+"lat": 43.086431
+},
+{
+"date": "2026-03-30T18:47:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MORRISON ST",
+"lon": -79.114409,
+"lat": 43.102283
+},
+{
+"date": "2026-03-31T00:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6100 Block MILDRED CT",
+"lon": -79.139462,
+"lat": 43.085388
+},
+{
+"date": "2026-03-31T00:50:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "7200 Block NIAGARA RIVER PY",
+"lon": -79.073153,
+"lat": 43.072825
+},
+{
+"date": "2026-04-01T00:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5800 Block FALLS AV",
+"lon": -79.069834,
+"lat": 43.09152
+},
+{
+"date": "2026-04-02T01:40:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "7300 Block ALEX AV",
+"lon": -79.090626,
+"lat": 43.06958
+},
+{
+"date": "2026-04-02T02:17:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116282,
+"lat": 43.069491
+},
+{
+"date": "2026-04-02T15:04:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.084584,
+"lat": 43.080823
+},
+{
+"date": "2026-04-02T23:47:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6900 Block MORRISON ST",
+"lon": -79.11099,
+"lat": 43.103356
+},
+{
+"date": "2026-04-04T22:00:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "4900 Block VICTORIA AV",
+"lon": -79.071257,
+"lat": 43.102958
+},
+{
+"date": "2026-04-05T11:01:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6600 Block STANLEY AV",
+"lon": -79.083862,
+"lat": 43.079112
+},
+{
+"date": "2026-04-05T11:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CLARE CR & CLARE CR",
+"lon": -79.11347,
+"lat": 43.083096
+},
+{
+"date": "2026-04-06T02:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6700 Block LUNDYS LN",
+"lon": -79.105705,
+"lat": 43.088668
+},
+{
+"date": "2026-04-07T02:44:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEONARD AV & HIGHLAND AV",
+"lon": -79.102078,
+"lat": 43.092835
+},
+{
+"date": "2026-04-07T02:58:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.089256,
+"lat": 43.093209
+},
+{
+"date": "2026-04-07T09:13:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.077105,
+"lat": 43.090029
+},
+{
+"date": "2026-04-07T18:18:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5300 Block MARINELAND PY",
+"lon": -79.080635,
+"lat": 43.068322
+},
+{
+"date": "2026-04-08T01:20:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MORRISON ST",
+"lon": -79.114198,
+"lat": 43.103628
+},
+{
+"date": "2026-04-09T04:20:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6500 Block STANLEY AV",
+"lon": -79.083171,
+"lat": 43.081005
+},
+{
+"date": "2026-04-10T01:22:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4700 Block JEPSON ST",
+"lon": -79.07097,
+"lat": 43.100599
+},
+{
+"date": "2026-04-11T06:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MARINELAND PY & BAYCREST COMMON",
+"lon": -79.087546,
+"lat": 43.069499
+},
+{
+"date": "2026-04-11T10:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5500 Block VICTORIA AV",
+"lon": -79.071668,
+"lat": 43.094306
+},
+{
+"date": "2026-04-11T19:10:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BENDER ST SB FALLS AV SB RAMP & RAINBOW",
+"lon": -79.071107,
+"lat": 43.093441
+},
+{
+"date": "2026-04-12T00:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.084853,
+"lat": 43.086645
+},
+{
+"date": "2026-04-12T02:51:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6300 Block BEECHWOOD RD",
+"lon": -79.16044,
+"lat": 43.07854
+},
+{
+"date": "2026-04-12T21:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.100064,
+"lat": 43.088563
+},
+{
+"date": "2026-04-12T22:22:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5000 Block CENTRE ST",
+"lon": -79.075283,
+"lat": 43.091461
+},
+{
+"date": "2026-04-13T07:30:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6300 Block BEECHWOOD RD",
+"lon": -79.160508,
+"lat": 43.077453
+},
+{
+"date": "2026-04-13T17:44:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5800 Block FALLS AV",
+"lon": -79.07049,
+"lat": 43.090484
+},
+{
+"date": "2026-04-14T01:19:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "FERRY ST & ROBINSON ST & ALIAS:FALLS VIEW",
+"lon": -79.080547,
+"lat": 43.085636
+},
+{
+"date": "2026-04-15T19:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR NB MCLEOD RD EB RAMP & CANADI",
+"lon": -79.127827,
+"lat": 43.067587
+},
+{
+"date": "2026-04-15T19:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SUMMER ST & LUNDYS LN",
+"lon": -79.134427,
+"lat": 43.087656
+},
+{
+"date": "2026-04-15T21:50:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.120067,
+"lat": 43.06456
+},
+{
+"date": "2026-04-18T01:00:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4300 Block STANLEY AV",
+"lon": -79.084995,
+"lat": 43.10925
+},
+{
+"date": "2026-04-18T02:22:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CHIPPAWA PY & FRONT ST",
+"lon": -79.056233,
+"lat": 43.057195
+},
+{
+"date": "2026-04-18T09:30:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "6300 Block LUNDYS LN",
+"lon": -79.098475,
+"lat": 43.088442
+},
+{
+"date": "2026-04-18T09:53:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "6600 Block FALLSVIEW BV",
+"lon": -79.081621,
+"lat": 43.079402
+},
+{
+"date": "2026-04-18T12:48:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "3600 Block PORTAGE RD",
+"lon": -79.099094,
+"lat": 43.119226
+},
+{
+"date": "2026-04-19T03:34:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LUNDYS LN & CATALINA ST",
+"lon": -79.133214,
+"lat": 43.0866
+},
+{
+"date": "2026-04-19T05:00:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "MONROE ST & ASH ST",
+"lon": -79.084431,
+"lat": 43.089446
+},
+{
+"date": "2026-04-19T15:12:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7000 Block DUNN ST",
+"lon": -79.110537,
+"lat": 43.077545
+},
+{
+"date": "2026-04-20T01:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KALAR RD & MATTHEWS DR",
+"lon": -79.129694,
+"lat": 43.121359
+},
+{
+"date": "2026-04-20T09:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.090488,
+"lat": 43.08336
+},
+{
+"date": "2026-04-20T09:43:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4400 Block DRUMMOND RD",
+"lon": -79.097431,
+"lat": 43.108822
+},
+{
+"date": "2026-04-20T21:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & SOUTHVIEW AV",
+"lon": -79.122845,
+"lat": 43.047738
+},
+{
+"date": "2026-04-21T21:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.089194,
+"lat": 43.092857
+},
+{
+"date": "2026-04-21T22:56:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CARONPOST RD & WEINBRENNER RD",
+"lon": -79.050479,
+"lat": 43.049597
+},
+{
+"date": "2026-04-22T01:18:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MOUNT CARMEL BV & SOUTHWOOD DR",
+"lon": -79.126182,
+"lat": 43.118226
+},
+{
+"date": "2026-04-24T14:26:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY & MORRISON ST",
+"lon": -79.074504,
+"lat": 43.103722
+},
+{
+"date": "2026-04-24T21:39:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KITCHENER ST & NORTH ST",
+"lon": -79.081044,
+"lat": 43.094304
+},
+{
+"date": "2026-04-24T22:32:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117741,
+"lat": 43.069089
+},
+{
+"date": "2026-04-25T01:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.11751,
+"lat": 43.06858
+},
+{
+"date": "2026-04-25T15:22:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ERIE AV & ONTARIO AV",
+"lon": -79.065387,
+"lat": 43.09921
+},
+{
+"date": "2026-04-25T21:16:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.142552,
+"lat": 43.088489
+},
+{
+"date": "2026-04-27T04:17:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6000 Block COHOLAN ST",
+"lon": -79.094336,
+"lat": 43.12004
+},
+{
+"date": "2026-04-28T01:09:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.11753,
+"lat": 43.069235
+},
+{
+"date": "2026-04-28T18:42:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "RYERSON CR & EPWORTH CL",
+"lon": -79.07058,
+"lat": 43.098632
+},
+{
+"date": "2026-04-29T00:51:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAIN ST & LOWELL AV",
+"lon": -79.094364,
+"lat": 43.091672
+},
+{
+"date": "2026-04-30T11:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.0901,
+"lat": 43.083647
+},
+{
+"date": "2026-04-30T20:58:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.078463,
+"lat": 43.089616
+},
+{
+"date": "2026-05-01T02:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SYLVIA PL & MAIN ST",
+"lon": -79.052841,
+"lat": 43.057198
+},
+{
+"date": "2026-05-01T06:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ARTHUR ST & VALLEY WY",
+"lon": -79.087318,
+"lat": 43.100452
+},
+{
+"date": "2026-05-01T14:43:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4300 Block DRUMMOND RD",
+"lon": -79.09851,
+"lat": 43.111317
+},
+{
+"date": "2026-05-01T23:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "NORTH ST & FORSYTHE ST",
+"lon": -79.082611,
+"lat": 43.090616
+},
+{
+"date": "2026-05-01T23:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6900 Block MORRISON ST",
+"lon": -79.111,
+"lat": 43.103347
+},
+{
+"date": "2026-05-02T08:58:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6600 Block FALLSVIEW BV",
+"lon": -79.082507,
+"lat": 43.079272
+},
+{
+"date": "2026-05-03T10:10:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083928,
+"lat": 43.081487
+},
+{
+"date": "2026-05-03T17:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FREEMAN ST & FREEMAN ST",
+"lon": -79.111548,
+"lat": 43.109898
+},
+{
+"date": "2026-05-03T18:26:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6300 Block FALLSVIEW BV",
+"lon": -79.082393,
+"lat": 43.083234
+},
+{
+"date": "2026-05-03T21:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.119476,
+"lat": 43.064223
+},
+{
+"date": "2026-05-04T06:00:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "7200 Block DRUMMOND RD",
+"lon": -79.09544,
+"lat": 43.069916
+},
+{
+"date": "2026-05-04T20:19:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6700 Block DOMENIC CR",
+"lon": -79.108463,
+"lat": 43.141368
+},
+{
+"date": "2026-05-04T23:39:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.088213,
+"lat": 43.091335
+},
+{
+"date": "2026-05-05T04:38:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block KALAR RD",
+"lon": -79.135761,
+"lat": 43.088412
+},
+{
+"date": "2026-05-06T00:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SOURGUM AV & DOCKWEED DR",
+"lon": -79.145759,
+"lat": 43.064475
+},
+{
+"date": "2026-05-06T10:24:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6200 Block ONEIL ST",
+"lon": -79.098963,
+"lat": 43.121527
+},
+{
+"date": "2026-05-06T15:47:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "BUCKINGHAM DR & KALAR RD",
+"lon": -79.133019,
+"lat": 43.0756
+},
+{
+"date": "2026-05-06T20:15:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block MONTROSE RD",
+"lon": -79.124889,
+"lat": 43.068135
+},
+{
+"date": "2026-05-06T23:32:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WESLEY PL & ST LAWRENCE AV",
+"lon": -79.069257,
+"lat": 43.102982
+},
+{
+"date": "2026-05-07T02:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PORTAGE RD & DRUMMOND RD",
+"lon": -79.099461,
+"lat": 43.115497
+},
+{
+"date": "2026-05-07T07:22:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5600 Block ROBINSON ST",
+"lon": -79.085493,
+"lat": 43.086257
+},
+{
+"date": "2026-05-07T09:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WINDFIELD ST & TRACKVIEW ST",
+"lon": -79.128304,
+"lat": 43.101615
+},
+{
+"date": "2026-05-07T13:32:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5300 Block MARINELAND PY",
+"lon": -79.079908,
+"lat": 43.068452
+},
+{
+"date": "2026-05-08T02:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WHITE DOVE PY",
+"lon": -79.130478,
+"lat": 43.096911
+},
+{
+"date": "2026-05-08T17:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CARLTON AV & HAGAR AV",
+"lon": -79.108498,
+"lat": 43.076267
+},
+{
+"date": "2026-05-09T03:30:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5500 Block DESSON AV",
+"lon": -79.082548,
+"lat": 43.094328
+},
+{
+"date": "2026-05-09T09:54:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6400 Block VALLEY WY",
+"lon": -79.100355,
+"lat": 43.096728
+},
+{
+"date": "2026-05-09T14:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONEIDA LN & VICTORIA AV & ALIAS:CLIFTON HL",
+"lon": -79.073598,
+"lat": 43.091517
+},
+{
+"date": "2026-05-09T15:52:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY & SECOND AV",
+"lon": -79.074983,
+"lat": 43.10147
+},
+{
+"date": "2026-05-10T20:36:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "HIGHLAND AV & GLENHOLME AV",
+"lon": -79.102287,
+"lat": 43.092179
+},
+{
+"date": "2026-05-11T22:30:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6000 Block NIAGARA RIVER PY",
+"lon": -79.073671,
+"lat": 43.088332
+},
+{
+"date": "2026-05-12T21:23:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "5500 Block PORTAGE RD",
+"lon": -79.091495,
+"lat": 43.094376
+},
+{
+"date": "2026-05-12T22:46:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HIRAM ST & CLIFTON HILL",
+"lon": -79.069559,
+"lat": 43.093258
+},
+{
+"date": "2026-05-14T00:02:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MORRISON ST",
+"lon": -79.114709,
+"lat": 43.102812
+},
+{
+"date": "2026-05-14T00:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083889,
+"lat": 43.081822
+},
+{
+"date": "2026-05-14T07:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.096864,
+"lat": 43.088537
+},
+{
+"date": "2026-05-14T07:10:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ALPINE DR & INDUSTRIAL ST",
+"lon": -79.12906,
+"lat": 43.108478
+},
+{
+"date": "2026-05-14T07:21:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.097342,
+"lat": 43.088639
+},
+{
+"date": "2026-05-14T07:24:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "SYLVIA PL & MAIN ST",
+"lon": -79.051867,
+"lat": 43.056309
+},
+{
+"date": "2026-05-15T00:38:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "MAIN ST & LOWELL AV",
+"lon": -79.093416,
+"lat": 43.090739
+},
+{
+"date": "2026-05-15T13:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BRIDGE ST & MAPLE ST & ALIAS:FIRST AV",
+"lon": -79.07326,
+"lat": 43.107473
+},
+{
+"date": "2026-05-15T22:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.084193,
+"lat": 43.088551
+},
+{
+"date": "2026-05-16T02:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "MAGDALEN ST & FERRY ST",
+"lon": -79.085807,
+"lat": 43.089799
+},
+{
+"date": "2026-05-16T09:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KALAR RD & GARNER RD & ALIAS:LUNDY'S LN",
+"lon": -79.148507,
+"lat": 43.093831
+},
+{
+"date": "2026-05-16T11:20:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6800 Block ST MICHAEL AV",
+"lon": -79.14323,
+"lat": 43.07509
+},
+{
+"date": "2026-05-16T21:34:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ELGIN ST & BUTTREY ST",
+"lon": -79.066842,
+"lat": 43.112438
+},
+{
+"date": "2026-05-17T00:40:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5100 Block VICTORIA AV",
+"lon": -79.073566,
+"lat": 43.099392
+},
+{
+"date": "2026-05-17T01:42:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.099514,
+"lat": 43.087297
+},
+{
+"date": "2026-05-17T04:13:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.08449,
+"lat": 43.080616
+},
+{
+"date": "2026-05-17T16:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6200 Block DRUMMOND RD",
+"lon": -79.097431,
+"lat": 43.083802
+},
+{
+"date": "2026-05-18T21:49:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VICTORIA AV & ELLEN AV",
+"lon": -79.07405,
+"lat": 43.093711
+},
+{
+"date": "2026-05-18T23:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ST LAWRENCE AV & VICTORIA AV",
+"lon": -79.070551,
+"lat": 43.103075
+},
+{
+"date": "2026-05-20T11:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "YORK DR & MITCHELL AV",
+"lon": -79.112362,
+"lat": 43.112364
+},
+{
+"date": "2026-05-20T16:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WESLEY PL & ST LAWRENCE AV",
+"lon": -79.069513,
+"lat": 43.102863
+},
+{
+"date": "2026-05-21T05:39:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CHERRYWOOD RD & NANCY DR",
+"lon": -79.101861,
+"lat": 43.107862
+},
+{
+"date": "2026-05-21T07:57:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "5600 Block STANLEY AV",
+"lon": -79.084115,
+"lat": 43.092923
+},
+{
+"date": "2026-05-21T17:56:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4000 Block BROOKDALE DR",
+"lon": -79.131087,
+"lat": 43.113298
+},
+{
+"date": "2026-05-21T21:14:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.08925,
+"lat": 43.091409
+},
+{
+"date": "2026-05-22T00:06:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4600 Block CATARACT AV",
+"lon": -79.060868,
+"lat": 43.10695
+},
+{
+"date": "2026-05-23T07:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "TRACKVIEW ST & SOUTHVIEW AV",
+"lon": -79.125361,
+"lat": 43.102633
+},
+{
+"date": "2026-05-23T12:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.08468,
+"lat": 43.088692
+},
+{
+"date": "2026-05-24T00:05:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.100435,
+"lat": 43.087374
+},
+{
+"date": "2026-05-24T13:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DUNN ST & LIVINGSTONE ST & ALIAS:FALLS VIE",
+"lon": -79.082321,
+"lat": 43.07716
+},
+{
+"date": "2026-05-24T15:43:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4700 Block ST CLAIR AV",
+"lon": -79.066776,
+"lat": 43.105114
+},
+{
+"date": "2026-05-25T06:57:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "3800 Block MAIN STREET CHIPPAWA",
+"lon": -79.050276,
+"lat": 43.056879
+},
+{
+"date": "2026-05-25T17:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "2700 Block ST PAUL AV",
+"lon": -79.099405,
+"lat": 43.133238
+},
+{
+"date": "2026-05-25T23:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.084837,
+"lat": 43.086449
+},
+{
+"date": "2026-05-25T23:58:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "LYONS CREEK RD & LYONS CREEK RD",
+"lon": -79.088319,
+"lat": 43.038414
+},
+{
+"date": "2026-05-26T02:53:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4600 Block DRUMMOND RD",
+"lon": -79.097439,
+"lat": 43.106353
+},
+{
+"date": "2026-05-26T05:27:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & MAIN ST NB MURRAY ST EB RAM",
+"lon": -79.083509,
+"lat": 43.081164
+},
+{
+"date": "2026-05-26T06:36:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6000 Block RAMSEY RD",
+"lon": -79.092217,
+"lat": 43.059418
+},
+{
+"date": "2026-05-27T01:30:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "PIN OAK DR & KALAR RD",
+"lon": -79.128393,
+"lat": 43.066632
+},
+{
+"date": "2026-05-27T02:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.10052,
+"lat": 43.088536
+},
+{
+"date": "2026-05-27T09:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & BEAVERDAMS RD & ALIAS:LUNDY'",
+"lon": -79.122473,
+"lat": 43.047057
+},
+{
+"date": "2026-05-27T19:14:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "8000 Block LUNDYS LN",
+"lon": -79.131165,
+"lat": 43.088582
+},
+{
+"date": "2026-05-27T21:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "KALAR RD & LUNDYS LN WB GARNER RD NB RAM",
+"lon": -79.135614,
+"lat": 43.088238
+},
+{
+"date": "2026-05-28T19:48:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5500 Block NORTH ST",
+"lon": -79.084478,
+"lat": 43.093277
+},
+{
+"date": "2026-05-29T02:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ERIE AV & ONTARIO AV",
+"lon": -79.064193,
+"lat": 43.100177
+},
+{
+"date": "2026-05-29T18:50:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116346,
+"lat": 43.069041
+},
+{
+"date": "2026-05-29T19:34:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & FRASER HILL & ALIAS:NIAGARA PY",
+"lon": -79.078486,
+"lat": 43.071645
+},
+{
+"date": "2026-05-29T19:51:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR NB MCLEOD RD EB RAMP & CANADI",
+"lon": -79.128131,
+"lat": 43.066482
+},
+{
+"date": "2026-05-30T00:51:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "3700 Block PORTAGE RD",
+"lon": -79.099521,
+"lat": 43.118712
+},
+{
+"date": "2026-05-30T02:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HURON ST & MORRISON ST",
+"lon": -79.093463,
+"lat": 43.103594
+},
+{
+"date": "2026-05-30T19:36:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4500 Block QUEEN ST",
+"lon": -79.06633,
+"lat": 43.105707
+},
+{
+"date": "2026-05-31T17:31:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.11731,
+"lat": 43.068434
+},
+{
+"date": "2026-06-01T09:20:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5500 Block SLATER AV",
+"lon": -79.082828,
+"lat": 43.093773
+},
+{
+"date": "2026-06-02T17:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "USSHER ST & CHIPMAN CR",
+"lon": -79.03824,
+"lat": 43.056259
+},
+{
+"date": "2026-06-02T18:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "RALPH AV & LOCUS AV",
+"lon": -79.095455,
+"lat": 43.08056
+},
+{
+"date": "2026-06-02T22:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "RAINBOW BRIDGE & CLIFTON HILL",
+"lon": -79.083578,
+"lat": 43.088656
+},
+{
+"date": "2026-06-03T05:37:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "7600 Block LUNDYS LN",
+"lon": -79.12452,
+"lat": 43.088113
+},
+{
+"date": "2026-06-03T07:28:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7000 Block LUNDYS LN",
+"lon": -79.111884,
+"lat": 43.087319
+},
+{
+"date": "2026-06-03T15:28:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "2600 Block STANLEY AV",
+"lon": -79.084643,
+"lat": 43.134583
+},
+{
+"date": "2026-06-03T16:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.142426,
+"lat": 43.088293
+},
+{
+"date": "2026-06-03T20:31:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.085633,
+"lat": 43.086007
+},
+{
+"date": "2026-06-03T23:45:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAIN ST & LOWELL AV",
+"lon": -79.093575,
+"lat": 43.091228
+},
+{
+"date": "2026-06-04T03:31:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117365,
+"lat": 43.068387
+},
+{
+"date": "2026-06-04T06:48:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7000 Block LUNDYS LN",
+"lon": -79.111434,
+"lat": 43.088019
+},
+{
+"date": "2026-06-04T21:07:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.088516,
+"lat": 43.09057
+},
+{
+"date": "2026-06-05T11:29:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "8400 Block JEFFREY CT",
+"lon": -79.135955,
+"lat": 43.086555
+},
+{
+"date": "2026-06-06T04:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.089637,
+"lat": 43.090856
+},
+{
+"date": "2026-06-06T04:28:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.083371,
+"lat": 43.089092
+},
+{
+"date": "2026-06-06T07:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7300 Block DORCHESTER RD",
+"lon": -79.109514,
+"lat": 43.069165
+},
+{
+"date": "2026-06-07T11:01:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6900 Block AILANTHUS AV",
+"lon": -79.088824,
+"lat": 43.07487
+},
+{
+"date": "2026-06-08T04:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4400 Block SAW MILL DR",
+"lon": -79.062227,
+"lat": 43.045735
+},
+{
+"date": "2026-06-08T11:46:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "DEPEW AV & DORCHESTER RD",
+"lon": -79.111147,
+"lat": 43.09756
+},
+{
+"date": "2026-06-09T02:32:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & MAIN ST NB MURRAY ST EB RAM",
+"lon": -79.084262,
+"lat": 43.080147
+},
+{
+"date": "2026-06-09T05:49:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.088775,
+"lat": 43.091506
+},
+{
+"date": "2026-06-09T13:01:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.084363,
+"lat": 43.086132
+},
+{
+"date": "2026-06-09T18:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.083387,
+"lat": 43.089397
+},
+{
+"date": "2026-06-09T23:12:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117657,
+"lat": 43.069506
+},
+{
+"date": "2026-06-10T11:50:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "3800 Block DORCHESTER RD",
+"lon": -79.111485,
+"lat": 43.116893
+},
+{
+"date": "2026-06-12T04:32:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5900 Block KALAR RD",
+"lon": -79.134977,
+"lat": 43.088853
+},
+{
+"date": "2026-06-12T13:13:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "8400 Block SWEET CHESTNUT DR",
+"lon": -79.138604,
+"lat": 43.059644
+},
+{
+"date": "2026-06-12T21:13:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "3100 Block TRAMORE CR",
+"lon": -79.039101,
+"lat": 43.054778
+},
+{
+"date": "2026-06-13T04:40:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "PARK ST",
+"lon": -79.066187,
+"lat": 43.10746
+},
+{
+"date": "2026-06-13T08:33:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "PRINCE EDWARD AV & CORWIN AV",
+"lon": -79.106097,
+"lat": 43.091398
+},
+{
+"date": "2026-06-14T09:40:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "5200 Block ROBINSON ST",
+"lon": -79.079356,
+"lat": 43.085443
+},
+{
+"date": "2026-06-14T11:33:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "4900 Block SOUTHVIEW AV",
+"lon": -79.124487,
+"lat": 43.101513
+},
+{
+"date": "2026-06-14T18:45:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6000 Block NIAGARA RIVER PY",
+"lon": -79.073294,
+"lat": 43.088528
+},
+{
+"date": "2026-06-14T21:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CRIMSON DR & TRILLIUM CR",
+"lon": -79.093599,
+"lat": 43.067519
+},
+{
+"date": "2026-06-15T02:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEONARD AV & HIGHLAND AV",
+"lon": -79.102019,
+"lat": 43.092685
+},
+{
+"date": "2026-06-15T08:38:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "8500 Block STANLEY AV",
+"lon": -79.081792,
+"lat": 43.054238
+},
+{
+"date": "2026-06-15T22:53:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "SECRETARIAT CT & SABINE DR",
+"lon": -79.126799,
+"lat": 43.098362
+},
+{
+"date": "2026-06-16T01:11:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117645,
+"lat": 43.069317
+},
+{
+"date": "2026-06-16T01:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6600 Block NIAGARA RIVER PY",
+"lon": -79.078475,
+"lat": 43.078685
+},
+{
+"date": "2026-06-16T04:11:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.119277,
+"lat": 43.063725
+},
+{
+"date": "2026-06-16T04:51:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "8200 Block DOCK ST",
+"lon": -79.053503,
+"lat": 43.057354
+},
+{
+"date": "2026-06-16T07:09:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.085522,
+"lat": 43.085628
+},
+{
+"date": "2026-06-17T01:35:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BRIDGE ST & MAPLE ST & ALIAS:3RD AV",
+"lon": -79.072863,
+"lat": 43.107266
+},
+{
+"date": "2026-06-17T04:18:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & BEAVERDAMS RD & ALIAS:LUNDY'",
+"lon": -79.122677,
+"lat": 43.047344
+},
+{
+"date": "2026-06-17T18:05:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.084176,
+"lat": 43.088415
+},
+{
+"date": "2026-06-18T13:48:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7600 Block LUNDYS LN",
+"lon": -79.124202,
+"lat": 43.087146
+},
+{
+"date": "2026-06-19T07:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7000 Block WATERLOO DR",
+"lon": -79.112746,
+"lat": 43.116326
+},
+{
+"date": "2026-06-20T22:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083305,
+"lat": 43.081059
+},
+{
+"date": "2026-06-21T13:38:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block RIVER RD",
+"lon": -79.072347,
+"lat": 43.089727
+},
+{
+"date": "2026-06-21T20:42:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5600 Block GLADSTONE AV",
+"lon": -79.087427,
+"lat": 43.092831
+},
+{
+"date": "2026-06-22T19:54:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FAIRWAY RD & WILTSHIRE BV",
+"lon": -79.118384,
+"lat": 43.119678
+},
+{
+"date": "2026-06-22T23:14:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116512,
+"lat": 43.068416
+},
+{
+"date": "2026-06-23T02:13:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.120632,
+"lat": 43.064272
+},
+{
+"date": "2026-06-23T03:36:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117597,
+"lat": 43.068755
+},
+{
+"date": "2026-06-23T04:09:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117611,
+"lat": 43.068986
+},
+{
+"date": "2026-06-24T19:23:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BLUE ASH LN & KALAR RD",
+"lon": -79.135197,
+"lat": 43.06016
+},
+{
+"date": "2026-06-26T21:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.090523,
+"lat": 43.092923
+},
+{
+"date": "2026-06-27T06:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.142239,
+"lat": 43.087914
+},
+{
+"date": "2026-06-27T08:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FERRY ST & ROBINSON ST & ALIAS:FALLS VIEW",
+"lon": -79.079671,
+"lat": 43.085514
+},
+{
+"date": "2026-06-27T09:10:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6200 Block SKINNER ST",
+"lon": -79.09561,
+"lat": 43.074397
+},
+{
+"date": "2026-06-27T09:22:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CALEDONIA ST & CARLTON AV",
+"lon": -79.104238,
+"lat": 43.07449
+},
+{
+"date": "2026-06-28T16:26:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD",
+"lon": -79.13649,
+"lat": 43.094357
+},
+{
+"date": "2026-06-29T01:47:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.1194,
+"lat": 43.06433
+},
+{
+"date": "2026-06-29T20:48:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & ELBERTA AV & ALIAS:TSR",
+"lon": -79.100171,
+"lat": 43.113555
+},
+{
+"date": "2026-06-30T08:00:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "7100 Block MORRISON ST",
+"lon": -79.114633,
+"lat": 43.102654
+},
+{
+"date": "2026-06-30T10:57:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5900 Block RIVER RD",
+"lon": -79.071568,
+"lat": 43.088619
+},
+{
+"date": "2026-06-30T11:40:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6100 Block THOROLD STONE RD",
+"lon": -79.096244,
+"lat": 43.113323
+},
+{
+"date": "2026-06-30T14:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PORTAGE RD & DUNN ST",
+"lon": -79.09755,
+"lat": 43.077712
+},
+{
+"date": "2026-07-01T10:07:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "EMERY ST & FORSYTHE ST",
+"lon": -79.082379,
+"lat": 43.090489
+},
+{
+"date": "2026-07-01T19:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117146,
+"lat": 43.068344
+},
+{
+"date": "2026-07-01T20:45:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116629,
+"lat": 43.068457
+},
+{
+"date": "2026-07-01T22:44:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LUNDYS LN & CATALINA ST",
+"lon": -79.133972,
+"lat": 43.086177
+},
+{
+"date": "2026-07-02T03:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FRONTENAC ST & MCLEOD RD",
+"lon": -79.126425,
+"lat": 43.069641
+},
+{
+"date": "2026-07-03T02:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONTARIO AV & ST CLAIR AV",
+"lon": -79.0659,
+"lat": 43.103405
+},
+{
+"date": "2026-07-03T04:18:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CARONPOST RD & WEINBRENNER RD",
+"lon": -79.050564,
+"lat": 43.048301
+},
+{
+"date": "2026-07-03T17:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR & KALAR RD",
+"lon": -79.128487,
+"lat": 43.066971
+},
+{
+"date": "2026-07-04T21:50:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.120426,
+"lat": 43.063852
+},
+{
+"date": "2026-07-07T07:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "MCGRAIL AV & ELLEN AV",
+"lon": -79.076444,
+"lat": 43.09171
+},
+{
+"date": "2026-07-07T20:29:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "3900 Block VICTORIA AV",
+"lon": -79.072766,
+"lat": 43.117484
+},
+{
+"date": "2026-07-08T04:03:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEGION ST & KELLER ST",
+"lon": -79.054083,
+"lat": 43.062726
+},
+{
+"date": "2026-07-08T04:09:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WHITMAN AV & ADAMS AV",
+"lon": -79.106383,
+"lat": 43.072534
+},
+{
+"date": "2026-07-08T08:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MORRISON ST & WILLMOTT ST & ALIAS:4TH AV",
+"lon": -79.078342,
+"lat": 43.102285
+},
+{
+"date": "2026-07-08T15:35:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.089845,
+"lat": 43.093427
+},
+{
+"date": "2026-07-10T02:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CORWIN CR & DIXON ST",
+"lon": -79.101468,
+"lat": 43.080829
+},
+{
+"date": "2026-07-10T06:02:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4900 Block CLIFTON HILL",
+"lon": -79.07409,
+"lat": 43.089545
+},
+{
+"date": "2026-07-10T06:53:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & FRANKLIN AV",
+"lon": -79.0968,
+"lat": 43.089859
+},
+{
+"date": "2026-07-10T06:54:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6800 Block DUNN ST",
+"lon": -79.108384,
+"lat": 43.076753
+},
+{
+"date": "2026-07-11T03:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & BENTLEY COMMON",
+"lon": -79.088363,
+"lat": 43.087763
+},
+{
+"date": "2026-07-11T08:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CRYSLER AV & ST LAWRENCE AV",
+"lon": -79.070732,
+"lat": 43.103372
+},
+{
+"date": "2026-07-11T10:59:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BUCHANAN AV & STANLEY AV",
+"lon": -79.084299,
+"lat": 43.081417
+},
+{
+"date": "2026-07-11T13:20:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "4900 Block CLIFTON HILL",
+"lon": -79.073398,
+"lat": 43.089566
+},
+{
+"date": "2026-07-11T20:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & BEAVERDAMS RD & ALIAS:LUNDY'",
+"lon": -79.123757,
+"lat": 43.046816
+},
+{
+"date": "2026-07-12T00:32:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "THORNHILL CR & FREEMAN ST",
+"lon": -79.117248,
+"lat": 43.110382
+},
+{
+"date": "2026-07-12T05:57:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5200 Block FERRY ST",
+"lon": -79.079399,
+"lat": 43.088849
+},
+{
+"date": "2026-07-12T09:59:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6200 Block PROGRESS ST",
+"lon": -79.096636,
+"lat": 43.05368
+},
+{
+"date": "2026-07-12T15:57:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "7500 Block PIN OAK DR",
+"lon": -79.128066,
+"lat": 43.063434
+},
+{
+"date": "2026-07-12T19:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6600 Block MCLEOD RD",
+"lon": -79.102395,
+"lat": 43.070132
+},
+{
+"date": "2026-07-13T03:13:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6300 Block FALLSVIEW BV",
+"lon": -79.082441,
+"lat": 43.083653
+},
+{
+"date": "2026-07-13T04:33:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block KALAR RD",
+"lon": -79.134554,
+"lat": 43.088618
+},
+{
+"date": "2026-07-13T22:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.089071,
+"lat": 43.091743
+},
+{
+"date": "2026-07-14T04:41:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6500 Block FREDERICA ST",
+"lon": -79.102507,
+"lat": 43.093318
+},
+{
+"date": "2026-07-14T22:45:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4900 Block EPSOM CT",
+"lon": -79.13342,
+"lat": 43.10124
+},
+{
+"date": "2026-07-15T02:19:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "REDBUD LN & SHAGBARK AV",
+"lon": -79.143427,
+"lat": 43.062927
+},
+{
+"date": "2026-07-15T06:39:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6000 Block GREY AV",
+"lon": -79.08858,
+"lat": 43.087088
+},
+{
+"date": "2026-07-15T18:10:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "6800 Block MORRISON ST",
+"lon": -79.10916,
+"lat": 43.102377
+},
+{
+"date": "2026-07-16T02:12:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "PREAKNESS ST & WANLESS ST",
+"lon": -79.128405,
+"lat": 43.100435
+},
+{
+"date": "2026-07-16T08:48:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4000 Block DORCHESTER RD",
+"lon": -79.110464,
+"lat": 43.115412
+},
+{
+"date": "2026-07-16T21:35:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5900 Block FRANKLIN AV",
+"lon": -79.102217,
+"lat": 43.088571
+},
+{
+"date": "2026-07-16T23:02:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4700 Block EPWORTH CL",
+"lon": -79.070137,
+"lat": 43.097767
+},
+{
+"date": "2026-07-17T02:59:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & CLEVELAND AV",
+"lon": -79.087772,
+"lat": 43.080072
+},
+{
+"date": "2026-07-17T21:20:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7700 Block DONLEE DR",
+"lon": -79.125676,
+"lat": 43.110247
+},
+{
+"date": "2026-07-17T23:09:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117487,
+"lat": 43.068721
+},
+{
+"date": "2026-07-18T00:31:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5300 Block FERRY ST",
+"lon": -79.080448,
+"lat": 43.088626
+},
+{
+"date": "2026-07-18T06:21:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7600 Block LUNDYS LN",
+"lon": -79.124181,
+"lat": 43.088451
+},
+{
+"date": "2026-07-18T18:15:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "WESTWOOD ST & COVENTRY RD",
+"lon": -79.131224,
+"lat": 43.080615
+},
+{
+"date": "2026-07-18T19:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.099815,
+"lat": 43.087481
+},
+{
+"date": "2026-07-18T23:52:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LUNDYS LN & PEER ST",
+"lon": -79.089094,
+"lat": 43.087638
+},
+{
+"date": "2026-07-19T00:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MULHERN ST & WOODBINE ST",
+"lon": -79.127509,
+"lat": 43.104807
+},
+{
+"date": "2026-07-19T02:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4600 Block VICTORIA AV",
+"lon": -79.072436,
+"lat": 43.107572
+},
+{
+"date": "2026-07-19T10:11:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.088457,
+"lat": 43.09153
+},
+{
+"date": "2026-07-20T05:29:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7700 Block HANNIWELL ST",
+"lon": -79.102209,
+"lat": 43.064528
+},
+{
+"date": "2026-07-20T08:53:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GREY AV & TEMPERANCE AV",
+"lon": -79.089045,
+"lat": 43.091562
+},
+{
+"date": "2026-07-20T10:00:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "8100 Block CITATION RD",
+"lon": -79.133678,
+"lat": 43.097823
+},
+{
+"date": "2026-07-20T18:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LAMARSH ST & DORCHESTER RD",
+"lon": -79.111192,
+"lat": 43.09729
+},
+{
+"date": "2026-07-20T23:51:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block MAIN ST",
+"lon": -79.090615,
+"lat": 43.093373
+},
+{
+"date": "2026-07-21T03:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONROE ST & ASH ST",
+"lon": -79.101558,
+"lat": 43.082571
+},
+{
+"date": "2026-07-21T15:27:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117508,
+"lat": 43.06923
+},
+{
+"date": "2026-07-22T06:17:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HIGHLAND AV & GLENHOLME AV",
+"lon": -79.103475,
+"lat": 43.091723
+},
+{
+"date": "2026-07-22T06:38:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6600 Block FALLSVIEW BV",
+"lon": -79.081728,
+"lat": 43.079394
+},
+{
+"date": "2026-07-22T07:54:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4900 Block CLIFTON HILL",
+"lon": -79.074233,
+"lat": 43.089321
+},
+{
+"date": "2026-07-22T15:52:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083487,
+"lat": 43.081712
+},
+{
+"date": "2026-07-22T20:54:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6100 Block FALLSVIEW BV",
+"lon": -79.083353,
+"lat": 43.085591
+},
+{
+"date": "2026-07-23T21:48:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block DUNN ST",
+"lon": -79.08557,
+"lat": 43.078824
+},
+{
+"date": "2026-07-24T10:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.085661,
+"lat": 43.086135
+},
+{
+"date": "2026-07-24T16:29:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6800 Block REIXINGER RD",
+"lon": -79.107933,
+"lat": 43.035239
+},
+{
+"date": "2026-07-24T17:54:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "7600 Block LUNDYS LN",
+"lon": -79.123708,
+"lat": 43.088383
+},
+{
+"date": "2026-07-24T22:45:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "MAIN STREET CHIPPAWA & CUMMINGS LN",
+"lon": -79.047361,
+"lat": 43.059819
+},
+{
+"date": "2026-07-25T23:02:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DORCHESTER RD & MOULAND AV",
+"lon": -79.111877,
+"lat": 43.090123
+},
+{
+"date": "2026-07-26T06:57:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "5900 Block RIVER RD",
+"lon": -79.071681,
+"lat": 43.088253
+},
+{
+"date": "2026-07-26T18:45:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CENTRE ST & MAGDALEN ST",
+"lon": -79.07933,
+"lat": 43.090585
+},
+{
+"date": "2026-07-26T20:30:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "ROBINSON ST & MURRAY ST",
+"lon": -79.08459,
+"lat": 43.08581
+},
+{
+"date": "2026-07-27T11:04:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "8700 Block PARLIAMENT AV",
+"lon": -79.051841,
+"lat": 43.051628
+},
+{
+"date": "2026-07-27T18:58:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083166,
+"lat": 43.080787
+},
+{
+"date": "2026-07-28T01:43:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117849,
+"lat": 43.068917
+},
+{
+"date": "2026-07-28T23:03:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.100082,
+"lat": 43.088759
+},
+{
+"date": "2026-07-29T16:30:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6500 Block DUNN ST",
+"lon": -79.102597,
+"lat": 43.07823
+},
+{
+"date": "2026-07-30T20:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.143464,
+"lat": 43.08766
+},
+{
+"date": "2026-07-31T01:44:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "UNNAMED LN & UNNAMED LN",
+"lon": -79.125961,
+"lat": 43.124554
+},
+{
+"date": "2026-08-01T03:55:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "VICTORIA AV & ELLEN AV",
+"lon": -79.073767,
+"lat": 43.092267
+},
+{
+"date": "2026-08-01T05:19:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "CENTRE ST & MAGDALEN ST",
+"lon": -79.079657,
+"lat": 43.090529
+},
+{
+"date": "2026-08-02T09:28:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "3400 Block CATTELL DR",
+"lon": -79.04407,
+"lat": 43.053481
+},
+{
+"date": "2026-08-02T15:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "GORE ST & MCMICKING ST",
+"lon": -79.106054,
+"lat": 43.128667
+},
+{
+"date": "2026-08-02T16:34:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5400 Block FERRY ST",
+"lon": -79.083238,
+"lat": 43.089673
+},
+{
+"date": "2026-08-02T21:10:00.000Z",
+"type": "Property Crime",
+"group": "Property Crime",
+"block": "5500 Block FRASER ST",
+"lon": -79.085501,
+"lat": 43.111417
+},
+{
+"date": "2026-08-03T03:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083662,
+"lat": 43.080546
+},
+{
+"date": "2026-08-04T11:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5700 Block IRONWOOD ST",
+"lon": -79.154157,
+"lat": 43.09036
+},
+{
+"date": "2026-08-04T16:40:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6300 Block NIAGARA RIVER PY",
+"lon": -79.076912,
+"lat": 43.083692
+},
+{
+"date": "2026-08-05T06:37:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5900 Block RIVER RD",
+"lon": -79.072521,
+"lat": 43.089383
+},
+{
+"date": "2026-08-05T16:03:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6500 Block FREDERICA ST",
+"lon": -79.102318,
+"lat": 43.094495
+},
+{
+"date": "2026-08-05T17:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BADGER RD & CHARNWOOD AV",
+"lon": -79.127334,
+"lat": 43.08047
+},
+{
+"date": "2026-08-05T22:52:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.11704,
+"lat": 43.068342
+},
+{
+"date": "2026-08-06T19:48:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "7500 Block LUNDYS LN",
+"lon": -79.120564,
+"lat": 43.08783
+},
+{
+"date": "2026-08-07T17:49:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7900 Block DORCHESTER RD",
+"lon": -79.112519,
+"lat": 43.05301
+},
+{
+"date": "2026-08-07T20:49:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5100 Block VICTORIA AV",
+"lon": -79.073487,
+"lat": 43.099366
+},
+{
+"date": "2026-08-07T22:45:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FIFTH AV & SIXTH AV",
+"lon": -79.080297,
+"lat": 43.105699
+},
+{
+"date": "2026-08-08T07:23:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONEIDA LN & VICTORIA AV & ALIAS:CLIFTON HL",
+"lon": -79.074287,
+"lat": 43.091336
+},
+{
+"date": "2026-08-08T11:40:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5700 Block SWAYZE DR",
+"lon": -79.087982,
+"lat": 43.123188
+},
+{
+"date": "2026-08-08T19:41:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & FRASER HILL & ALIAS:NIAGARA PY",
+"lon": -79.078494,
+"lat": 43.071911
+},
+{
+"date": "2026-08-08T20:34:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116743,
+"lat": 43.068186
+},
+{
+"date": "2026-08-09T08:11:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "3400 Block CATTELL DR",
+"lon": -79.044545,
+"lat": 43.053694
+},
+{
+"date": "2026-08-09T21:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083318,
+"lat": 43.080699
+},
+{
+"date": "2026-08-10T01:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "THIRD AV & FOURTH AV",
+"lon": -79.078278,
+"lat": 43.105409
+},
+{
+"date": "2026-08-10T04:23:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4100 Block YORK DR",
+"lon": -79.112503,
+"lat": 43.113061
+},
+{
+"date": "2026-08-10T04:33:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5700 Block FALLS AV",
+"lon": -79.069506,
+"lat": 43.091183
+},
+{
+"date": "2026-08-10T11:10:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HURON ST & MORRISON ST",
+"lon": -79.092306,
+"lat": 43.103692
+},
+{
+"date": "2026-08-10T18:57:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CLARK AV & CLARK AV",
+"lon": -79.08061,
+"lat": 43.08728
+},
+{
+"date": "2026-08-11T00:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CATALINA ST & FORESTVIEW BV",
+"lon": -79.134609,
+"lat": 43.087071
+},
+{
+"date": "2026-08-11T00:12:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.120562,
+"lat": 43.064103
+},
+{
+"date": "2026-08-11T15:55:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5700 Block FERRY ST",
+"lon": -79.0873,
+"lat": 43.089207
+},
+{
+"date": "2026-08-11T18:07:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4400 Block HIRAM ST",
+"lon": -79.069494,
+"lat": 43.092325
+},
+{
+"date": "2026-08-12T02:19:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "3700 Block MONTROSE RD",
+"lon": -79.12425,
+"lat": 43.119571
+},
+{
+"date": "2026-08-12T04:00:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "9600 Block BEAVERDAMS RD",
+"lon": -79.16031,
+"lat": 43.099752
+},
+{
+"date": "2026-08-12T04:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "NIGHTSHADE ST & COTTONWOOD DR",
+"lon": -79.138365,
+"lat": 43.064409
+},
+{
+"date": "2026-08-13T03:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LUNDYS LN & PEER ST",
+"lon": -79.088905,
+"lat": 43.086519
+},
+{
+"date": "2026-08-13T03:56:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "4900 Block CLIFTON HILL",
+"lon": -79.074837,
+"lat": 43.090078
+},
+{
+"date": "2026-08-13T19:18:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HURON ST & MORRISON ST",
+"lon": -79.093593,
+"lat": 43.104366
+},
+{
+"date": "2026-08-14T19:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.119678,
+"lat": 43.064404
+},
+{
+"date": "2026-08-15T07:40:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CORWIN AV & DORCHESTER RD",
+"lon": -79.111682,
+"lat": 43.09801
+},
+{
+"date": "2026-08-16T14:16:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "TRACKVIEW ST & SOUTHVIEW AV",
+"lon": -79.126556,
+"lat": 43.103328
+},
+{
+"date": "2026-08-17T06:08:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MARSHALL RD & DETENBECK RD",
+"lon": -79.04977,
+"lat": 43.01058
+},
+{
+"date": "2026-08-18T03:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CRAWFORD PL & SIMCOE ST",
+"lon": -79.069578,
+"lat": 43.102117
+},
+{
+"date": "2026-08-18T19:26:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "8100 Block BEAVERDAMS RD",
+"lon": -79.13271,
+"lat": 43.094357
+},
+{
+"date": "2026-08-18T23:20:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.100524,
+"lat": 43.088237
+},
+{
+"date": "2026-08-19T01:08:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6000 Block STANLEY AV",
+"lon": -79.083568,
+"lat": 43.087778
+},
+{
+"date": "2026-08-19T07:29:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5000 Block PETTIT AV",
+"lon": -79.104704,
+"lat": 43.100537
+},
+{
+"date": "2026-08-19T12:11:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "5200 Block VICTORIA AV",
+"lon": -79.071519,
+"lat": 43.099693
+},
+{
+"date": "2026-08-20T00:44:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "8900 Block TALLGRASS AV",
+"lon": -79.062703,
+"lat": 43.047546
+},
+{
+"date": "2026-08-20T18:31:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block SUMMER ST",
+"lon": -79.091275,
+"lat": 43.090615
+},
+{
+"date": "2026-08-21T18:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.120681,
+"lat": 43.064507
+},
+{
+"date": "2026-08-23T04:32:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.08959,
+"lat": 43.092378
+},
+{
+"date": "2026-08-23T08:36:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5200 Block DRUMMOND RD",
+"lon": -79.098664,
+"lat": 43.097656
+},
+{
+"date": "2026-08-23T19:07:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "UNKNOWN & UNKNOWN & ALIAS:NIAGARA PY",
+"lon": -79.073298,
+"lat": 43.082541
+},
+{
+"date": "2026-08-24T01:56:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CHEESMAN ST & MULLEN CT",
+"lon": -79.137645,
+"lat": 43.089719
+},
+{
+"date": "2026-08-24T05:25:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6300 Block BEECHWOOD RD",
+"lon": -79.159763,
+"lat": 43.07755
+},
+{
+"date": "2026-08-24T06:33:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & FRANKLIN AV",
+"lon": -79.09747,
+"lat": 43.088862
+},
+{
+"date": "2026-08-24T18:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "RYSDALE ST & BOOTH ST",
+"lon": -79.125498,
+"lat": 43.093463
+},
+{
+"date": "2026-08-25T05:41:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "3600 Block DORCHESTER RD",
+"lon": -79.110494,
+"lat": 43.120214
+},
+{
+"date": "2026-08-25T06:50:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4700 Block LYONS CREEK RD",
+"lon": -79.071717,
+"lat": 43.045725
+},
+{
+"date": "2026-08-25T21:09:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116416,
+"lat": 43.069463
+},
+{
+"date": "2026-08-26T07:30:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "4600 Block CRYSLER AV",
+"lon": -79.067749,
+"lat": 43.106307
+},
+{
+"date": "2026-08-26T11:58:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6800 Block DRUMMOND RD",
+"lon": -79.097556,
+"lat": 43.075679
+},
+{
+"date": "2026-08-26T20:13:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DUKE AV & PORTAGE RD",
+"lon": -79.098588,
+"lat": 43.114454
+},
+{
+"date": "2026-08-26T22:51:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "8200 Block NIAGARA ST",
+"lon": -79.050487,
+"lat": 43.059366
+},
+{
+"date": "2026-08-27T12:06:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "5000 Block MAGDALEN ST",
+"lon": -79.078362,
+"lat": 43.089629
+},
+{
+"date": "2026-08-28T07:02:00.000Z",
+"type": "Property",
+"group": "Property Crime",
+"block": "8100 Block LUNDYS LN",
+"lon": -79.133288,
+"lat": 43.087452
+},
+{
+"date": "2026-08-28T19:20:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "4600 Block MORRISON ST",
+"lon": -79.068765,
+"lat": 43.104388
+},
+{
+"date": "2026-08-29T07:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FORSYTHE ST & MCGRAIL AV",
+"lon": -79.078558,
+"lat": 43.092625
+},
+{
+"date": "2026-08-29T09:38:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.08368,
+"lat": 43.081692
+},
+{
+"date": "2026-08-29T16:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6300 Block FALLSVIEW BV",
+"lon": -79.082325,
+"lat": 43.083528
+},
+{
+"date": "2026-08-30T00:54:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.142302,
+"lat": 43.087569
+},
+{
+"date": "2026-08-30T04:21:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6300 Block NIAGARA RIVER PY",
+"lon": -79.076259,
+"lat": 43.082714
+},
+{
+"date": "2026-08-30T16:55:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "MAIN STREET CHIPPAWA & CUMMINGS LN",
+"lon": -79.047994,
+"lat": 43.060539
+},
+{
+"date": "2026-08-31T00:55:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "7200 Block NIAGARA RIVER PY",
+"lon": -79.072164,
+"lat": 43.071843
+},
+{
+"date": "2026-08-31T02:51:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MCLEOD RD & MONTROSE RD",
+"lon": -79.126217,
+"lat": 43.07072
+},
+{
+"date": "2026-08-31T07:47:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FALLS AV & ONEIDA LN & ALIAS:CLIFTON HL",
+"lon": -79.073879,
+"lat": 43.091634
+},
+{
+"date": "2026-09-01T03:54:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "ANGELA CR & BROOKDALE DR",
+"lon": -79.132879,
+"lat": 43.112578
+},
+{
+"date": "2026-09-01T22:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BEAVERDAMS RD & KALAR RD & ALIAS:LUNDY'S L",
+"lon": -79.143451,
+"lat": 43.087667
+},
+{
+"date": "2026-09-02T01:08:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PARKSIDE RD & PARKSIDE RD",
+"lon": -79.141406,
+"lat": 43.075636
+},
+{
+"date": "2026-09-02T23:10:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & SOUTHVIEW AV",
+"lon": -79.123636,
+"lat": 43.046679
+},
+{
+"date": "2026-09-03T00:28:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "9600 Block WARNER RD",
+"lon": -79.15736,
+"lat": 43.142849
+},
+{
+"date": "2026-09-03T06:30:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6100 Block THOROLD STONE RD",
+"lon": -79.096435,
+"lat": 43.114239
+},
+{
+"date": "2026-09-03T18:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.08402,
+"lat": 43.080512
+},
+{
+"date": "2026-09-03T18:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DESSON AV & BUCHANAN AV",
+"lon": -79.083477,
+"lat": 43.093738
+},
+{
+"date": "2026-09-04T01:03:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5700 Block STANLEY AV",
+"lon": -79.083182,
+"lat": 43.092046
+},
+{
+"date": "2026-09-04T19:32:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block MONTROSE RD",
+"lon": -79.123664,
+"lat": 43.067175
+},
+{
+"date": "2026-09-05T21:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CRYSLER AV & ST LAWRENCE AV",
+"lon": -79.070149,
+"lat": 43.102198
+},
+{
+"date": "2026-09-06T04:59:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.120471,
+"lat": 43.064556
+},
+{
+"date": "2026-09-06T09:33:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HIRAM ST & CLIFTON HILL",
+"lon": -79.068518,
+"lat": 43.092975
+},
+{
+"date": "2026-09-06T14:05:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ST MICHAEL AV & GARNER RD",
+"lon": -79.143654,
+"lat": 43.077498
+},
+{
+"date": "2026-09-07T02:58:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7800 Block MCLEOD RD",
+"lon": -79.129472,
+"lat": 43.070053
+},
+{
+"date": "2026-09-07T18:00:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "8400 Block LUNDYS LN",
+"lon": -79.138508,
+"lat": 43.088162
+},
+{
+"date": "2026-09-07T22:30:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4300 Block CHIPPAWA PY",
+"lon": -79.061243,
+"lat": 43.053845
+},
+{
+"date": "2026-09-08T00:02:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7700 Block GOLDENROD TL",
+"lon": -79.137811,
+"lat": 43.062742
+},
+{
+"date": "2026-09-09T04:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "NIAGARA RIVER PY & FALLSVIEW BV",
+"lon": -79.077185,
+"lat": 43.082717
+},
+{
+"date": "2026-09-10T20:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "EMERALD AV & SHUTTLEWORTH DR",
+"lon": -79.062285,
+"lat": 43.041609
+},
+{
+"date": "2026-09-10T22:30:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "5100 Block STAMFORD ST",
+"lon": -79.078503,
+"lat": 43.096068
+},
+{
+"date": "2026-09-11T03:41:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR & KALAR RD",
+"lon": -79.128344,
+"lat": 43.067345
+},
+{
+"date": "2026-09-11T23:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BENDER ST & RAINBOW BRIDGE",
+"lon": -79.070612,
+"lat": 43.093256
+},
+{
+"date": "2026-09-12T02:00:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.078342,
+"lat": 43.089651
+},
+{
+"date": "2026-09-12T04:35:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6800 Block LUNDYS LN",
+"lon": -79.107641,
+"lat": 43.087708
+},
+{
+"date": "2026-09-12T06:00:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6100 Block FALLSVIEW BV",
+"lon": -79.083375,
+"lat": 43.086605
+},
+{
+"date": "2026-09-12T17:43:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5200 Block MONTROSE RD",
+"lon": -79.1237,
+"lat": 43.09723
+},
+{
+"date": "2026-09-13T06:21:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CRYSLER AV & ST LAWRENCE AV",
+"lon": -79.070584,
+"lat": 43.103046
+},
+{
+"date": "2026-09-14T01:25:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "6600 Block DORCHESTER RD",
+"lon": -79.108675,
+"lat": 43.078378
+},
+{
+"date": "2026-09-14T02:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CHIPPAWA PY & FRONT ST",
+"lon": -79.05644,
+"lat": 43.056553
+},
+{
+"date": "2026-09-14T23:04:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.100562,
+"lat": 43.088603
+},
+{
+"date": "2026-09-15T00:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5500 Block PORTAGE RD",
+"lon": -79.091424,
+"lat": 43.094487
+},
+{
+"date": "2026-09-15T07:46:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7800 Block PORTAGE RD",
+"lon": -79.059054,
+"lat": 43.062765
+},
+{
+"date": "2026-09-15T21:35:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "5700 Block VICTORIA AV",
+"lon": -79.07458,
+"lat": 43.092436
+},
+{
+"date": "2026-09-16T08:00:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6800 Block ISAAC ST",
+"lon": -79.10927,
+"lat": 43.116043
+},
+{
+"date": "2026-09-16T23:17:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CLARK AV & CLARK AV",
+"lon": -79.081311,
+"lat": 43.087495
+},
+{
+"date": "2026-09-17T14:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.08437,
+"lat": 43.081292
+},
+{
+"date": "2026-09-18T01:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAIN ST & HANAN AV & ALIAS:LUNDY'S LN",
+"lon": -79.095364,
+"lat": 43.091696
+},
+{
+"date": "2026-09-18T16:23:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5800 Block MAIN ST",
+"lon": -79.091272,
+"lat": 43.090171
+},
+{
+"date": "2026-09-18T23:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ST LAWRENCE AV & HUTTON AV",
+"lon": -79.069646,
+"lat": 43.103611
+},
+{
+"date": "2026-09-20T04:37:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "COLLARD AV & CARDINAL DR & ALIAS:TSR",
+"lon": -79.129829,
+"lat": 43.118495
+},
+{
+"date": "2026-09-20T05:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.083479,
+"lat": 43.081563
+},
+{
+"date": "2026-09-20T23:36:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6300 Block HAWKINS ST",
+"lon": -79.097577,
+"lat": 43.070678
+},
+{
+"date": "2026-09-21T00:15:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & FRASER HILL & ALIAS:NIAGARA PY",
+"lon": -79.078753,
+"lat": 43.072724
+},
+{
+"date": "2026-09-21T13:16:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "6300 Block NIAGARA RIVER PY",
+"lon": -79.076944,
+"lat": 43.083526
+},
+{
+"date": "2026-09-21T18:25:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FOURTH AV & FIFTH AV",
+"lon": -79.078349,
+"lat": 43.105446
+},
+{
+"date": "2026-09-21T20:19:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.099246,
+"lat": 43.087769
+},
+{
+"date": "2026-09-22T01:26:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR & KALAR RD",
+"lon": -79.127674,
+"lat": 43.067368
+},
+{
+"date": "2026-09-22T02:06:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "EMERY ST & FORSYTHE ST",
+"lon": -79.083439,
+"lat": 43.090535
+},
+{
+"date": "2026-09-22T03:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "STANLEY AV & MAIN ST NB MURRAY ST EB RAM",
+"lon": -79.084189,
+"lat": 43.081584
+},
+{
+"date": "2026-09-22T19:28:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ELLIS ST & SIMCOE ST",
+"lon": -79.069558,
+"lat": 43.101959
+},
+{
+"date": "2026-09-22T21:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7500 Block LUNDYS LN",
+"lon": -79.121344,
+"lat": 43.087596
+},
+{
+"date": "2026-09-22T21:55:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6100 Block THOROLD STONE RD",
+"lon": -79.095914,
+"lat": 43.113424
+},
+{
+"date": "2026-09-22T22:12:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEVEL AV & AILANTHUS AV",
+"lon": -79.089402,
+"lat": 43.074751
+},
+{
+"date": "2026-09-23T03:30:00.000Z",
+"type": "Robbery",
+"group": "Robbery",
+"block": "6500 Block JUPITER BV",
+"lon": -79.104217,
+"lat": 43.131851
+},
+{
+"date": "2026-09-23T08:14:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "3800 Block NIAGARA RIVER PY",
+"lon": -79.07399,
+"lat": 43.126612
+},
+{
+"date": "2026-09-23T14:22:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "10200 Block MONTROSE RD",
+"lon": -79.121494,
+"lat": 43.028731
+},
+{
+"date": "2026-09-23T16:43:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7800 Block WINDFIELD ST",
+"lon": -79.127107,
+"lat": 43.102838
+},
+{
+"date": "2026-09-24T07:29:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "JEPSON ST & RYERSON CR",
+"lon": -79.075547,
+"lat": 43.100355
+},
+{
+"date": "2026-09-24T19:05:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5500 Block RIVER RD",
+"lon": -79.066484,
+"lat": 43.091931
+},
+{
+"date": "2026-09-25T20:14:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4500 Block FERGUSON ST",
+"lon": -79.066123,
+"lat": 43.113071
+},
+{
+"date": "2026-09-25T22:28:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "VALLEY WY EB STANLEY AV SB RAMP & PORTAG",
+"lon": -79.083887,
+"lat": 43.089729
+},
+{
+"date": "2026-09-26T03:19:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6100 Block COLLINS DR",
+"lon": -79.095492,
+"lat": 43.075432
+},
+{
+"date": "2026-09-26T11:45:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6800 Block DRUMMOND RD",
+"lon": -79.097114,
+"lat": 43.075512
+},
+{
+"date": "2026-09-26T12:50:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "5600 Block FALLS AV",
+"lon": -79.06842,
+"lat": 43.092692
+},
+{
+"date": "2026-09-26T21:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ONEIDA LN & VICTORIA AV & ALIAS:CLIFTON HL",
+"lon": -79.073536,
+"lat": 43.091928
+},
+{
+"date": "2026-09-27T21:44:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEONARD AV & HIGHLAND AV",
+"lon": -79.102267,
+"lat": 43.092597
+},
+{
+"date": "2026-09-28T03:14:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.11696,
+"lat": 43.069885
+},
+{
+"date": "2026-09-28T14:57:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.078808,
+"lat": 43.090271
+},
+{
+"date": "2026-09-29T20:55:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "6300 Block NIAGARA RIVER PY",
+"lon": -79.076638,
+"lat": 43.083396
+},
+{
+"date": "2026-09-30T08:21:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PRINCE EDWARD AV & CORWIN AV",
+"lon": -79.106379,
+"lat": 43.091543
+},
+{
+"date": "2026-09-30T14:47:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ARTHUR ST & VALLEY WY",
+"lon": -79.088204,
+"lat": 43.100557
+},
+{
+"date": "2026-10-01T01:05:00.000Z",
+"type": "Trespassing",
+"group": "Property Crime",
+"block": "5800 Block THOROLD STONE RD",
+"lon": -79.091325,
+"lat": 43.112539
+},
+{
+"date": "2026-10-01T06:36:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CENTRE ST & MAGDALEN ST",
+"lon": -79.080051,
+"lat": 43.090292
+},
+{
+"date": "2026-10-02T22:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WILLICK RD & WEAVER RD",
+"lon": -79.045012,
+"lat": 43.040279
+},
+{
+"date": "2026-10-03T16:07:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MONTROSE RD & BEAVERDAMS RD & ALIAS:LUNDY'",
+"lon": -79.123207,
+"lat": 43.047833
+},
+{
+"date": "2026-10-04T05:37:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "4600 Block CATARACT AV",
+"lon": -79.060831,
+"lat": 43.107014
+},
+{
+"date": "2026-10-05T02:47:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "BENDER ST SB FALLS AV SB RAMP & RAINBOW",
+"lon": -79.071361,
+"lat": 43.092279
+},
+{
+"date": "2026-10-06T00:20:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MCGARRY DR & MCLEOD RD",
+"lon": -79.12659,
+"lat": 43.070497
+},
+{
+"date": "2026-10-06T03:05:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5600 Block FERRY ST",
+"lon": -79.087517,
+"lat": 43.088931
+},
+{
+"date": "2026-10-06T09:00:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6000 Block STANLEY AV",
+"lon": -79.083425,
+"lat": 43.08862
+},
+{
+"date": "2026-10-06T21:04:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "RIVER RD & UNKNOWN & ALIAS:NIAGARA PY",
+"lon": -79.061082,
+"lat": 43.104193
+},
+{
+"date": "2026-10-07T10:03:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6500 Block DUNN ST",
+"lon": -79.101779,
+"lat": 43.077255
+},
+{
+"date": "2026-10-07T19:00:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "7800 Block PORTAGE RD",
+"lon": -79.059414,
+"lat": 43.062261
+},
+{
+"date": "2026-10-08T16:01:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "4800 Block MORRISON ST",
+"lon": -79.072175,
+"lat": 43.104006
+},
+{
+"date": "2026-10-08T23:54:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MURRAY ST & DIXON ST & ALIAS:FALLS VIEW BV",
+"lon": -79.084307,
+"lat": 43.080508
+},
+{
+"date": "2026-10-10T08:53:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "NORTON ST & UNKNOWN",
+"lon": -79.055772,
+"lat": 43.059301
+},
+{
+"date": "2026-10-10T09:07:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "6500 Block DUNN ST",
+"lon": -79.102541,
+"lat": 43.077983
+},
+{
+"date": "2026-10-10T22:35:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CRYSLER AV & VICTORIA AV",
+"lon": -79.072288,
+"lat": 43.103676
+},
+{
+"date": "2026-10-11T03:10:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116376,
+"lat": 43.066362
+},
+{
+"date": "2026-10-11T04:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAYFAIR DR & STAMFORD GREEN DR",
+"lon": -79.104692,
+"lat": 43.125562
+},
+{
+"date": "2026-10-11T08:21:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PROSPECT ST & NORTH ST",
+"lon": -79.089308,
+"lat": 43.093016
+},
+{
+"date": "2026-10-11T21:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "PORTAGE RD & MARLBOROUGH PL",
+"lon": -79.105805,
+"lat": 43.121384
+},
+{
+"date": "2026-10-11T21:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "PORTAGE RD & MARLBOROUGH PL",
+"lon": -79.10424,
+"lat": 43.12096
+},
+{
+"date": "2026-10-12T00:05:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "6700 Block FALLSVIEW BV",
+"lon": -79.080853,
+"lat": 43.078335
+},
+{
+"date": "2026-10-12T23:18:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116332,
+"lat": 43.067244
+},
+{
+"date": "2026-10-13T04:50:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.097068,
+"lat": 43.088531
+},
+{
+"date": "2026-10-13T21:23:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR NB MCLEOD RD EB RAMP & CANADI",
+"lon": -79.128324,
+"lat": 43.067779
+},
+{
+"date": "2026-10-14T19:59:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "DORCHESTER RD & AINSLIE CR",
+"lon": -79.111499,
+"lat": 43.07966
+},
+{
+"date": "2026-10-15T00:30:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "ELLIS ST & SIMCOE ST",
+"lon": -79.063206,
+"lat": 43.101589
+},
+{
+"date": "2026-10-15T15:05:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7600 Block PORTAGE RD",
+"lon": -79.063158,
+"lat": 43.063592
+},
+{
+"date": "2026-10-15T16:47:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HIGHLAND AV & GLENHOLME AV",
+"lon": -79.103022,
+"lat": 43.092591
+},
+{
+"date": "2026-10-16T16:04:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CAMROSE ST & WATERLOO DR",
+"lon": -79.109312,
+"lat": 43.119397
+},
+{
+"date": "2026-10-17T04:22:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "7700 Block SHAW ST",
+"lon": -79.09709,
+"lat": 43.063137
+},
+{
+"date": "2026-10-17T21:41:00.000Z",
+"type": "Fire",
+"group": "Fire",
+"block": "6200 Block DOREEN DR",
+"lon": -79.09854,
+"lat": 43.106633
+},
+{
+"date": "2026-10-18T00:25:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117341,
+"lat": 43.068538
+},
+{
+"date": "2026-10-18T01:09:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116241,
+"lat": 43.067383
+},
+{
+"date": "2026-10-19T01:59:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.116492,
+"lat": 43.068776
+},
+{
+"date": "2026-10-19T05:58:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5500 Block VICTORIA AV",
+"lon": -79.072022,
+"lat": 43.09481
+},
+{
+"date": "2026-10-20T20:24:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CHERRYWOOD RD & NANCY DR",
+"lon": -79.102788,
+"lat": 43.106567
+},
+{
+"date": "2026-10-20T22:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7100 Block MORRISON ST",
+"lon": -79.114125,
+"lat": 43.103795
+},
+{
+"date": "2026-10-22T16:58:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "CLAUDE AV & THERESA ST",
+"lon": -79.092239,
+"lat": 43.132712
+},
+{
+"date": "2026-10-23T05:08:00.000Z",
+"type": "Persons In Crisis",
+"group": "Proactive Policing",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.09849,
+"lat": 43.091666
+},
+{
+"date": "2026-10-23T08:40:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "SUMMER ST & FERRY ST",
+"lon": -79.08623,
+"lat": 43.089399
+},
+{
+"date": "2026-10-26T02:41:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117152,
+"lat": 43.066234
+},
+{
+"date": "2026-10-26T23:46:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ZIMMERMAN AV & ERIE AV",
+"lon": -79.06314,
+"lat": 43.106888
+},
+{
+"date": "2026-10-27T00:30:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5900 Block VICTORIA AV",
+"lon": -79.078548,
+"lat": 43.089498
+},
+{
+"date": "2026-10-27T12:56:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5700 Block VICTORIA AV",
+"lon": -79.075336,
+"lat": 43.092592
+},
+{
+"date": "2026-10-27T16:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "RAINBOW BRIDGE & CLIFTON HILL",
+"lon": -79.083328,
+"lat": 43.089387
+},
+{
+"date": "2026-10-30T21:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.097154,
+"lat": 43.088206
+},
+{
+"date": "2026-10-30T21:00:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.096465,
+"lat": 43.089528
+},
+{
+"date": "2026-11-01T08:51:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "PIN OAK DR & KALAR RD",
+"lon": -79.128422,
+"lat": 43.066613
+},
+{
+"date": "2026-11-01T08:57:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "MAGDALEN ST & FERRY ST",
+"lon": -79.086658,
+"lat": 43.088937
+},
+{
+"date": "2026-11-01T10:45:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "HAMILTON ST & ALIAS:4TH AV",
+"lon": -79.077883,
+"lat": 43.104465
+},
+{
+"date": "2026-11-08T03:53:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "7400 Block OAKWOOD DR",
+"lon": -79.117179,
+"lat": 43.066364
+},
+{
+"date": "2026-11-09T21:43:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "WHITE DOVE PY",
+"lon": -79.131485,
+"lat": 43.096625
+},
+{
+"date": "2026-11-11T08:13:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "DUNN ST & LIVINGSTONE ST & ALIAS:FALLS VIE",
+"lon": -79.082335,
+"lat": 43.076987
+},
+{
+"date": "2026-11-12T07:30:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "ANN ST & MCLEOD RD",
+"lon": -79.126289,
+"lat": 43.069955
+},
+{
+"date": "2026-11-18T08:31:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "DRUMMOND RD & LEONARD AV",
+"lon": -79.097357,
+"lat": 43.089631
+},
+{
+"date": "2026-11-21T04:00:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "LEONARD AV & HIGHLAND AV",
+"lon": -79.102543,
+"lat": 43.091412
+},
+{
+"date": "2026-11-22T21:39:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "LEADER LN & FERGUSON ST",
+"lon": -79.069529,
+"lat": 43.114462
+},
+{
+"date": "2026-11-23T00:10:00.000Z",
+"type": "Assault",
+"group": "Assault",
+"block": "FORSYTHE ST & SPRING ST",
+"lon": -79.082595,
+"lat": 43.091272
+},
+{
+"date": "2026-11-23T07:01:00.000Z",
+"type": "Theft Of Vehicle",
+"group": "Theft of Vehicle",
+"block": "3900 Block VICTORIA AV",
+"lon": -79.073676,
+"lat": 43.116839
+},
+{
+"date": "2026-11-25T01:36:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "6400 Block LUNDYS LN",
+"lon": -79.100452,
+"lat": 43.088319
+},
+{
+"date": "2026-11-25T01:56:00.000Z",
+"type": "Breaking & Entering",
+"group": "Breaking & Entering",
+"block": "2600 Block MONTROSE RD",
+"lon": -79.13264,
+"lat": 43.133706
+},
+{
+"date": "2026-11-27T19:11:00.000Z",
+"type": "Theft",
+"group": "Theft",
+"block": "5800 Block FALLS AV",
+"lon": -79.069238,
+"lat": 43.091365
+},
+{
+"date": "2026-11-30T09:43:00.000Z",
+"type": "Assault Other",
+"group": "Assault",
+"block": "ELLEN AV & MCGRAIL AV",
+"lon": -79.07911,
+"lat": 43.091151
+}
+]
+}
