@@ -1,0 +1,54 @@
+{
+ "_meta": {
+  "what": "Who eats on each street: visitors or locals, read from Google reviews.",
+  "method": "Independent eateries operating on Google, by district (all on Queen St, Main St and the neighbourhood arterials; 40 on Lundy's Lane and on the tourist strips, by place id). Up to five reviews each, as Google returns them (its 'most relevant', not a random sample). Each read by Gemini from its wording.",
+  "label": "Google reviews: THIRD-PARTY DATA. Reading by Gemini: an inference from wording."
+ },
+ "districts": {
+  "Lundy's Lane": {
+   "places": 40,
+   "reviews": 200,
+   "visitor": 73,
+   "local": 24,
+   "unclear": 103,
+   "visitor_share_of_judged_reviews": 0.75,
+   "model_tourist_share_of_sales_same_places": 0.88
+  },
+  "Tourist strips (Clifton Hill, Fallsview, Victoria, Stanley, Ferry)": {
+   "places": 40,
+   "reviews": 200,
+   "visitor": 102,
+   "local": 7,
+   "unclear": 91,
+   "visitor_share_of_judged_reviews": 0.94,
+   "model_tourist_share_of_sales_same_places": 0.89
+  },
+  "Neighbourhood arterials (Portage, Drummond, Thorold Stone)": {
+   "places": 41,
+   "reviews": 205,
+   "visitor": 71,
+   "local": 29,
+   "unclear": 105,
+   "visitor_share_of_judged_reviews": 0.71,
+   "model_tourist_share_of_sales_same_places": 0.7
+  },
+  "Main St (Drummondville)": {
+   "places": 13,
+   "reviews": 65,
+   "visitor": 25,
+   "local": 6,
+   "unclear": 34,
+   "visitor_share_of_judged_reviews": 0.81,
+   "model_tourist_share_of_sales_same_places": 0.88
+  },
+  "Queen St (downtown)": {
+   "places": 14,
+   "reviews": 70,
+   "visitor": 26,
+   "local": 4,
+   "unclear": 40,
+   "visitor_share_of_judged_reviews": 0.87,
+   "model_tourist_share_of_sales_same_places": 0.7
+  }
+ }
+}
