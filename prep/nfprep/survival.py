@@ -255,21 +255,29 @@ def main() -> dict:
                     e.append(np.log(v / actual[code][y]))
         return float(np.mean(np.square(e)))
 
+    H = (0.0, 0.005, 0.01, 0.02, 0.04, 0.06, 0.09, 0.13)
+    sims = {m: simulate(rev, naics, m, rent_factor=rf) for m in (1, 2, 3, 4, 6, 9, 12)}
+
+    def search(pressure):
+        best, best_noland = None, None
+        for months, closed in sims.items():
+            for tau in (0.0, 0.3, 0.4, 0.5, 0.6, 0.7):
+                for s in (0.0, 0.2, 0.5):
+                    for hr in H:
+                        for hd in H:
+                            land = land_exits(pressure, hr, hd)
+                            err = error(industry_counts(rev, naics, closed, counts, tau, s, land=land))
+                            if best is None or err < best[0]:
+                                best = (err, months, tau, s, closed, hr, hd)
+                            if hr == hd == 0 and (best_noland is None or err < best_noland[0]):
+                                best_noland = (err, months, tau, s)
+        return best, best_noland
+
     pressure = land_pressure(city, keep)
-    H = (0.0, 0.005, 0.01, 0.02, 0.04)
-    best, best_noland = None, None
-    for months in (1, 2, 3, 4, 6, 9):
-        closed = simulate(rev, naics, months, rent_factor=rf)
-        for tau in (0.0, 0.3, 0.4, 0.5, 0.6, 0.7):
-            for s in (0.0, 0.2, 0.5):
-                for hr in H:
-                    for hd in H:
-                        land = land_exits(pressure, hr, hd)
-                        err = error(industry_counts(rev, naics, closed, counts, tau, s, land=land))
-                        if best is None or err < best[0]:
-                            best = (err, months, tau, s, closed, hr, hd)
-                        if hr == hd == 0 and (best_noland is None or err < best_noland[0]):
-                            best_noland = (err, months, tau, s)
+    best, best_noland = search(pressure)
+    # placebo: the same pressure spread evenly over every business. If it fits as well, the land map adds nothing
+    # beyond timing (2020-2022 are also the pandemic years).
+    placebo, _ = search(np.full(len(pressure), float(np.mean(pressure))))
     err, months, tau, s, closed, hr, hd = best
     land = land_exits(pressure, hr, hd)
     series = industry_counts(rev, naics, closed, counts, tau, s, land=land)
@@ -282,6 +290,8 @@ def main() -> dict:
                         "fixed": {"base_exit": BASE_EXIT, "base_entry": BASE_ENTRY, "debt_ratio": DEBT_RATIO, "margin_spread": MARGIN_SPREAD}},
               "rms_log_error_with_cash_model": round(err ** 0.5, 3), "rms_log_error_base_rate_only": round(error(plain) ** 0.5, 3),
               "rms_log_error_without_land_channel": round(best_noland[0] ** 0.5, 3),
+              "placebo_same_closures_spread_evenly": {"rms_log_error": round(placebo[0] ** 0.5, 3), "redevelopment_hazard": placebo[5], "debt_hazard": placebo[6],
+                                                      "note": "the land pressure spread evenly over all businesses: tests whether the land map matters or only the timing"},
               "land": land_summary(pressure, land, closed, keep, city),
               "industries": {INDUSTRIES[c]: {"simulated": series[c], "actual": actual[c], "base_rate_only": plain[c]} for c in series}}
     (ROOT / "docs" / "survival_check_2020_2026.json").write_text(json.dumps(result, indent=1))
