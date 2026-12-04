@@ -400,16 +400,43 @@ impl Engine {
                     e.1 = t;
                 }
             }
-            for (i, &b) in list.iter().enumerate() {
-                let k = chain.get(b as usize).copied().unwrap_or(-1);
-                if k < 0 {
-                    continue;
+            let window = self.city.params.chain_share_minutes;
+            if window > 0.0 {
+                // branches within `window` minutes of the nearest share the chain's total by their own weight
+                let mut near_sum: std::collections::HashMap<i32, f64> = std::collections::HashMap::new();
+                let mut near = vec![false; list.len()];
+                for (i, &b) in list.iter().enumerate() {
+                    let k = chain.get(b as usize).copied().unwrap_or(-1);
+                    if k < 0 || out[i] <= 0.0 {
+                        continue;
+                    }
+                    let (_, tmin, _) = best[&k];
+                    if self.trip_minutes(node, b as usize) <= tmin + window {
+                        near[i] = true;
+                        *near_sum.entry(k).or_insert(0.0) += out[i];
+                    }
                 }
-                let (j, _, total) = best[&k];
-                if i == j {
-                    out[i] = total;
-                } else {
-                    out[i] = 0.0;
+                for (i, &b) in list.iter().enumerate() {
+                    let k = chain.get(b as usize).copied().unwrap_or(-1);
+                    if k < 0 {
+                        continue;
+                    }
+                    // only branches within reach count: a branch across town does not add to the draw of one
+                    // near the falls (the brand's familiarity is in each branch's own fitted pull)
+                    out[i] = if near[i] { out[i] } else { 0.0 };
+                }
+            } else {
+                for (i, &b) in list.iter().enumerate() {
+                    let k = chain.get(b as usize).copied().unwrap_or(-1);
+                    if k < 0 {
+                        continue;
+                    }
+                    let (j, _, total) = best[&k];
+                    if i == j {
+                        out[i] = total;
+                    } else {
+                        out[i] = 0.0;
+                    }
                 }
             }
         }

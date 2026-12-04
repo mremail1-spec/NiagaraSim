@@ -456,6 +456,12 @@ pub struct Params {
     /// 220 m from Westlane in a straight line but 950 m by road).
     #[serde(default = "walk_detour")]
     pub walk_detour: f64,
+    /// When above 0: from a place, only a chain's branches within this many minutes of its nearest branch are
+    /// weighed, each at its own pull and distance; farther branches get nothing and add nothing. (0 = the old
+    /// rule: all branches' weights summed onto the nearest one, which let twenty Tim Hortons across town pile
+    /// their pull onto the one nearest the hotels.)
+    #[serde(default)]
+    pub chain_share_minutes: f64,
 }
 
 fn walk_detour() -> f64 {

@@ -460,6 +460,10 @@ def export_city(pack: Pack, city: dict, budgets: np.ndarray, year: int, path: Pa
             "spend_sigma": 0.5,                 # SEED: spread of one visit's spend around its typical value
             "attractiveness_exponent": 0.5,     # SEED: pull grows with the square root of a business's size
             "min_minutes": 1.0,
+            # SEED: a chain's branches within 5 minutes of its nearest one share a place's trade; farther
+            # branches add nothing (engine: chain_share_minutes). Before 2026-12-04 all branches' pull was
+            # summed onto the nearest, which gave the Tim Hortons nearest the hotels $9.5M (brand best $4.0M).
+            "chain_share_minutes": 5.0,
         },
     }
     doc["business_groups"] = group_names
