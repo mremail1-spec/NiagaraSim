@@ -2,10 +2,11 @@
  "_meta": {
   "what": "Does rent, more than customers, decide which Niagara Falls businesses close?",
   "rent_psf_year_median": {
-   "tourist_zoning": 37.295,
-   "elsewhere": 25.0
+   "tourist_zoning": 37.09,
+   "elsewhere": 25.4
   },
-  "rent_rows_used": 23,
+  "rent_rows_used": 21,
+  "rent_quality": "Weak. The tourist-zoning median rests on 5 rows: 3 rents stated by sellers of businesses for sale (MLS via caprate.ca, net or gross mostly unstated, some including upper floors) and 2 asking rents on Lundy's Lane and Portage Road, not on Clifton Hill or Fallsview. No signed lease on the main tourist strips is in the data. Treat the number as indicative only.",
   "floor_area_from_employment_inventory": 0.195,
   "median_sqft_by_kind": {
    "apparel": 14729,
@@ -103,70 +104,56 @@
    "address": "5043 Centre St",
    "use": "restaurant / entertainment, 3 levels, rooftop patio",
    "rent_psf_year": 36.0,
-   "kind": "in place or offered",
+   "kind": "offered",
    "tourist_zoning": true
   },
   {
    "address": "5448 Victoria Av",
    "use": "restaurant, 1,600 sq ft main + 800 sq ft upper",
    "rent_psf_year": 37.5,
-   "kind": "in place or offered",
-   "tourist_zoning": true
-  },
-  {
-   "address": "5470 Victoria Av",
-   "use": "restaurant with upper residence, whole building",
-   "rent_psf_year": 39.9,
-   "kind": "in place or offered",
+   "kind": "offered",
    "tourist_zoning": true
   },
   {
    "address": "5689 Main St",
    "use": "restaurant, ground floor",
    "rent_psf_year": 25.8,
-   "kind": "in place or offered",
-   "tourist_zoning": false
-  },
-  {
-   "address": "5689 Main St",
-   "use": "massage therapy, upper floor",
-   "rent_psf_year": 20.0,
-   "kind": "in place or offered",
+   "kind": "in_place",
    "tourist_zoning": false
   },
   {
    "address": "5703 Ferry St",
    "use": "Caribbean restaurant, 30 seats",
    "rent_psf_year": 38.8,
-   "kind": "in place or offered",
+   "kind": "seller_leaseback",
    "tourist_zoning": false
   },
   {
    "address": "5553 Ferry St",
    "use": "pizzeria franchise, licensed, 30-seat patio",
    "rent_psf_year": 45.0,
-   "kind": "in place or offered",
+   "kind": "in_place",
    "tourist_zoning": true
   },
   {
    "address": "6240 Thorold Stone Rd",
    "use": "chicken wings franchise in a plaza",
    "rent_psf_year": 27.4,
-   "kind": "in place or offered",
+   "kind": "in_place",
    "tourist_zoning": false
   },
   {
    "address": "6453 Morrison St",
    "use": "medical/office building (pharmacy, walk-in clinic, x-ray, Dynacare)",
    "rent_psf_year": 15.0,
-   "kind": "in place or offered",
+   "kind": "asking",
    "tourist_zoning": false
   },
   {
    "address": "6080 McLeod Rd",
    "use": "retail/office plaza unit (tenants include Service Canada, Pharmasave, medical clinic)",
    "rent_psf_year": 25.0,
-   "kind": "in place or offered",
+   "kind": "asking",
    "tourist_zoning": false
   },
   {

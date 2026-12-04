@@ -67,7 +67,9 @@ def main():
     pts = {r["address"]: (float(r["lon"]), float(r["lat"])) for r in csv.DictReader(open(DATA / "address_points.csv"))}
     rent_rows = []
     for r in json.loads((DATA / "real_estate" / "niagara_falls_inplace_rents_2026-11.json").read_text())["rents"]:
-        rent_rows.append((r["address"], r.get("rent_psf_year"), "in place or offered", r["use"]))
+        if r["kind"] == "contracted" or r.get("upper_floor"):      # a future lease step, or an upper floor: not today's street rent
+            continue
+        rent_rows.append((r["address"], r.get("rent_psf_year"), r["kind"], r["use"]))
     for r in json.loads((DATA / "real_estate" / "niagara_falls_commercial_lease_2026-11.json").read_text())["listings"]:
         if "industrial" not in r.get("use", ""):
             rent_rows.append((r["address"], r.get("rent_psf_year") or r.get("rent_psf_year_from_month"), "asking", r.get("use")))
@@ -152,6 +154,7 @@ def main():
     out = {"_meta": {"what": __doc__.strip().split("\n\n")[0],
                      "rent_psf_year_median": {"tourist_zoning": psf[True], "elsewhere": psf[False]},
                      "rent_rows_used": len(used),
+                     "rent_quality": "Weak. The tourist-zoning median rests on 5 rows: 3 rents stated by sellers of businesses for sale (MLS via caprate.ca, net or gross mostly unstated, some including upper floors) and 2 asking rents on Lundy's Lane and Portage Road, not on Clifton Hill or Fallsview. No signed lease on the main tourist strips is in the data. Treat the number as indicative only.",
                      "floor_area_from_employment_inventory": round(sum(r["area_from_inventory"] for r in rows) / len(rows), 3),
                      "median_sqft_by_kind": {k: statistics.median([r["sqft"] for r in rows if r["kind"] == k]) for k in sorted({r["kind"] for r in rows})},
                      "median_rent_share_by_kind": {k: statistics.median([r["rent_share"] for r in rows if r["kind"] == k]) for k in sorted({r["kind"] for r in rows})},
