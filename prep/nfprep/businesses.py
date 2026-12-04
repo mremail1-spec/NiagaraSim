@@ -118,9 +118,32 @@ def _dist_m(lat1: float, lon1: float, lat2: np.ndarray, lon2: np.ndarray) -> np.
     return np.hypot((lat2 - lat1) * k, (lon2 - lon1) * k * math.cos(math.radians(lat1)))
 
 
+# Shops, restaurants and services trade from one floor: their share of a building counts its ground floor only.
+GROUND_FLOOR_KINDS = {"restaurant", "fast_food", "cafe", "bar_pub", "nightlife", "grocery_food", "apparel",
+                      "general_merchandise", "home_electronics", "retail_other", "souvenir_gift", "tobacco_cannabis",
+                      "pet", "craft", "pharmacy", "liquor", "tobacconist", "personal_services", "auto_service"}
+
+
+def floor_area_caps() -> dict:
+    """90th percentile of indoor floor area (sq ft) by 3-digit NAICS in Niagara Region's Employment Inventory 2025
+    for Niagara Falls (government data; entries under 100 sq ft are codes, not areas, and are left out)."""
+    import csv
+    from collections import defaultdict
+    from .loader import DATA_DIR
+    g = defaultdict(list)
+    for x in csv.DictReader(open(DATA_DIR / "sources/region/employment_inventory_niagara_falls_2016_2025.csv", encoding="utf-8-sig")):
+        if x["Year"] == "2025" and x["indoorgfa"] not in ("", "0") and float(x["indoorgfa"]) >= 100:
+            g[x["primarynaics"][:3]].append(float(x["indoorgfa"]))
+    return {k: sorted(v)[int(0.9 * (len(v) - 1))] for k, v in g.items() if len(v) >= 8}
+
+
 def assign_floor_area(rows: list[dict]) -> None:
+    """A business's share of its building's floor area. Shops, restaurants and services: the ground floor only, and
+    an independent business at most the Employment Inventory's 90th percentile for its industry (a shop in a hotel
+    tower is not a share of the tower). Chains keep their full ground-floor share (big boxes are big)."""
     import gzip
     from .loader import DATA_DIR
+    caps = floor_area_caps()
     data = json.loads(gzip.open(DATA_DIR / "city_open_data" / "building_footprints_2018.json.gz").read())["buildings"]
     blat = np.array([b["lat"] for b in data])
     blon = np.array([b["lon"] for b in data])
@@ -150,7 +173,13 @@ def assign_floor_area(rows: list[dict]) -> None:
         if h >= 0:
             b = data[h]
             storeys = max(1, round(b["h"] / 3.5)) if b["h"] else 1
-            r["floor_area_m2"] = round(b["a"] * storeys / tenants[h], 1)
+            if r["sim_category"] in GROUND_FLOOR_KINDS:
+                storeys = 1
+            area = b["a"] * storeys / tenants[h]
+            cap = caps.get(str(r.get("naics") or "")[:3])
+            if cap and r["sim_category"] in GROUND_FLOOR_KINDS and not r.get("brand"):
+                area = min(area, cap / 10.764)
+            r["floor_area_m2"] = round(area, 1)
 
 
 EXTRA_OSM_CATEGORY = {
