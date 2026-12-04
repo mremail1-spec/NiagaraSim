@@ -125,7 +125,7 @@ GROUND_FLOOR_KINDS = {"restaurant", "fast_food", "cafe", "bar_pub", "nightlife",
 
 
 def floor_area_caps() -> dict:
-    """90th percentile of indoor floor area (sq ft) by 3-digit NAICS in Niagara Region's Employment Inventory 2025
+    """(median, 90th percentile) of indoor floor area (sq ft) by 3-digit NAICS in Niagara Region's Employment Inventory 2025
     for Niagara Falls (government data; entries under 100 sq ft are codes, not areas, and are left out)."""
     import csv
     from collections import defaultdict
@@ -134,13 +134,13 @@ def floor_area_caps() -> dict:
     for x in csv.DictReader(open(DATA_DIR / "sources/region/employment_inventory_niagara_falls_2016_2025.csv", encoding="utf-8-sig")):
         if x["Year"] == "2025" and x["indoorgfa"] not in ("", "0") and float(x["indoorgfa"]) >= 100:
             g[x["primarynaics"][:3]].append(float(x["indoorgfa"]))
-    return {k: sorted(v)[int(0.9 * (len(v) - 1))] for k, v in g.items() if len(v) >= 8}
+    return {k: (sorted(v)[int(0.5 * (len(v) - 1))], sorted(v)[int(0.9 * (len(v) - 1))]) for k, v in g.items() if len(v) >= 8}
 
 
 def assign_floor_area(rows: list[dict]) -> None:
     """A business's share of its building's floor area. Shops, restaurants and services: the ground floor only, and
-    an independent business at most the Employment Inventory's 90th percentile for its industry (a shop in a hotel
-    tower is not a share of the tower). Chains keep their full ground-floor share (big boxes are big)."""
+    an independent business whose share exceeds the Employment Inventory's 90th percentile for its industry gets
+    the industry's median instead (a shop in a hotel tower is not a share of the tower). Chains keep their full ground-floor share (big boxes are big)."""
     import gzip
     from .loader import DATA_DIR
     caps = floor_area_caps()
@@ -177,8 +177,10 @@ def assign_floor_area(rows: list[dict]) -> None:
                 storeys = 1
             area = b["a"] * storeys / tenants[h]
             cap = caps.get(str(r.get("naics") or "")[:3])
-            if cap and r["sim_category"] in GROUND_FLOOR_KINDS and not r.get("brand"):
-                area = min(area, cap / 10.764)
+            if cap and r["sim_category"] in GROUND_FLOOR_KINDS and not r.get("brand") and area > cap[1] / 10.764:
+                # a share bigger than 9 in 10 such businesses here: a big building whose other tenants are not
+                # on the map, so the share says nothing; take the industry's typical (median) size instead
+                area = cap[0] / 10.764
             r["floor_area_m2"] = round(area, 1)
 
 
