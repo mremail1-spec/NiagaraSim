@@ -2,7 +2,8 @@
  "_meta": {
   "what": "Small commercial units (about 1,500 sq ft or less) for lease in and near the Niagara Falls tourist district: asking rents as advertised, not signed leases.",
   "collected": "2026-12-04 from public listing pages (Kijiji, Square Yards) and search-engine result snippets. Zolo and realtor.ca refused the page reader (403) and were not retried; rows from snippets alone are marked so.",
-  "finding": "Almost no units of about 300 sq ft are advertised in the tourist core. The small units on offer are offices on west Lundy's Lane and downtown, and one kiosk downtown. Per sq ft, small units ask far more ($100-170 a year for 70-300 sq ft) than larger ones, so a rent per sq ft from big units does not carry over to small ones."
+  "finding": "Almost no units of about 300 sq ft are advertised in the tourist core. The small units on offer are offices on west Lundy's Lane and downtown, and one kiosk downtown. Per sq ft, small units ask far more ($100-170 a year for 70-300 sq ft) than larger ones, so a rent per sq ft from big units does not carry over to small ones.",
+  "floor": "The owner asked for ground-floor units only. 'floor' says what the ad states; 'by inference' marks a reading of the ad, not a statement in it."
  },
  "units": [
   {
@@ -15,7 +16,8 @@
    "use": "standalone retail building",
    "verified": "search-engine snippet only; realtor.ca page refused (403)",
    "note": "Former Cippy's Place, which Google lists as permanently closed",
-   "page": "https://www.realtor.ca/real-estate/29986926/5784-stanley-avenue-niagara-falls-clifton-hill-214-clifton-hill"
+   "page": "https://www.realtor.ca/real-estate/29986926/5784-stanley-avenue-niagara-falls-clifton-hill-214-clifton-hill",
+   "floor": "ground (standalone 1,000 sq ft building; storeys not confirmed)"
   },
   {
    "address": "5860 Ferry St",
@@ -26,7 +28,8 @@
    "basis": "not stated",
    "use": "open-concept flexible space",
    "verified": "search-engine snippet only; the ad was not found on Kijiji's current list (may be gone)",
-   "page": "https://www.kijiji.ca/b-commercial-office-space/ontario/niagara-falls/k0c40l9004"
+   "page": "https://www.kijiji.ca/b-commercial-office-space/ontario/niagara-falls/k0c40l9004",
+   "floor": "not stated"
   },
   {
    "address": "6580 Lundy's Ln",
@@ -37,7 +40,9 @@
    "basis": "TMI included, tenant pays utilities",
    "use": "retail",
    "verified": "read on Kijiji list page 2026-12-04",
-   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/6580-lundys-lane-niagara-falls-ontario/1737874604"
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/6580-lundys-lane-niagara-falls-ontario/1737874604",
+   "floor": "not stated in ad",
+   "ad_says": "Ad: 'perfect for retail, restaurant'; listed by 1st Sunshine Realty; $39 unit not stated"
   },
   {
    "address": "4342 Queen St (kiosk)",
@@ -48,7 +53,8 @@
    "basis": "net of utilities",
    "use": "kiosk",
    "verified": "search-engine snippet only (bizsold.com); not found on the page when read; dated 2025",
-   "page": "https://bizsold.com/listing/ins-market-for-sale-in-niagara-falls-university"
+   "page": "https://bizsold.com/listing/ins-market-for-sale-in-niagara-falls-university",
+   "floor": "not stated (kiosk)"
   },
   {
    "address": "3A-8685 Lundy's Ln (Pio Plaza)",
@@ -59,7 +65,9 @@
    "basis": "not stated",
    "use": "office",
    "verified": "read on Kijiji list page 2026-12-04; size may be a typo",
-   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/3a-8685-lundys-lane-niagara-falls-ascot-ontario/1743527215"
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/3a-8685-lundys-lane-niagara-falls-ascot-ontario/1743527215",
+   "floor": "ground by inference: 'large bay window, front door access' on Lundy's Lane; floor not stated",
+   "ad_says": "Ad: hydro, gas and water included; office or professional service; 20,000 cars a day"
   },
   {
    "address": "8685 Lundy's Ln (72 sq ft office)",
@@ -70,7 +78,8 @@
    "basis": "not stated",
    "use": "office",
    "verified": "search-engine snippet only",
-   "page": "https://www.kijiji.ca/b-commercial-office-space/ontario/niagara-falls/k0c40l9004"
+   "page": "https://www.kijiji.ca/b-commercial-office-space/ontario/niagara-falls/k0c40l9004",
+   "floor": "not stated"
   },
   {
    "address": "2-5126 Victoria Av",
@@ -81,7 +90,9 @@
    "basis": "not stated",
    "use": "small take-away (5 tables), office or retail",
    "verified": "read on Kijiji list page 2026-12-04; size not stated",
-   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/2-5126-victoria-avenue-niagara-falls-downtown-ontario/1740150447"
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/2-5126-victoria-avenue-niagara-falls-downtown-ontario/1740150447",
+   "floor": "ground by inference: take-away fit-out (grease trap, hood, gas); floor not stated",
+   "ad_says": "Ad: city approved for 5 tables; electrical still to be done"
   },
   {
    "address": "5983 Clark Av",
@@ -92,7 +103,8 @@
    "basis": "not stated",
    "use": "pizzeria, cafe, retail or bar",
    "verified": "read on Kijiji list page 2026-12-04; no size or rent",
-   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/prime-tourist-space-for-rent-lease/1745594143"
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/prime-tourist-space-for-rent-lease/1745594143",
+   "floor": "not stated; 'up to 5000 sq ft' (not a small unit)"
   },
   {
    "address": "Ramada by Wyndham Fallsview, 6045 Stanley Av (kiosk)",
@@ -103,7 +115,26 @@
    "basis": "not stated",
    "use": "retail kiosk in hotel",
    "verified": "search summary mention only; ad not found",
-   "page": null
+   "page": null,
+   "floor": "not stated"
+  },
+  {
+   "address": "4515 Queen St",
+   "area": "210 Downtown",
+   "sqft": 1200,
+   "floor": "main floor (stated)",
+   "rent_as_stated": "$2,890 (monthly by context)",
+   "rent_psf_year": 28.9,
+   "basis": "not stated",
+   "use": "retail, restaurant, office, showroom",
+   "verified": "ad read 2026-12-04",
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/4515-queen-street-niagara-falls-downtown-ontario/1744980484"
   }
+ ],
+ "excluded_not_ground_floor": [
+  "5719 Victoria Av (upper level, 1,700 sq ft, $6,000-7,000/month)",
+  "5500 Victoria Av (upper second floor, 11,000 sq ft)",
+  "5729 Victoria Av (2nd and 3rd floors, 4,416 sq ft)",
+  "LOWER 6801 Lundy's Ln (lower level, $1,000)"
  ]
 }
