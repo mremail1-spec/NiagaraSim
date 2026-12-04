@@ -1,0 +1,109 @@
+{
+ "_meta": {
+  "what": "Small commercial units (about 1,500 sq ft or less) for lease in and near the Niagara Falls tourist district: asking rents as advertised, not signed leases.",
+  "collected": "2026-12-04 from public listing pages (Kijiji, Square Yards) and search-engine result snippets. Zolo and realtor.ca refused the page reader (403) and were not retried; rows from snippets alone are marked so.",
+  "finding": "Almost no units of about 300 sq ft are advertised in the tourist core. The small units on offer are offices on west Lundy's Lane and downtown, and one kiosk downtown. Per sq ft, small units ask far more ($100-170 a year for 70-300 sq ft) than larger ones, so a rent per sq ft from big units does not carry over to small ones."
+ },
+ "units": [
+  {
+   "address": "5784 Stanley Av",
+   "area": "214 Clifton Hill",
+   "sqft": 1000,
+   "rent_as_stated": "$65/sq ft (realtor.ca MLS X13520458); Kijiji shows $80",
+   "rent_psf_year": 65.0,
+   "basis": "not stated",
+   "use": "standalone retail building",
+   "verified": "search-engine snippet only; realtor.ca page refused (403)",
+   "note": "Former Cippy's Place, which Google lists as permanently closed",
+   "page": "https://www.realtor.ca/real-estate/29986926/5784-stanley-avenue-niagara-falls-clifton-hill-214-clifton-hill"
+  },
+  {
+   "address": "5860 Ferry St",
+   "area": "Dorchester, near the tourist district",
+   "sqft": 750,
+   "rent_as_stated": "about $2,063/month",
+   "rent_psf_year": 33.0,
+   "basis": "not stated",
+   "use": "open-concept flexible space",
+   "verified": "search-engine snippet only; the ad was not found on Kijiji's current list (may be gone)",
+   "page": "https://www.kijiji.ca/b-commercial-office-space/ontario/niagara-falls/k0c40l9004"
+  },
+  {
+   "address": "6580 Lundy's Ln",
+   "area": "Drummond-Victoria (Lundy's Lane)",
+   "sqft": 1200,
+   "rent_as_stated": "$39.00 (unit not shown; per sq ft a year by context)",
+   "rent_psf_year": 39.0,
+   "basis": "TMI included, tenant pays utilities",
+   "use": "retail",
+   "verified": "read on Kijiji list page 2026-12-04",
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/6580-lundys-lane-niagara-falls-ontario/1737874604"
+  },
+  {
+   "address": "4342 Queen St (kiosk)",
+   "area": "210 Downtown, near the new university",
+   "sqft": 280,
+   "rent_as_stated": "$2,700/month + HST + utilities, 5 + 5 years, available 2025-01-01",
+   "rent_psf_year": 115.7,
+   "basis": "net of utilities",
+   "use": "kiosk",
+   "verified": "search-engine snippet only (bizsold.com); not found on the page when read; dated 2025",
+   "page": "https://bizsold.com/listing/ins-market-for-sale-in-niagara-falls-university"
+  },
+  {
+   "address": "3A-8685 Lundy's Ln (Pio Plaza)",
+   "area": "213 Ascot (west Lundy's Lane, not tourist core)",
+   "sqft": 126,
+   "rent_as_stated": "$1,200 (monthly by context)",
+   "rent_psf_year": 114.3,
+   "basis": "not stated",
+   "use": "office",
+   "verified": "read on Kijiji list page 2026-12-04; size may be a typo",
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/3a-8685-lundys-lane-niagara-falls-ascot-ontario/1743527215"
+  },
+  {
+   "address": "8685 Lundy's Ln (72 sq ft office)",
+   "area": "213 Ascot",
+   "sqft": 72,
+   "rent_as_stated": "$1,000",
+   "rent_psf_year": 166.7,
+   "basis": "not stated",
+   "use": "office",
+   "verified": "search-engine snippet only",
+   "page": "https://www.kijiji.ca/b-commercial-office-space/ontario/niagara-falls/k0c40l9004"
+  },
+  {
+   "address": "2-5126 Victoria Av",
+   "area": "210 Downtown",
+   "sqft": null,
+   "rent_as_stated": "$1,800 (monthly by context)",
+   "rent_psf_year": null,
+   "basis": "not stated",
+   "use": "small take-away (5 tables), office or retail",
+   "verified": "read on Kijiji list page 2026-12-04; size not stated",
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/2-5126-victoria-avenue-niagara-falls-downtown-ontario/1740150447"
+  },
+  {
+   "address": "5983 Clark Av",
+   "area": "Drummond-Victoria (tourist district)",
+   "sqft": null,
+   "rent_as_stated": "Please contact; available 2026-12-01",
+   "rent_psf_year": null,
+   "basis": "not stated",
+   "use": "pizzeria, cafe, retail or bar",
+   "verified": "read on Kijiji list page 2026-12-04; no size or rent",
+   "page": "https://www.kijiji.ca/v-commercial-office-space/st-catharines/prime-tourist-space-for-rent-lease/1745594143"
+  },
+  {
+   "address": "Ramada by Wyndham Fallsview, 6045 Stanley Av (kiosk)",
+   "area": "Fallsview",
+   "sqft": null,
+   "rent_as_stated": "not shown",
+   "rent_psf_year": null,
+   "basis": "not stated",
+   "use": "retail kiosk in hotel",
+   "verified": "search summary mention only; ad not found",
+   "page": null
+  }
+ ]
+}
