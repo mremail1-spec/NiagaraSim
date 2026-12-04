@@ -365,6 +365,12 @@ def build_businesses(pack: Pack, seed: int = 1) -> list[dict]:
         name = nice_case(re.sub(r"^.*\bO/A\s+", "", l["name"]))
         if not in_city(lat_c, lon_c) or _listed_by_name(rows, name, lat_c, lon_c):
             continue
+        # a big parcel (a Walmart lot) puts its centre far from the counter: same name inside the parcel is the same place
+        from .backtest import same_business
+        ring = l["ring"]
+        if any(r["name"] and same_business(name, r["name"])
+               and points_in_ring(np.array([r["lon"]]), np.array([r["lat"]]), ring)[0] for r in rows):
+            continue
         cat, tag = food_kind(t, name)
         add("licence:" + t, name, cat, lat_c, lon_c, tag=tag)
         rows[-1]["address_hint"] = nice_case(l["address"])

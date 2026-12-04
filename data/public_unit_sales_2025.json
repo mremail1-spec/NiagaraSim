@@ -7,7 +7,8 @@
    "boston_pizza": "Boston Pizza Royalties Income Fund: 2024 franchise sales $931.7M (https://newswire.ca/news-releases/boston-pizza-royalties-income-fund-announces-2024-fourth-quarter-and-annual-results-and-franchise-sales-of-931-7-million-for-the-year-858027642.html); about 372 restaurants (analyst note, https://www.suredividend.com/wp-content/uploads/2026/06/BPZZF-2026-06-03.pdf). Count not from the Fund itself.",
    "tim_hortons": "Tim Hortons franchise disclosure document, Item 19, as reviewed by Franchise Chatter (2023): median monthly gross sales $93,090, highest shop $330,167 a month (https://www.franchisechatter.com/2023/06/27/fdd-talk-tim-hortons-franchise-costs-fees-average-revenues-and-or-profits-2023-review/). Scope (US or Canada) not confirmed; second-hand.",
    "a_and_w": "A&W Food Services of Canada, 2025 quarterly results: system sales Q1 $396.9M, Q2 $452.3M, Q3 $479.6M (https://awincomefund.mediaroom.com/2025-10-17-A-W-FOOD-SERVICES-OF-CANADA-INC-ANNOUNCES-THIRD-QUARTER-RESULTS-FOR-FISCAL-2025); Q4 assumed like Q1-Q3 average (~$443M) for ~$1.77B; about 1,060 restaurants (1,037 in early 2024 per a third-party profile, plus openings). Estimate.",
-   "lcbo": "LCBO fiscal 2022-23 retail store sales $5.87B (CBC, https://amp.cbc.ca/lite/story/1.7260107) over about 680 stores (LCBO filing). Older year; estimate."
+   "lcbo": "LCBO fiscal 2022-23 retail store sales $5.87B (CBC, https://amp.cbc.ca/lite/story/1.7260107) over about 680 stores (LCBO filing). Older year; estimate.",
+   "mcdonalds": "Technomic, Canadian Industry Insights (December 2023, winsightmedia.com PDF CA-Industry-Insights-Technomic-121823): 'McDonald's, Canada's second largest chain, did over $6 billion in sales last year' (2022 Canadian system sales); McDonald's Corporation, Restaurants by Market: 1,466 Canadian restaurants at end of 2023, 1,489 at end of 2024 (about 1,450 in 2022). $6.0B / 1,450 = $4.14M per restaurant, a lower bound ('over $6 billion') in 2022 dollars."
   },
   "not_found": "McDonald's, Subway, A&W and Dollarama do not publish Canadian sales per location in what was found; Dollarama's $7.26B total includes Latin America and Australia. Canadian Tire sold its gas bars in 2025; Kalibrate's fuel census is paid."
  },
@@ -69,6 +70,14 @@
    "high": null,
    "quality": "company filing",
    "source": "Canadian Tire Corporation 2025 Annual Report: CTR sales per square foot $511 (rolling 12 months, excludes garden centres) x 24.4M sq ft / 502 Canadian Tire stores. Store only; gas bars excluded."
+  },
+  "McDonald's": {
+   "pattern": "^mcdonald",
+   "average": 4140000,
+   "high": null,
+   "quality": "trade research firm (Technomic) system sales over published restaurant count; lower bound",
+   "source": "Technomic, Canadian Industry Insights (December 2023, winsightmedia.com PDF CA-Industry-Insights-Technomic-121823): 'McDonald's, Canada's second largest chain, did over $6 billion in sales last year' (2022 Canadian system sales); McDonald's Corporation, Restaurants by Market: 1,466 Canadian restaurants at end of 2023, 1,489 at end of 2024 (about 1,450 in 2022). $6.0B / 1,450 = $4.14M per restaurant, a lower bound ('over $6 billion') in 2022 dollars.",
+   "category": "fast_food"
   }
  }
 }

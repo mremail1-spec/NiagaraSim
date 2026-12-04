@@ -6,7 +6,8 @@ w says how much more often a tourist dollar leaves a review than a resident doll
 tell how much of its trade is local or visitor. What is left over is popularity the model does not
 explain (a well-liked shop, a favourite lunch stop): each rated shop's pull is moved part of the way
 toward its reviews, a few rounds, competitors losing what it gains (spending by kind stays fixed).
-Chains' branches move against each other only, so each chain still matches its published sales.
+Branches of a chain with published sales per store move against each other only, so the chain still matches
+those sales; a chain without published sales moves as a whole with its reviews, like any shop.
 
 Writes the fitted pulls into the city (build/city_2025/city.json) and docs/popularity_check.json.
 Usage: python3 -m nfprep.popularity        (after the default scenario)
@@ -90,6 +91,10 @@ def main() -> dict:
     kinds = {k: v for k, v in kinds.items() if len(v) >= MIN_RATED}
     n = {i: rated[i][0] for i in rated}
     start = list(b["format_weight"])
+    import re
+    bench = json.loads((DATA_DIR / "public_unit_sales_2025.json").read_text())["brands"]
+    published = {b["chain"][i] for i, nm in enumerate(b["name"]) if b["chain"][i] >= 0
+                 and any(re.search(v["pattern"], nm.lower()) for v in bench.values())}
     report, hist = {}, []
     for rnd in range(ROUNDS + 1):
         res, tour = year(city, beta)
@@ -109,10 +114,11 @@ def main() -> dict:
         print("round", rnd, {k: (v["rank_match"], v["tourist_review_weight"]) for k, v in row.items()}, flush=True)
         if rnd == ROUNDS:
             break
-        # a chain's branches move against each other only (the chain still matches its published sales)
+        # a chain with published sales per store: its branches move against each other only (fit_brands holds
+        # the chain to its published sales). A chain without published sales moves as a whole with its reviews.
         groups = defaultdict(list)
         for i in rated:
-            if b["chain"][i] >= 0:
+            if b["chain"][i] >= 0 and b["chain"][i] in published:
                 groups[b["chain"][i]].append(i)
         for ids in groups.values():
             g = math.exp(np.mean([math.log(b["format_weight"][i] / start[i]) for i in ids]))
