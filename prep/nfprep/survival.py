@@ -9,6 +9,17 @@ year's real conditions) and its industry's cost structure (Statistics Canada ben
   - debt costs follow the Bank of Canada prime rate;
   - 2020-2021: wage and rent subsidies when revenue fell more than 30%; a $60,000 CEBA loan in 2020,
     $40,000 repaid by January 2024.
+Land-driven closures (a third channel, independent of customers): businesses on land priced for towers close
+when the land market moves, whatever their sales. Each business gets a land pressure: 1 on Tourist Commercial,
+Development Holding or Downtown Tourist Commercial zoning inside the tourist core, on a lot with a current
+development application within 50 m, or on a site in the court files (data/insolvency_cases.json); 0.5 on such
+zoning outside the core; 0 elsewhere. Two yearly hazards act on it:
+  - redevelopment: the site is sold or assembled and the business leaves, in proportion to the rise in Niagara
+    apartment (condo) prices that year (CREA, Niagara Association of REALTORS; +62% 2019-2022);
+  - debt: owners carrying land on short-term loans default, in proportion to the prime rate's rise over 2019
+    plus the fall in condo prices (the 2023-2026 bust; Rodeway Inn site: $15M at 16%, receivership 2026).
+Their two scales are fitted, with the rest, to Statistics Canada's counts of businesses with employees.
+
 Owners draw the normal profit; the cash balance takes everything else. A business closes when its
 cash runs out, and some close every year for other reasons (retirement, a lease, the site sold or redeveloped,
 debt taken on against the land). Only the cash channel depends on customers: a closure in the data is not taken
@@ -119,8 +130,60 @@ def simulate(revenue: dict, naics: list[str], buffer_months: float, seed: int = 
     return closed
 
 
+def land_pressure(city: dict, keep: list[int]) -> np.ndarray:
+    """0, 0.5 or 1 for each kept business: how much its land is priced for development rather than for trade."""
+    from shapely.geometry import Point, shape
+    from shapely.strtree import STRtree
+    W = ROOT / "data" / "city_open_data" / "world"
+    zones = [shape(f["geometry"]) for f in json.loads((W / "zoning_79200.geojson").read_text())["features"]
+             if f.get("geometry") and str(f["properties"].get("ZONE_ABR") or "").split("-")[0] in ("TC", "DH", "DTC")]
+    dev = [shape(f["geometry"]) for f in json.loads((W / "development_applications.geojson").read_text())["features"] if f.get("geometry")]
+    zt, dt = STRtree(zones), STRtree(dev)
+    court = []                                    # sites in the court files, by address on the City's address points
+    addr = {r["address"].upper(): (float(r["lon"]), float(r["lat"])) for r in csv.DictReader(open(DATA_DIR / "address_points.csv"))}
+    for c in json.loads((DATA_DIR / "insolvency_cases.json").read_text())["cases"]:
+        for part in str(c.get("site", "")).replace(";", ",").split(","):
+            a = part.strip().upper().replace("STANLEY AV", "STANLEY AV").replace("FERRY ST", "FERRY ST")
+            m = [v for k, v in addr.items() if k.startswith(a)] if a[:1].isdigit() else []
+            court += [Point(v) for v in m[:1]]
+    b = city["businesses"]
+    out = np.zeros(len(keep))
+    for j, i in enumerate(keep):
+        p = Point(b["lon"][i], b["lat"][i])
+        in_zone = any(zones[k].contains(p) for k in zt.query(p))
+        near_dev = any(dev[k].distance(p) < 0.0005 for k in dt.query(p.buffer(0.0005)))
+        near_court = any(q.distance(p) < 0.0008 for q in court)
+        core = bool(b["core"][i]) if "core" in b else False
+        out[j] = 1.0 if (near_dev or near_court or (in_zone and core)) else 0.5 if in_zone else 0.0
+    return out
+
+
+def land_index() -> tuple[dict, dict]:
+    """Yearly drivers of land-driven exits, each scaled to average 1 over 2020-2025:
+    boom (condo prices rising: sites sold and assembled) and stress (rates up, condo prices down: debt defaults)."""
+    crea = json.loads((DATA_DIR / "real_estate" / "niagara_region_quarterly_2000_2026_crea.json").read_text())["median_price_apartment"]
+    yr = {}
+    for k, v in crea.items():
+        yr.setdefault(k[:4], []).append(v)
+    price = {y: float(np.mean(v)) for y, v in yr.items()}
+    prime = json.loads((DATA_DIR / "economic_indicators.json").read_text())["prime_rate_pct"]
+    boom, stress = {}, {}
+    for y in YEARS[1:]:
+        g = price[y] / price[str(int(y) - 1)] - 1
+        boom[y] = max(0.0, g)
+        stress[y] = max(0.0, (prime[y] - prime["2019"]) / 3.0) + max(0.0, -g) / 0.1
+    nb, ns = np.mean(list(boom.values())) or 1, np.mean(list(stress.values())) or 1
+    return {y: v / nb for y, v in boom.items()}, {y: v / ns for y, v in stress.items()}
+
+
+def land_exits(pressure: np.ndarray, h_redev: float, h_debt: float) -> dict:
+    """Expected share of each business closing for land reasons in each year (no dependence on its sales)."""
+    boom, stress = land_index()
+    return {y: np.clip(pressure * (h_redev * boom[y] + h_debt * stress[y]), 0, 0.9) for y in YEARS[1:]}
+
+
 def industry_counts(revenue: dict, naics: list[str], closed: dict, counts: dict, dormant_below: float, entry_sensitivity: float,
-                    seed: int = 2):
+                    seed: int = 2, land: dict | None = None):
     """Simulated businesses-with-employees per industry each June, anchored to June 2020.
 
     A business whose revenue in a year falls below `dormant_below` of normal (threshold varies by
@@ -146,12 +209,28 @@ def industry_counts(revenue: dict, naics: list[str], closed: dict, counts: dict,
         base = active("2020")
         for y in YEARS[1:]:
             fin = closed[y][idx].mean(axis=1).sum() * (level / n)
+            lan = float(land[y][idx].sum()) * (level / n) if land else 0.0
             ratio = revenue[y][idx].sum() / r0.sum()
             entries = BASE_ENTRY * level * np.clip(1 + entry_sensitivity * (ratio - 1), 0, 3)
-            level = level - fin - BASE_EXIT * level + entries
+            level = level - fin - lan - BASE_EXIT * level + entries
             june = str(int(y) + 1)
             series[june] = round(start * (level / n) * active(min(june, "2025")) / max(base, 1e-9), 1)
         out[code] = series
+    return out
+
+
+def land_summary(pressure, land, closed, keep, city) -> dict:
+    """How many businesses sit on land priced for development, and what share of each year's closures are land-driven."""
+    b = city["businesses"]
+    core = np.array([bool(b["core"][i]) if "core" in b else False for i in keep])
+    out = {"businesses_on_pressured_land": {"full": int((pressure == 1).sum()), "half": int((pressure == 0.5).sum()), "of": len(keep),
+                                            "in_tourist_core_full": int(((pressure == 1) & core).sum())}, "by_year": {}}
+    for y in land:
+        la, ca = float(land[y].sum()), float(closed[y].mean(axis=1).sum())
+        ot = BASE_EXIT * len(keep)
+        out["by_year"][y] = {"land_closures": round(la, 1), "cash_closures": round(ca, 1), "other_closures": round(ot, 1),
+                             "land_share_of_closures": round(la / (la + ca + ot), 3),
+                             "land_share_in_tourist_core": round(float(land[y][core].sum()) / max(1e-9, float(land[y][core].sum() + closed[y][core].mean(axis=1).sum() + BASE_EXIT * core.sum())), 3)}
     return out
 
 
@@ -176,25 +255,38 @@ def main() -> dict:
                     e.append(np.log(v / actual[code][y]))
         return float(np.mean(np.square(e)))
 
-    best = None
+    pressure = land_pressure(city, keep)
+    H = (0.0, 0.005, 0.01, 0.02, 0.04)
+    best, best_noland = None, None
     for months in (1, 2, 3, 4, 6, 9):
         closed = simulate(rev, naics, months, rent_factor=rf)
         for tau in (0.0, 0.3, 0.4, 0.5, 0.6, 0.7):
             for s in (0.0, 0.2, 0.5):
-                err = error(industry_counts(rev, naics, closed, counts, tau, s))
-                if best is None or err < best[0]:
-                    best = (err, months, tau, s, closed)
-    err, months, tau, s, closed = best
-    series = industry_counts(rev, naics, closed, counts, tau, s)
+                for hr in H:
+                    for hd in H:
+                        land = land_exits(pressure, hr, hd)
+                        err = error(industry_counts(rev, naics, closed, counts, tau, s, land=land))
+                        if best is None or err < best[0]:
+                            best = (err, months, tau, s, closed, hr, hd)
+                        if hr == hd == 0 and (best_noland is None or err < best_noland[0]):
+                            best_noland = (err, months, tau, s)
+    err, months, tau, s, closed, hr, hd = best
+    land = land_exits(pressure, hr, hd)
+    series = industry_counts(rev, naics, closed, counts, tau, s, land=land)
     # without the cash model, for comparison: closures only at the base rate
     none = {y: np.zeros_like(c) for y, c in closed.items()}
     plain = industry_counts(rev, naics, none, counts, 0.0, s)
     result = {"_meta": {"what": "Businesses with employees by industry each June: simulated with cash balances, against Statistics Canada counts.",
-                        "fitted": {"cash_buffer_months": months, "dormant_below_share_of_normal_revenue": tau, "entry_sensitivity": s},
+                        "fitted": {"cash_buffer_months": months, "dormant_below_share_of_normal_revenue": tau, "entry_sensitivity": s,
+                                   "land_redevelopment_hazard": hr, "land_debt_hazard": hd},
                         "fixed": {"base_exit": BASE_EXIT, "base_entry": BASE_ENTRY, "debt_ratio": DEBT_RATIO, "margin_spread": MARGIN_SPREAD}},
               "rms_log_error_with_cash_model": round(err ** 0.5, 3), "rms_log_error_base_rate_only": round(error(plain) ** 0.5, 3),
+              "rms_log_error_without_land_channel": round(best_noland[0] ** 0.5, 3),
+              "land": land_summary(pressure, land, closed, keep, city),
               "industries": {INDUSTRIES[c]: {"simulated": series[c], "actual": actual[c], "base_rate_only": plain[c]} for c in series}}
     (ROOT / "docs" / "survival_check_2020_2026.json").write_text(json.dumps(result, indent=1))
+    print(f"land: redevelopment hazard {hr}, debt hazard {hd}; error with land {err ** 0.5:.3f}, without {best_noland[0] ** 0.5:.3f}")
+    print(json.dumps(result["land"], indent=1))
     print(f"fitted: cash buffer {months} months, dormant below {tau:.0%} of normal revenue, entry sensitivity {s}; "
           f"error {err ** 0.5:.3f} (closures at the base rate only, no dormancy: {error(plain) ** 0.5:.3f})")
     for c in series:
