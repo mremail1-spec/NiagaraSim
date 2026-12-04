@@ -9,15 +9,17 @@
    "vacancy share within 300 m"
   ],
   "fitted_on": "4322 business-windows, 388 closures",
-  "overall_two_year_rate": 0.0898
+  "overall_two_year_rate": 0.0898,
+  "recent_period": "windows from 2022 fitted with their own level (standardised weight 0.242), folded into the intercept: forecasts are at the 2022-2025 level",
+  "two_year_rate_2022_2025": 0.1125
  },
  "weights": [
-  -2.60369,
-  0.4166,
-  -0.28784,
-  -0.507,
-  -0.23876,
-  0.27555
+  -2.40731,
+  0.42604,
+  -0.3002,
+  -0.52091,
+  -0.1085,
+  0.20951
  ],
  "mean": [
   -2.38034,

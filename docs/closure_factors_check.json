@@ -281,5 +281,109 @@
     "micro_share": 0.3
    }
   }
+ },
+ "turnover_2022_2025": {
+  "Big-box (Montrose, McLeod, Oakwood)": {
+   "openings_per_year": 0.121,
+   "closure_rate_per_year": 0.066,
+   "closure_rate_excluding_non_business": 0.065,
+   "open_businesses_2019_2022_2025": [
+    223,
+    211,
+    250
+   ]
+  },
+  "Elsewhere": {
+   "openings_per_year": 0.09,
+   "closure_rate_per_year": 0.073,
+   "closure_rate_excluding_non_business": 0.075,
+   "open_businesses_2019_2022_2025": [
+    589,
+    578,
+    625
+   ]
+  },
+  "Lundy's Lane": {
+   "openings_per_year": 0.073,
+   "closure_rate_per_year": 0.062,
+   "closure_rate_excluding_non_business": 0.063,
+   "open_businesses_2019_2022_2025": [
+    214,
+    218,
+    222
+   ]
+  },
+  "Main St (Drummondville)": {
+   "openings_per_year": 0.144,
+   "closure_rate_per_year": 0.134,
+   "closure_rate_excluding_non_business": 0.125,
+   "open_businesses_2019_2022_2025": [
+    70,
+    65,
+    69
+   ]
+  },
+  "Neighbourhood arterials (Portage, Drummond, Thorold Stone)": {
+   "openings_per_year": 0.097,
+   "closure_rate_per_year": 0.076,
+   "closure_rate_excluding_non_business": 0.076,
+   "open_businesses_2019_2022_2025": [
+    376,
+    345,
+    382
+   ]
+  },
+  "Queen St (downtown)": {
+   "openings_per_year": 0.188,
+   "closure_rate_per_year": 0.141,
+   "closure_rate_excluding_non_business": 0.135,
+   "open_businesses_2019_2022_2025": [
+    75,
+    60,
+    73
+   ]
+  },
+  "Tourist strips (Clifton Hill, Fallsview, Victoria, Stanley, Ferry)": {
+   "openings_per_year": 0.14,
+   "closure_rate_per_year": 0.061,
+   "closure_rate_excluding_non_business": 0.062,
+   "open_businesses_2019_2022_2025": [
+    298,
+    290,
+    378
+   ]
+  },
+  "_note": "Openings: businesses first surveyed in 2023-2025 per business open the year before (the survey's coverage grew in 2016-2018, so earlier counts are not comparable). Queen St and Main St open as fast as they close: their counts are flat 2019-2025 while the tourist strips grew 27%. On Queen St, three office tenants left 4342 Queen St (the Hatch building) in 2022-2024 as the University of Niagara Falls Canada moved in, and the downtown BIA itself closed (dissolved March 2023)."
+ },
+ "established_30_years_plus_2022_2025": {
+  "Big-box (Montrose, McLeod, Oakwood)": {
+   "spells": 128,
+   "closure_rate_per_year": 0.047
+  },
+  "Elsewhere": {
+   "spells": 447,
+   "closure_rate_per_year": 0.065
+  },
+  "Lundy's Lane": {
+   "spells": 105,
+   "closure_rate_per_year": 0.048
+  },
+  "Main St (Drummondville)": {
+   "spells": 42,
+   "closure_rate_per_year": 0.095
+  },
+  "Neighbourhood arterials (Portage, Drummond, Thorold Stone)": {
+   "spells": 258,
+   "closure_rate_per_year": 0.078
+  },
+  "Queen St (downtown)": {
+   "spells": 44,
+   "closure_rate_per_year": 0.045
+  },
+  "Tourist strips (Clifton Hill, Fallsview, Victoria, Stanley, Ferry)": {
+   "spells": 228,
+   "closure_rate_per_year": 0.061
+  },
+  "_note": "Owners retiring would show as closures of long-established businesses: these close at the city's ordinary rate (6.4% a year), on Queen St less."
  }
 }

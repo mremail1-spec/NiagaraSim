@@ -122,6 +122,34 @@ def main() -> dict:
                "method": "Logistic model on size, years in business and trade fitted on 2016-2019 yearly spells, applied to 2022-2025 spells and scaled to the city's 2022-2025 rate. actual_over_expected above 1: the district closes more than its mix of businesses explains.",
                "city_rate_2016_2019": round(float(Ya.mean()), 3), "city_rate_2022_2025": round(float(Yb.mean()), 3),
                "districts": by_district}}
+    # turnover: openings and counts by district; closures of long-established businesses (retirement); and the
+    # district rates without closures that are not businesses failing (associations, charities, campaign offices,
+    # libraries, government: NAICS 813, 624, 519, 91-92)
+    non_market = lambda x: (x["primarynaics"] or "")[:3] in ("813", "624", "519") or (x["primarynaics"] or "")[:2] in ("91", "92")
+    counts = defaultdict(lambda: defaultdict(int))
+    first_seen = defaultdict(int)
+    base = defaultdict(int)
+    for i, st in status.items():
+        opened = sorted(y for y in st if st[y] == "open")
+        for y in opened:
+            counts[district(rec[i][y])][y] += 1
+        if opened:
+            d = district(rec[i][opened[0]])
+            first_seen[d] += opened[0] in (2023, 2024, 2025)
+            base[d] += sum(st.get(y - 1) == "open" for y in (2023, 2024, 2025))
+    recent = [(x, y0, y1, c) for x, y0, y1, c in rows if y0 >= 2022 and y1 - y0 == 1]
+    out["turnover_2022_2025"] = {d: {"openings_per_year": round(first_seen[d] / max(base[d], 1), 3),
+                                     "closure_rate_per_year": rates([r for r in recent if district(r[0]) == d], lambda x, y0: "all").get("all", {}).get("closure_rate_per_year"),
+                                     "closure_rate_excluding_non_business": rates([r for r in recent if district(r[0]) == d and not non_market(r[0])], lambda x, y0: "all").get("all", {}).get("closure_rate_per_year"),
+                                     "open_businesses_2019_2022_2025": [counts[d][2019], counts[d][2022], counts[d][2025]]}
+                                 for d in sorted(counts)}
+    out["turnover_2022_2025"]["_note"] = ("Openings: businesses first surveyed in 2023-2025 per business open the year before (the survey's "
+                                          "coverage grew in 2016-2018, so earlier counts are not comparable). Queen St and Main St open as "
+                                          "fast as they close: their counts are flat 2019-2025 while the tourist strips grew 27%. On Queen St, "
+                                          "three office tenants left 4342 Queen St (the Hatch building) in 2022-2024 as the University of "
+                                          "Niagara Falls Canada moved in, and the downtown BIA itself closed (dissolved March 2023).")
+    out["established_30_years_plus_2022_2025"] = rates([r for r in recent if (age_of(r[0], r[1]) or 0) >= 30], lambda x, y0: district(x))
+    out["established_30_years_plus_2022_2025"]["_note"] = "Owners retiring would show as closures of long-established businesses: these close at the city's ordinary rate (6.4% a year), on Queen St less."
     (ROOT / "docs" / "closure_factors_check.json").write_text(json.dumps(out, indent=1))
     print(json.dumps({k: out[k] for k in ("by_employee_band", "by_years_in_business")}, indent=0))
     print("city", out["district_vs_business_mix_2022_2025"]["city_rate_2016_2019"], "->", out["district_vs_business_mix_2022_2025"]["city_rate_2022_2025"])

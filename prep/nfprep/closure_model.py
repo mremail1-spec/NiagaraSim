@@ -30,8 +30,9 @@ def main() -> dict:
     status, rec = load()
     city_path = ROOT / "build/city_2025/city.json"
     city = json.loads(city_path.read_text())
-    rows = [r for s, e in WINDOWS for r in rows_for(status, rec, s, e, city)]
+    rows = [dict(r, window_start=s) for s, e in WINDOWS for r in rows_for(status, rec, s, e, city)]
     y = np.array([float(r["closed"]) for r in rows])
+    recent = np.array([float(r["window_start"] >= 2022) for r in rows])
     o = y.mean()
     kinds = sorted({r["kind"] for r in rows})
     rate = {k: float((y[[r["kind"] == k for r in rows]].sum() + 20 * o) / (sum(r["kind"] == k for r in rows) + 20)) for k in kinds}
@@ -39,12 +40,20 @@ def main() -> dict:
     X = np.column_stack([[np.log(rate[r["kind"]] / (1 - rate[r["kind"]])) for r in rows],
                          [np.log1p(r["age"] if r["age"] is not None else med_age) for r in rows],
                          [r["band"] for r in rows], [np.log1p(r["gfa"]) for r in rows],
-                         [r["vacancy_300m"] for r in rows]])
+                         [r["vacancy_300m"] for r in rows],
+                         recent])
     w, mu, sd = fit(X, y)
+    # closures doubled after the pandemic (3.8% a year in 2016-2019, 7.4% in 2022-2025; docs/closure_factors_check.json):
+    # the windows from 2022 carry their own level, folded into the intercept so a forecast is at today's level
+    recent_effect = float(w[-1])
+    w = np.r_[w[0] + w[-1] * (1 - mu[-1]) / sd[-1], w[1:-1]]
+    mu, sd = mu[:-1], sd[:-1]
     gfa = {k: float(np.median([r["gfa"] for r in rows if r["kind"] == k and r["gfa"] > 0] or [150])) for k in kinds}
     model = {"_meta": {"what": __doc__.strip().split("\n\n")[0], "features": ["kind rate (logit)", "log(1 + age)", "employee band (1 micro, 2 small, 3 medium, 4 large)",
                                                                              "log(1 + floor area m2... as surveyed)", "vacancy share within 300 m"],
-                       "fitted_on": f"{len(rows)} business-windows, {int(y.sum())} closures", "overall_two_year_rate": round(float(o), 4)},
+                       "fitted_on": f"{len(rows)} business-windows, {int(y.sum())} closures", "overall_two_year_rate": round(float(o), 4),
+                       "recent_period": f"windows from 2022 fitted with their own level (standardised weight {recent_effect:.3f}), folded into the intercept: forecasts are at the 2022-2025 level",
+                       "two_year_rate_2022_2025": round(float(y[recent == 1].mean()), 4)},
              "weights": [round(float(v), 5) for v in w], "mean": [round(float(v), 5) for v in mu], "sd": [round(float(v), 5) for v in sd],
              "kind_rate": {k: round(v, 4) for k, v in rate.items()}, "median_floor_area": gfa}
     (ROOT / "data" / "closure_model.json").write_text(json.dumps(model, indent=1))
