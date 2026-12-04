@@ -1,0 +1,944 @@
+{
+ "_meta": {
+  "what": "Does rent, more than customers, decide which Niagara Falls businesses close?",
+  "rent_psf_year_median": {
+   "tourist_zoning": 37.295,
+   "elsewhere": 25.0
+  },
+  "rent_rows_used": 23,
+  "limits": "Rent is the going rate for the location class, not each business's own lease; floor area is a share of the building. The burden is the model's sales against market rent: a test of the model and of rent together. Google's closures are undated."
+ },
+ "auc_closed_vs_open": {
+  "rent_burden": 0.456,
+  "low_sales": 0.403,
+  "large_premises": 0.546,
+  "land_evidence": 0.543
+ },
+ "auc_90pct_range": {
+  "rent_burden": [
+   0.399,
+   0.522
+  ],
+  "low_sales": [
+   0.344,
+   0.467
+  ]
+ },
+ "auc_within_same_location_class_and_kind": {
+  "rent_burden": 0.456,
+  "low_sales": 0.491,
+  "land_evidence": 0.538
+ },
+ "all": {
+  "n": 901,
+  "closed": 60,
+  "median_rent_share_closed": 0.117,
+  "median_rent_share_open": 0.147,
+  "share_paying_over_20pct": 0.402,
+  "closure_rate_over_20pct": 0.061,
+  "closure_rate_10pct_or_less": 0.079
+ },
+ "tourist_zoning": {
+  "n": 274,
+  "closed": 24,
+  "median_rent_share_closed": 0.117,
+  "median_rent_share_open": 0.122,
+  "share_paying_over_20pct": 0.325,
+  "closure_rate_over_20pct": 0.067,
+  "closure_rate_10pct_or_less": 0.089
+ },
+ "elsewhere": {
+  "n": 627,
+  "closed": 36,
+  "median_rent_share_closed": 0.126,
+  "median_rent_share_open": 0.161,
+  "share_paying_over_20pct": 0.435,
+  "closure_rate_over_20pct": 0.059,
+  "closure_rate_10pct_or_less": 0.073
+ },
+ "rents_used": [
+  {
+   "address": "5043 Centre St",
+   "use": "restaurant / entertainment, 3 levels, rooftop patio",
+   "rent_psf_year": 36.0,
+   "kind": "in place or offered",
+   "tourist_zoning": true
+  },
+  {
+   "address": "5448 Victoria Av",
+   "use": "restaurant, 1,600 sq ft main + 800 sq ft upper",
+   "rent_psf_year": 37.5,
+   "kind": "in place or offered",
+   "tourist_zoning": true
+  },
+  {
+   "address": "5470 Victoria Av",
+   "use": "restaurant with upper residence, whole building",
+   "rent_psf_year": 39.9,
+   "kind": "in place or offered",
+   "tourist_zoning": true
+  },
+  {
+   "address": "5689 Main St",
+   "use": "restaurant, ground floor",
+   "rent_psf_year": 25.8,
+   "kind": "in place or offered",
+   "tourist_zoning": false
+  },
+  {
+   "address": "5689 Main St",
+   "use": "massage therapy, upper floor",
+   "rent_psf_year": 20.0,
+   "kind": "in place or offered",
+   "tourist_zoning": false
+  },
+  {
+   "address": "5703 Ferry St",
+   "use": "Caribbean restaurant, 30 seats",
+   "rent_psf_year": 38.8,
+   "kind": "in place or offered",
+   "tourist_zoning": false
+  },
+  {
+   "address": "5553 Ferry St",
+   "use": "pizzeria franchise, licensed, 30-seat patio",
+   "rent_psf_year": 45.0,
+   "kind": "in place or offered",
+   "tourist_zoning": true
+  },
+  {
+   "address": "6240 Thorold Stone Rd",
+   "use": "chicken wings franchise in a plaza",
+   "rent_psf_year": 27.4,
+   "kind": "in place or offered",
+   "tourist_zoning": false
+  },
+  {
+   "address": "6453 Morrison St",
+   "use": "medical/office building (pharmacy, walk-in clinic, x-ray, Dynacare)",
+   "rent_psf_year": 15.0,
+   "kind": "in place or offered",
+   "tourist_zoning": false
+  },
+  {
+   "address": "6080 McLeod Rd",
+   "use": "retail/office plaza unit (tenants include Service Canada, Pharmasave, medical clinic)",
+   "rent_psf_year": 25.0,
+   "kind": "in place or offered",
+   "tourist_zoning": false
+  },
+  {
+   "address": "6518 Lundy's Ln",
+   "use": "retail",
+   "rent_psf_year": 25.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "3643-3739 Portage Rd, unit 2",
+   "use": "retail",
+   "rent_psf_year": 26.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "7637 Lundy's Ln, unit 3",
+   "use": "office/retail",
+   "rent_psf_year": 37.09,
+   "kind": "asking",
+   "tourist_zoning": true
+  },
+  {
+   "address": "4786 Queen St",
+   "use": "office",
+   "rent_psf_year": 72.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "4700 Epworth Cir, unit 3",
+   "use": "office",
+   "rent_psf_year": 20.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "5001 Victoria Ave, unit 2",
+   "use": "retail",
+   "rent_psf_year": 14.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "6140 William Street, unit-2",
+   "use": "office",
+   "rent_psf_year": 24.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "4691 Ontario Avenue",
+   "use": "office",
+   "rent_psf_year": 27.43,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "7950 Portage Road",
+   "use": "store w apartment/office",
+   "rent_psf_year": 35.0,
+   "kind": "asking",
+   "tourist_zoning": true
+  },
+  {
+   "address": "5124 Morrison Street, unit-main floor",
+   "use": "commercial retail",
+   "rent_psf_year": 15.79,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "4515 Queen Street",
+   "use": "commercial retail",
+   "rent_psf_year": 28.9,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "4949 VICTORIA Avenue",
+   "use": "commercial retail",
+   "rent_psf_year": 12.87,
+   "kind": "asking",
+   "tourist_zoning": false
+  },
+  {
+   "address": "4703 Queen Street",
+   "use": "office",
+   "rent_psf_year": 30.0,
+   "kind": "asking",
+   "tourist_zoning": false
+  }
+ ],
+ "closed_businesses": [
+  {
+   "name": "Niagara Indian Bistro",
+   "address": "4400 Queen St",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 92196,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 3.254,
+   "land": false
+  },
+  {
+   "name": "Hologram Zoo Niagara",
+   "address": "5500-5530 Victoria Av",
+   "kind": "grocery_food",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 358575,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 1.248,
+   "land": false
+  },
+  {
+   "name": "Milano's",
+   "address": "6161 Thorold Stone Rd",
+   "kind": "personal_services",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 252231,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 1.189,
+   "land": false
+  },
+  {
+   "name": "Spa Lash Beauty Bar",
+   "address": "6080 McLeod Rd",
+   "kind": "personal_services",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 283109,
+   "sqft": 9209,
+   "rent": 230215,
+   "rent_share": 0.813,
+   "land": false
+  },
+  {
+   "name": "De Healthy Baker",
+   "address": "3848B Main Street",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 140258,
+   "sqft": 3828,
+   "rent": 95692,
+   "rent_share": 0.682,
+   "land": false
+  },
+  {
+   "name": "Jasmine Chinese Cuisine",
+   "address": "3930 Montrose Road",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 446498,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.672,
+   "land": false
+  },
+  {
+   "name": "Usmania Grill",
+   "address": "4740 Valley Wy",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 167855,
+   "sqft": 3701,
+   "rent": 92517,
+   "rent_share": 0.551,
+   "land": false
+  },
+  {
+   "name": "Niagara Sweet & Spicy Restaurant",
+   "address": "5703 Ferry St",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 121479,
+   "sqft": 2477,
+   "rent": 61920,
+   "rent_share": 0.51,
+   "land": false
+  },
+  {
+   "name": "Home Lighting Factory Outlet",
+   "address": "6611 Lundy's Ln",
+   "kind": "home_electronics",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 400915,
+   "sqft": 7623,
+   "rent": 190577,
+   "rent_share": 0.475,
+   "land": false
+  },
+  {
+   "name": "Garage",
+   "address": "7500 Lundy's Ln",
+   "kind": "apparel",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1217362,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.368,
+   "land": false
+  },
+  {
+   "name": "Don's Convenience Store",
+   "address": "7572 Lundy's Ln",
+   "kind": "grocery_food",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 271130,
+   "sqft": 2627,
+   "rent": 97992,
+   "rent_share": 0.361,
+   "land": false
+  },
+  {
+   "name": "People's Variety",
+   "address": "3566 Portage Rd",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 94905,
+   "sqft": 1316,
+   "rent": 32911,
+   "rent_share": 0.347,
+   "land": false
+  },
+  {
+   "name": "Johnny Rocco's Italian Grill",
+   "address": "6889 Lundy's Ln",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 636575,
+   "sqft": 8310,
+   "rent": 207745,
+   "rent_share": 0.326,
+   "land": false
+  },
+  {
+   "name": "Lee Mart",
+   "address": "6850 Thorold Stone Rd",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 241191,
+   "sqft": 2939,
+   "rent": 73464,
+   "rent_share": 0.305,
+   "land": false
+  },
+  {
+   "name": "Koutouki",
+   "address": "5745 Ferry Street",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 556699,
+   "sqft": 6268,
+   "rent": 156697,
+   "rent_share": 0.281,
+   "land": false
+  },
+  {
+   "name": "Fiction Addiction",
+   "address": "6161 Thorold Stone Rd",
+   "kind": "retail_other",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 1118101,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.268,
+   "land": false
+  },
+  {
+   "name": "Stamford Convenience",
+   "address": "3600 Portage Rd",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 149170,
+   "sqft": 1492,
+   "rent": 37297,
+   "rent_share": 0.25,
+   "land": false
+  },
+  {
+   "name": "Stokes",
+   "address": "7500 Lundy's Ln",
+   "kind": "home_electronics",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1947326,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.23,
+   "land": false
+  },
+  {
+   "name": "Vita Health Foods",
+   "address": "3714 Portage Rd",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 135139,
+   "sqft": 1177,
+   "rent": 29413,
+   "rent_share": 0.218,
+   "land": false
+  },
+  {
+   "name": "Le Château",
+   "address": "7500 Lundy's Ln",
+   "kind": "apparel",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 2159508,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.207,
+   "land": false
+  },
+  {
+   "name": "Downtown Goodies",
+   "address": "4299 Queen St",
+   "kind": "cafe",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 1454963,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.206,
+   "land": true
+  },
+  {
+   "name": "Afghan Kabob",
+   "address": "5284 Ferry Street",
+   "kind": "fast_food",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1481029,
+   "sqft": 8137,
+   "rent": 303451,
+   "rent_share": 0.205,
+   "land": true
+  },
+  {
+   "name": "Tango",
+   "address": "3770 Montrose Rd",
+   "kind": "apparel",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 1696927,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.177,
+   "land": true
+  },
+  {
+   "name": "Sandstone Grillhouse",
+   "address": "5467 Victoria Av",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1693864,
+   "sqft": 7332,
+   "rent": 273463,
+   "rent_share": 0.161,
+   "land": false
+  },
+  {
+   "name": "Min e Mart Variety and Grocery",
+   "address": "5932 Victoria Av",
+   "kind": "general_merchandise",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1456811,
+   "sqft": 6160,
+   "rent": 229746,
+   "rent_share": 0.158,
+   "land": false
+  },
+  {
+   "name": "The Mounted Police Trading Post",
+   "address": "5685 Falls Av",
+   "kind": "souvenir_gift",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 2137712,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.14,
+   "land": false
+  },
+  {
+   "name": "Alia N TanJay",
+   "address": "7500 Lundy's Ln",
+   "kind": "apparel",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 3416962,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.131,
+   "land": false
+  },
+  {
+   "name": "Rumours Nightclub",
+   "address": "4967 Clifton Hl",
+   "kind": "bar_pub",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 2019515,
+   "sqft": 7016,
+   "rent": 261661,
+   "rent_share": 0.13,
+   "land": false
+  },
+  {
+   "name": "Virsa Fine Indian Cuisine",
+   "address": "5677 Victoria Avenue",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 3505412,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.128,
+   "land": false
+  },
+  {
+   "name": "Adidas",
+   "address": "7500 Lundy's Ln",
+   "kind": "retail_other",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 3696296,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.121,
+   "land": false
+  },
+  {
+   "name": "Pay Less Souvenirs",
+   "address": "5380 Ferry St",
+   "kind": "souvenir_gift",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 2905475,
+   "sqft": 8816,
+   "rent": 328782,
+   "rent_share": 0.113,
+   "land": true
+  },
+  {
+   "name": "Ardene",
+   "address": "7190 Morrison St",
+   "kind": "apparel",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 2690388,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.112,
+   "land": false
+  },
+  {
+   "name": "Clover Therapetic Wellness Centre",
+   "address": "3710 Main Street",
+   "kind": "retail_other",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 2490831,
+   "sqft": 10897,
+   "rent": 272437,
+   "rent_share": 0.109,
+   "land": false
+  },
+  {
+   "name": "Cheetal Indian Cuisine",
+   "address": "5951 Clark Av",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 4619093,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.097,
+   "land": true
+  },
+  {
+   "name": "VIP Korean Restaurant",
+   "address": "5703 Ferry St",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 996400,
+   "sqft": 3696,
+   "rent": 92409,
+   "rent_share": 0.093,
+   "land": false
+  },
+  {
+   "name": "Dynamite",
+   "address": "7500 Lundy's Ln",
+   "kind": "apparel",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 4938527,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.091,
+   "land": false
+  },
+  {
+   "name": "Spicy Olive Bar + Grille",
+   "address": "5026-5030 Centre St",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1005311,
+   "sqft": 2316,
+   "rent": 86391,
+   "rent_share": 0.086,
+   "land": false
+  },
+  {
+   "name": "East Side Mario's",
+   "address": "6455 Fallsview Bv",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 5307836,
+   "sqft": 12000,
+   "rent": 447540,
+   "rent_share": 0.084,
+   "land": false
+  },
+  {
+   "name": "Palms Shawarma and Mediterranean Cafe",
+   "address": "6734 Lundys Lane",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 748350,
+   "sqft": 2420,
+   "rent": 60494,
+   "rent_share": 0.081,
+   "land": false
+  },
+  {
+   "name": "Moksha Indian Bistro",
+   "address": "5993 Stanley Avenue",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 677962,
+   "sqft": 1447,
+   "rent": 53954,
+   "rent_share": 0.08,
+   "land": true
+  },
+  {
+   "name": "Fusion Wrap",
+   "address": "4967 Clifton Hill",
+   "kind": "fast_food",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 2615043,
+   "sqft": 5353,
+   "rent": 199638,
+   "rent_share": 0.076,
+   "land": false
+  },
+  {
+   "name": "Don Wong",
+   "address": "4025 Dorchester Rd",
+   "kind": "fast_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 444083,
+   "sqft": 1334,
+   "rent": 33341,
+   "rent_share": 0.075,
+   "land": true
+  },
+  {
+   "name": "Tim Hortons",
+   "address": "6345 Niagara River Py",
+   "kind": "cafe",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 4586660,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.065,
+   "land": false
+  },
+  {
+   "name": "The Regal Diner",
+   "address": "5924 Main Street",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 573352,
+   "sqft": 1477,
+   "rent": 36921,
+   "rent_share": 0.064,
+   "land": false
+  },
+  {
+   "name": "Maple Leaf Tavern",
+   "address": "5831 Ferry Street",
+   "kind": "bar_pub",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 1468856,
+   "sqft": 3410,
+   "rent": 85251,
+   "rent_share": 0.058,
+   "land": false
+  },
+  {
+   "name": "Factory Direct",
+   "address": "7190 Morrison St",
+   "kind": "home_electronics",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 5315418,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.056,
+   "land": false
+  },
+  {
+   "name": "Electronic Depot",
+   "address": "6710 Lundy's Ln",
+   "kind": "home_electronics",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 3793717,
+   "sqft": 8204,
+   "rent": 205108,
+   "rent_share": 0.054,
+   "land": false
+  },
+  {
+   "name": "Afghan Horsemen Kabob",
+   "address": "6530 Lundy's Lane",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 835354,
+   "sqft": 1527,
+   "rent": 38185,
+   "rent_share": 0.046,
+   "land": false
+  },
+  {
+   "name": "Kothu Labs",
+   "address": "5442-5448 Victoria Av",
+   "kind": "restaurant",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 692730,
+   "sqft": 839,
+   "rent": 31272,
+   "rent_share": 0.045,
+   "land": false
+  },
+  {
+   "name": "Turnpike 420 Pub & Eatery",
+   "address": "5274 Victoria Avenue",
+   "kind": "bar_pub",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 1416051,
+   "sqft": 2495,
+   "rent": 62377,
+   "rent_share": 0.044,
+   "land": false
+  },
+  {
+   "name": "Grand Buffet",
+   "address": "6380 Fallsview Bv",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 7107634,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.042,
+   "land": false
+  },
+  {
+   "name": "Reds Kitchen and Wine Bar",
+   "address": "6380 Fallsview Bv",
+   "kind": "restaurant",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 7180678,
+   "sqft": 12000,
+   "rent": 300000,
+   "rent_share": 0.042,
+   "land": false
+  },
+  {
+   "name": "Pizza Pizza",
+   "address": "5200 Robinson St",
+   "kind": "fast_food",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1414674,
+   "sqft": 1478,
+   "rent": 55118,
+   "rent_share": 0.039,
+   "land": false
+  },
+  {
+   "name": "us tea",
+   "address": "5024 Centre St",
+   "kind": "cafe",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 2246053,
+   "sqft": 2316,
+   "rent": 86391,
+   "rent_share": 0.038,
+   "land": false
+  },
+  {
+   "name": "CoCo Fresh Tea & Juice",
+   "address": "4955-4957 Clifton Hl",
+   "kind": "cafe",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 2527351,
+   "sqft": 2237,
+   "rent": 83420,
+   "rent_share": 0.033,
+   "land": false
+  },
+  {
+   "name": "Cippy’s",
+   "address": "5784 Stanley Avenue",
+   "kind": "cafe",
+   "tourist_zoning": true,
+   "closed": true,
+   "sales": 1067953,
+   "sqft": 905,
+   "rent": 33761,
+   "rent_share": 0.032,
+   "land": false
+  },
+  {
+   "name": "KFC",
+   "address": "3567 Portage Rd",
+   "kind": "fast_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 741164,
+   "sqft": 912,
+   "rent": 22793,
+   "rent_share": 0.031,
+   "land": false
+  },
+  {
+   "name": "GNC",
+   "address": "6962 Optimist Ln",
+   "kind": "retail_other",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 3747855,
+   "sqft": 4472,
+   "rent": 111811,
+   "rent_share": 0.03,
+   "land": false
+  },
+  {
+   "name": "The Source",
+   "address": "6970 Optimist Ln",
+   "kind": "home_electronics",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 5382111,
+   "sqft": 4472,
+   "rent": 111811,
+   "rent_share": 0.021,
+   "land": false
+  },
+  {
+   "name": "Chili Roots Canada",
+   "address": "3747 Portage Rd",
+   "kind": "grocery_food",
+   "tourist_zoning": false,
+   "closed": true,
+   "sales": 3445248,
+   "sqft": 814,
+   "rent": 20344,
+   "rent_share": 0.006,
+   "land": false
+  }
+ ]
+}
