@@ -1,7 +1,7 @@
 """Does rent, more than customers, decide which Niagara Falls businesses close?
 
 For every shop, restaurant and service business in the 2025 simulation: rent burden = the going rent for its kind of
-location (rent per sq ft a year) x its floor area / its simulated 2025 sales. Then, against the businesses that really
+location (rent per sq ft a year) x its floor area / its simulated 2025 sales (the default-scenario engine run of the current city, build/city_2025/parking_check_revenue.csv). Then, against the businesses that really
 closed (Google Places 'permanently closed', checked 2026-11, and first-hand closures; data/closures.json), how well
 each measure picks out the closed ones (AUC: 0.5 = no better than chance, 1 = perfect):
 - rent burden (rent / sales);
@@ -10,8 +10,9 @@ each measure picks out the closed ones (AUC: 0.5 = no better than chance, 1 = pe
 
 Rents: rents in place or offered on a fixed lease (data/real_estate/niagara_falls_inplace_rents_2026-11.json, MLS rent
 rolls) and asking rents (niagara_falls_commercial_lease_2026-11.json), median per location class (tourist zoning
-TC/DTC vs elsewhere). Floor area: the business's share of its building (2018 City footprints x storeys / tenants;
-government data, approximate).
+TC/DTC vs elsewhere) for the summary; each business's rent is the rent surface at its spot (rent_surface.py).
+Floor area: Niagara Region's Employment Inventory 2025 indoor floor area where the business is matched by name,
+else its share of the building footprint, clipped to 300-20,000 sq ft (rent_surface.floor_areas_sqft; government data).
 
 Run from prep/: python3 -m nfprep.rent_burden     Writes docs/rent_burden_check.json.
 """
@@ -81,21 +82,22 @@ def main():
         used.append({"address": a, "use": use, "rent_psf_year": psf, "kind": kind, "tourist_zoning": t})
     psf = {t: statistics.median(v) for t, v in rents.items()}
 
-    rev = {r["business"]: float(r["revenue"]) for r in csv.DictReader(open(CITY / "revenue_2025.csv"))}
+    rev = {r["business"]: float(r["revenue"]) for r in csv.DictReader(open(CITY / "parking_check_revenue.csv"))}
     land_sites = {r["address"] for r in json.loads((ROOT / "docs" / "closure_causes_check.json").read_text())["closed_sites"] if r["land"]}
+    from nfprep.rent_surface import RentSurface, floor_areas_sqft
+    rs = RentSurface()
+    biz = [b for b in csv.DictReader(open(CITY / "businesses.csv")) if b["sim_category"] in KINDS and rev.get(b["business_id"], 0) > 0]
+    areas = floor_areas_sqft(biz)              # the Region's Employment Inventory floor area where matched, else footprint share
     rows = []
-    for b in csv.DictReader(open(CITY / "businesses.csv")):
-        if b["sim_category"] not in KINDS:
-            continue
-        area = float(b["floor_area_m2"] or 0) * 10.764
-        s = rev.get(b["business_id"], 0.0)
-        if area < 150 or s <= 0:
-            continue
-        area = min(area, 12000)                     # a shop's share of a big building: cap at a large store
-        t = tourist(float(b["lon"]), float(b["lat"]))
-        rent = psf[t] * area
+    for b, area in zip(biz, areas):
+        s = rev[b["business_id"]]
+        la, lo = float(b["lat"]), float(b["lon"])
+        t = tourist(lo, la)
+        rent = rs.at(la, lo) * area
+        from_inventory = abs(area - float(b["floor_area_m2"] or 0) * 10.764) > 1 and area not in (300, 1500, 20000)
         rows.append({"name": b["name"], "address": b["address"], "kind": b["sim_category"], "tourist_zoning": t,
-                     "closed": bool(b["closed_from"]), "sales": round(s), "sqft": round(area), "rent": round(rent),
+                     "closed": bool(b["closed_from"]), "sales": round(s), "sqft": round(area), "area_from_inventory": bool(from_inventory),
+                     "rent_psf": round(rs.at(la, lo), 1), "rent": round(rent),
                      "rent_share": round(rent / s, 3), "land": norm(b["address"] or "") in land_sites})
     lab = [r["closed"] for r in rows]
     res = {"rent_burden": auc([r["rent_share"] for r in rows], lab),
@@ -150,6 +152,10 @@ def main():
     out = {"_meta": {"what": __doc__.strip().split("\n\n")[0],
                      "rent_psf_year_median": {"tourist_zoning": psf[True], "elsewhere": psf[False]},
                      "rent_rows_used": len(used),
+                     "floor_area_from_employment_inventory": round(sum(r["area_from_inventory"] for r in rows) / len(rows), 3),
+                     "median_sqft_by_kind": {k: statistics.median([r["sqft"] for r in rows if r["kind"] == k]) for k in sorted({r["kind"] for r in rows})},
+                     "median_rent_share_by_kind": {k: statistics.median([r["rent_share"] for r in rows if r["kind"] == k]) for k in sorted({r["kind"] for r in rows})},
+                     "statcan_rent_pct_of_sales_ontario": {"food services 722": 9.6, "food stores 445": 6.2, "clothing 458": 8.9, "misc retail 459": 6.4, "personal services 812": 12.9},
                      "limits": "Rent is the going rate for the location class, not each business's own lease; floor area is a share of the building. The burden is the model's sales against market rent: a test of the model and of rent together. Google's closures are undated."},
            "auc_closed_vs_open": res, "auc_90pct_range": res_range,
            "auc_within_same_location_class_and_kind": res_within,
@@ -159,7 +165,9 @@ def main():
            "rents_used": used,
            "closed_businesses": sorted([r for r in rows if r["closed"]], key=lambda r: -r["rent_share"])}
     (ROOT / "docs" / "rent_burden_check.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    print("rent psf", out["_meta"]["rent_psf_year_median"], "rows", len(used))
+    print("rent psf", out["_meta"]["rent_psf_year_median"], "rows", len(used), "inventory areas", out["_meta"]["floor_area_from_employment_inventory"])
+    print("median sqft", out["_meta"]["median_sqft_by_kind"])
+    print("median rent share", out["_meta"]["median_rent_share_by_kind"])
     print("AUC", res, "range", res_range)
     print("AUC within like businesses", res_within)
     for k in ("all", "tourist_zoning", "elsewhere"):
