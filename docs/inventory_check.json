@@ -3,58 +3,58 @@
   "what": "Tests against Niagara Region's Employment Inventory for Niagara Falls (2016-2025, surveyed yearly\nexcept 2020-2021; data/sources/region/employment_inventory_niagara_falls_2016_2025.csv)."
  },
  "sizes": {
-  "matched_businesses": 764,
+  "matched_businesses": 762,
   "by_kind": {
    "home_electronics": {
     "matched": 33,
-    "rank_correlation": 0.122
+    "rank_correlation": 0.258
    },
    "grocery_food": {
-    "matched": 88,
-    "rank_correlation": 0.37
+    "matched": 87,
+    "rank_correlation": 0.391
    },
    "personal_services": {
     "matched": 99,
-    "rank_correlation": 0.286
+    "rank_correlation": 0.254
    },
    "accommodation": {
     "matched": 62,
-    "rank_correlation": 0.437
+    "rank_correlation": 0.299
    },
    "fast_food": {
     "matched": 65,
-    "rank_correlation": 0.21
+    "rank_correlation": 0.244
    },
    "health": {
     "matched": 75,
-    "rank_correlation": 0.307
+    "rank_correlation": 0.399
    },
    "restaurant": {
-    "matched": 107,
-    "rank_correlation": 0.239
+    "matched": 105,
+    "rank_correlation": 0.256
    },
    "pharmacy": {
     "matched": 33,
-    "rank_correlation": 0.521
+    "rank_correlation": 0.511
    },
    "cafe": {
     "matched": 25,
-    "rank_correlation": 0.173
+    "rank_correlation": 0.317
    },
    "auto_service": {
     "matched": 62,
-    "rank_correlation": 0.455
+    "rank_correlation": 0.419
    },
    "tobacco_cannabis": {
     "matched": 17,
-    "rank_correlation": -0.11
+    "rank_correlation": 0.118
    },
    "auto_dealer": {
     "matched": 19,
     "rank_correlation": 0.768
    }
   },
-  "weighted_rank_correlation": 0.316
+  "weighted_rank_correlation": 0.332
  },
  "closures_2023_2025": {
   "window": "open in 2023, closed by 2025",
@@ -72,7 +72,7 @@
     "brier": 0.1069,
     "skill_vs_overall": -0.017,
     "skill_vs_kind_rate": -0.011,
-    "ranking": 0.534
+    "ranking": 0.535
    },
    "facts": {
     "brier": 0.1027,
@@ -81,14 +81,14 @@
     "ranking": 0.664
    },
    "facts_and_model": {
-    "brier": 0.1025,
+    "brier": 0.1024,
     "skill_vs_overall": 0.026,
     "skill_vs_kind_rate": 0.031,
     "ranking": 0.667
    }
   },
   "single_feature_ranking_higher_means_more_closures": {
-   "model forecast rank within kind": 0.495,
+   "model forecast rank within kind": 0.497,
    "model visitor share": 0.505,
    "log age": 0.41,
    "age unknown": 0.491,
@@ -188,11 +188,11 @@
   "coefficients_standardised": {
    "intercept": -2.206,
    "kind (none here)": 0.0,
-   "model forecast rank within kind": -0.056,
-   "model visitor share": 0.201,
-   "log age": -0.306,
+   "model forecast rank within kind": -0.049,
+   "model visitor share": 0.206,
+   "log age": -0.305,
    "age unknown": -0.058,
-   "employee band": -0.652,
+   "employee band": -0.654,
    "log floor area": -0.203
   }
  },
@@ -209,10 +209,10 @@
     "ranking": 0.591
    },
    "model_location": {
-    "brier": 0.1086,
-    "skill_vs_overall": 0.014,
-    "skill_vs_kind_rate": -0.004,
-    "ranking": 0.595
+    "brier": 0.1076,
+    "skill_vs_overall": 0.023,
+    "skill_vs_kind_rate": 0.006,
+    "ranking": 0.593
    },
    "facts": {
     "brier": 0.1084,
@@ -221,14 +221,14 @@
     "ranking": 0.665
    },
    "facts_and_model": {
-    "brier": 0.1077,
-    "skill_vs_overall": 0.022,
-    "skill_vs_kind_rate": 0.004,
-    "ranking": 0.67
+    "brier": 0.1065,
+    "skill_vs_overall": 0.033,
+    "skill_vs_kind_rate": 0.015,
+    "ranking": 0.671
    }
   },
   "single_feature_ranking_higher_means_more_closures": {
-   "model forecast rank within kind": 0.478,
+   "model forecast rank within kind": 0.458,
    "model visitor share": 0.538,
    "log age": 0.439,
    "age unknown": 0.485,
@@ -326,14 +326,14 @@
    }
   },
   "coefficients_standardised": {
-   "intercept": -2.051,
+   "intercept": -2.063,
    "kind (none here)": 0.0,
-   "model forecast rank within kind": -0.148,
-   "model visitor share": 0.207,
-   "log age": -0.178,
-   "age unknown": -0.049,
-   "employee band": -0.465,
-   "log floor area": 0.274
+   "model forecast rank within kind": -0.231,
+   "model visitor share": 0.227,
+   "log age": -0.181,
+   "age unknown": -0.053,
+   "employee band": -0.473,
+   "log floor area": 0.272
   }
  }
 }

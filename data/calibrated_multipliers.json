@@ -1,31 +1,31 @@
 {
- "attraction_visits_per_party_day": 0.7873432020222445,
- "beta": 0.689562,
+ "attraction_visits_per_party_day": 0.8149207039513752,
+ "beta": 0.695244,
  "external_scale": {
-  "alcohol": 1.604464271110499,
+  "alcohol": 1.593707163279834,
   "cannabis": 1.0,
-  "clothing": 3.5834616314272396,
-  "fuel": 3.435747175494885,
+  "clothing": 3.7641151703324374,
+  "fuel": 3.3160883948213233,
   "games_of_chance": 1.0,
-  "general_merchandise": 0.247876945059183,
-  "groceries": 1.604464271110499,
+  "general_merchandise": 0.24730698904160403,
+  "groceries": 1.593707163279834,
   "health_services": 1.0,
-  "household_goods": 0.06983959412776057,
+  "household_goods": 0.07014064171366959,
   "personal_care": 1.0,
   "pets": 0.02,
-  "pharmacy": 0.41304567612145754,
+  "pharmacy": 0.38249907252852033,
   "recreation_goods": 0.02,
   "recreation_services": 1.0,
-  "restaurants": 1.4008581135927132,
+  "restaurants": 1.4026690641057156,
   "tobacco": 1.0,
   "vehicle_service": 1.0
  },
  "operator_pull": {
-  "niagara_parks": 6.138337426575914
+  "niagara_parks": 7.847541857628445
  },
  "operator_revenue": {
-  "casino": 522274688.0,
-  "niagara_parks": 129848671.0,
+  "casino": 526727722.0,
+  "niagara_parks": 129848938.0,
   "targets": {
    "casino": 550000000.0,
    "niagara_parks": 129848000.0,
@@ -34,60 +34,60 @@
  },
  "sales_by_group": {
   "445": {
-   "after": 532211609.0,
-   "before": 538651040.0,
+   "after": 532232683.0,
+   "before": 531904064.0,
    "target": 531833926.0
   },
   "449": {
-   "after": 268903865.0,
-   "before": 269271537.0,
+   "after": 268902054.0,
+   "before": 269099197.0,
    "target": 269459230.0
   },
   "455": {
-   "after": 437988669.0,
-   "before": 439185463.0,
+   "after": 437612328.0,
+   "before": 438513711.0,
    "target": 438871932.0
   },
   "456": {
-   "after": 175553690.0,
-   "before": 173460787.0,
+   "after": 175561320.0,
+   "before": 172917153.0,
    "target": 175619457.0
   },
   "457": {
-   "after": 201230037.0,
-   "before": 202094472.0,
+   "after": 201230146.0,
+   "before": 198633439.0,
    "target": 201282991.0
   },
   "458": {
-   "after": 107749119.0,
-   "before": 108120263.0,
+   "after": 107747080.0,
+   "before": 111209457.0,
    "target": 107775746.0
   },
   "459": {
-   "after": 244592273.0,
-   "before": 246277566.0,
+   "after": 246774104.0,
+   "before": 246140080.0,
    "target": 310888215.0
   },
   "722": {
-   "after": 730239039.0,
-   "before": 729839125.0,
+   "after": 730238980.0,
+   "before": 730750459.0,
    "target": 730241134.0
   }
  },
  "tourist_capture": {
   "attractions": 1.0,
   "cannabis": 1.0,
-  "clothing": 0.4018550755895611,
-  "food_from_stores": 0.713404226952281,
-  "fuel": 0.4141214401220087,
+  "clothing": 0.3879825669947928,
+  "food_from_stores": 0.7168404146451646,
+  "fuel": 0.4219362677053796,
   "gaming": 1.0,
   "other_retail": 1.0,
   "parking": 1.0,
   "recreation": 1.0,
-  "restaurants": 0.7858020806627556,
+  "restaurants": 0.7852934708607251,
   "sightseeing": 1.0,
   "vehicle_rental": 1.0
  },
- "beta_fit": 0.6895615579560399,
+ "beta_fit": 0.6952443486079574,
  "beta_fit_source": "calibrate"
 }
