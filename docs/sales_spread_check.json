@@ -6,14 +6,14 @@
  "trades": {
   "722": {
    "label": "Restaurants, cafes and bars",
-   "n": 385,
+   "n": 379,
    "simulated": {
-    "p25": 327643,
-    "median": 556921,
-    "p75": 1078899,
-    "mean": 881950,
+    "p25": 305026,
+    "median": 527129,
+    "p75": 1001873,
+    "mean": 832699,
     "zero_sales": 0,
-    "total": 339550601
+    "total": 315593099
    },
    "statcan_ontario_small": {
     "p25": 213000.0,
@@ -21,21 +21,21 @@
     "p75": 992000.0,
     "mean": 769500.0
    },
-   "median_ratio": 1.15,
+   "median_ratio": 1.09,
    "judged": true,
-   "mean_ratio": 1.15,
+   "mean_ratio": 1.08,
    "pass": true
   },
   "445": {
    "label": "Food stores",
-   "n": 202,
+   "n": 199,
    "simulated": {
-    "p25": 147982,
-    "median": 270741,
-    "p75": 782498,
-    "mean": 883424,
+    "p25": 169759,
+    "median": 337017,
+    "p75": 831311,
+    "mean": 1075706,
     "zero_sales": 0,
-    "total": 178451561
+    "total": 214065581
    },
    "statcan_ontario_small": {
     "p25": 149000.0,
@@ -43,21 +43,21 @@
     "p75": 807000.0,
     "mean": 660600.0
    },
-   "median_ratio": 0.75,
+   "median_ratio": 0.94,
    "judged": true,
-   "mean_ratio": 1.34,
-   "pass": true
+   "mean_ratio": 1.63,
+   "pass": false
   },
   "812": {
    "label": "Personal services (hair, nails, spas)",
    "n": 158,
    "simulated": {
-    "p25": 141759,
-    "median": 201666,
-    "p75": 311619,
-    "mean": 256405,
+    "p25": 133218,
+    "median": 191019,
+    "p75": 305488,
+    "mean": 241527,
     "zero_sales": 0,
-    "total": 40512051
+    "total": 38161205
    },
    "statcan_ontario_small": {
     "p25": 50000.0,
@@ -65,21 +65,21 @@
     "p75": 191000.0,
     "mean": 203200.0
    },
-   "median_ratio": 2.4,
+   "median_ratio": 2.27,
    "judged": true,
-   "mean_ratio": 1.26,
+   "mean_ratio": 1.19,
    "pass": true
   },
   "811": {
    "label": "Vehicle repair",
    "n": 77,
    "simulated": {
-    "p25": 170961,
-    "median": 295856,
-    "p75": 415805,
-    "mean": 343954,
+    "p25": 167780,
+    "median": 265962,
+    "p75": 408346,
+    "mean": 367546,
     "zero_sales": 0,
-    "total": 26484484
+    "total": 28301046
    },
    "statcan_ontario_small": {
     "p25": 80000.0,
@@ -87,21 +87,21 @@
     "p75": 598000.0,
     "mean": 507500.0
    },
-   "median_ratio": 1.48,
+   "median_ratio": 1.33,
    "judged": true,
-   "mean_ratio": 0.68,
+   "mean_ratio": 0.72,
    "pass": true
   },
   "459": {
    "label": "Other retail (gifts, hobby, souvenirs)",
    "n": 98,
    "simulated": {
-    "p25": 416496,
-    "median": 867933,
-    "p75": 1527091,
-    "mean": 1300250,
+    "p25": 343859,
+    "median": 751234,
+    "p75": 1331716,
+    "mean": 1371755,
     "zero_sales": 3,
-    "total": 127424482
+    "total": 134432029
    },
    "statcan_ontario_small": {
     "p25": 91000.0,
@@ -109,21 +109,21 @@
     "p75": 739000.0,
     "mean": 599200.0
    },
-   "median_ratio": 3.43,
+   "median_ratio": 2.97,
    "judged": false,
-   "mean_ratio": 2.17,
+   "mean_ratio": 2.29,
    "pass": null
   },
   "458": {
    "label": "Clothing",
    "n": 17,
    "simulated": {
-    "p25": 1069124,
-    "median": 1394109,
-    "p75": 1748346,
-    "mean": 2204904,
+    "p25": 1302447,
+    "median": 1748171,
+    "p75": 2462160,
+    "mean": 2075479,
     "zero_sales": 0,
-    "total": 37483370
+    "total": 35283148
    },
    "statcan_ontario_small": {
     "p25": 86000.0,
@@ -131,9 +131,9 @@
     "p75": 569000.0,
     "mean": 499300.0
    },
-   "median_ratio": 6.34,
+   "median_ratio": 7.95,
    "judged": false,
-   "mean_ratio": 4.42,
+   "mean_ratio": 4.16,
    "pass": null
   }
  }

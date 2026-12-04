@@ -71,7 +71,7 @@ def nice_case(text: str) -> str:
 
 FORMAT_WEIGHT = {"charging_station": 0.02, "supermarket": 10, "wholesale": 10, "department_store": 6, "mall": 3, "convenience": 0.5,
                  "alcohol": 1.5, "wine": 0.8, "bakery": 0.4, "butcher": 0.4, "deli": 0.4, "greengrocer": 0.4,
-                 "confectionery": 0.3, "health_food": 0.4, "frozen_food": 0.4, "variety_store": 1.0,
+                 "confectionery": 0.3, "grocery": 1.5, "health_food": 0.4, "frozen_food": 0.4, "variety_store": 1.0,
                  "doityourself": 5, "hardware": 3, "furniture": 3, "appliance": 2, "electronics": 3,
                  "garden_centre": 2, "houseware": 1, "bed": 1, "lighting": 0.5, "paint": 0.5,
                  "mobile_phone": 0.2, "computer": 0.5, "telecommunication": 0.2,
@@ -239,8 +239,10 @@ def google_food_kind(t: str) -> tuple[str | None, str]:
     """Kind of business for a Google place type."""
     if any(w in t for w in ("bakery", "cake")):
         return "grocery_food", "bakery"
-    if "supermarket" in t or t == "grocery_store":
+    if "supermarket" in t:
         return "grocery_food", "supermarket"
+    if t == "grocery_store":
+        return "grocery_food", "grocery"             # a grocer: Google gives this to corner and ethnic grocers too
     if any(w in t for w in ("grocery", "market", "convenience", "deli")):
         return "grocery_food", "convenience"
     if any(w in t for w in ("cafe", "coffee", "tea", "ice_cream", "dessert", "juice", "donut")):
@@ -254,11 +256,44 @@ def google_food_kind(t: str) -> tuple[str | None, str]:
     return None, ""
 
 
-def _listed_by_name(rows: list[dict], name: str, lat: float, lon: float) -> bool:
-    """A business of the same name within 150 m."""
+SUPERMARKET_REVIEWS = 1000
+
+
+def _name_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def _google_review_counts() -> dict:
+    """Most Google reviews for each business name (data/google_places.json)."""
+    out = {}
+    for v in json.loads((DATA_DIR / "google_places.json").read_text()).values():
+        m = v.get("match") or {}
+        n = (m.get("displayName") or {}).get("text")
+        if n and m.get("userRatingCount"):
+            k = _name_key(n)
+            out[k] = max(out.get(k, 0), int(m["userRatingCount"]))
+    return out
+
+
+PLACE_WORDS = {"niagara", "fallsview", "chippawa", "lundys", "lundy's", "clifton", "falls", "the", "queen", "victoria", "stanley", "canada"}
+
+
+def _same_first_word(a: str, b: str) -> bool:
+    """Same first word, not a place name: "Patel Groceries" / "Patel Grocers & Convenience Mart Inc."."""
+    fa, fb = (a.lower().split() or [""])[0], (b.lower().split() or [""])[0]
+    return fa == fb and len(fa) >= 4 and fa not in PLACE_WORDS
+
+
+def _listed_by_name(rows: list[dict], name: str, lat: float, lon: float, cat: str | None = None) -> bool:
+    """A business of the same name within 150 m, or of the same first word and kind within 60 m."""
     from .backtest import same_business
     for r in rows:
-        if r["name"] and same_business(name, r["name"]) and _dist_m(lat, lon, np.array([r["lat"]]), np.array([r["lon"]]))[0] < 150:
+        if not r["name"]:
+            continue
+        d = _dist_m(lat, lon, np.array([r["lat"]]), np.array([r["lon"]]))[0]
+        if d < 150 and same_business(name, r["name"]):
+            return True
+        if d < 60 and cat and r["sim_category"] == cat and _same_first_word(name, r["name"]):
             return True
     return False
 
@@ -363,15 +398,15 @@ def build_businesses(pack: Pack, seed: int = 1) -> list[dict]:
         lat_c = sum(q[1] for q in l["ring"]) / len(l["ring"])
         lon_c = sum(q[0] for q in l["ring"]) / len(l["ring"])
         name = nice_case(re.sub(r"^.*\bO/A\s+", "", l["name"]))
-        if not in_city(lat_c, lon_c) or _listed_by_name(rows, name, lat_c, lon_c):
+        cat, tag = food_kind(t, name)
+        if not in_city(lat_c, lon_c) or _listed_by_name(rows, name, lat_c, lon_c, cat):
             continue
         # a big parcel (a Walmart lot) puts its centre far from the counter: same name inside the parcel is the same place
         from .backtest import same_business
         ring = l["ring"]
-        if any(r["name"] and same_business(name, r["name"])
+        if any(r["name"] and (same_business(name, r["name"]) or (r["sim_category"] == cat and _same_first_word(name, r["name"])))
                and points_in_ring(np.array([r["lon"]]), np.array([r["lat"]]), ring)[0] for r in rows):
             continue
-        cat, tag = food_kind(t, name)
         add("licence:" + t, name, cat, lat_c, lon_c, tag=tag)
         rows[-1]["address_hint"] = nice_case(l["address"])
 
@@ -389,6 +424,14 @@ def build_businesses(pack: Pack, seed: int = 1) -> list[dict]:
             continue
         add("google:nearby", name, cat, la, lo, tag=tag)
         rows[-1]["address_hint"] = street
+
+    # An unbranded shop tagged "supermarket" is usually a specialty or ethnic grocer (Patel Groceries, Swadesi Grocers):
+    # it keeps a supermarket's pull only when its Google review count is a supermarket's (the city's chain
+    # supermarkets have 1,000-3,500 reviews; Commisso's Fresh Foods 1,364). Third-party measured data.
+    reviews = _google_review_counts()
+    for r in rows:
+        if r.get("osm_tag") == "supermarket" and not r["brand"] and reviews.get(_name_key(r["name"]), 0) < SUPERMARKET_REVIEWS:
+            r["osm_tag"], r["format_weight"] = "grocery", FORMAT_WEIGHT["grocery"]
 
     # free sights: viewpoints and free gardens and spots on the map, plus big free parks it lacks
     free = json.loads((DATA_DIR / "free_sights.json").read_text())

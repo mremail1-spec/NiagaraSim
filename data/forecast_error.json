@@ -1,20 +1,21 @@
 {
  "_meta": {
-  "what": "How far a single site's forecast is likely to be off: each chain left out of the chain fit in turn and compared with its own published sales per store (nfprep.default_scenario forecast_error). From 9 chains, so a rough measure."
+  "what": "How far a single site's forecast is likely to be off: each chain left out of the chain fit in turn and compared with its own published sales per store (nfprep.default_scenario forecast_error). From 10 chains, so a rough measure."
  },
  "held_out_model_over_published": {
-  "Pizza Pizza": 0.649,
-  "The Keg": 0.35,
-  "Boston Pizza": 0.382,
-  "Tim Hortons": 0.315,
-  "A&W": 0.465,
-  "LCBO": 0.278,
-  "Dollarama": 0.098,
-  "Shoppers Drug Mart": 0.23,
-  "Canadian Tire": 2.358
+  "Pizza Pizza": 1.028,
+  "The Keg": 0.179,
+  "Boston Pizza": 0.551,
+  "Tim Hortons": 0.318,
+  "A&W": 0.448,
+  "LCBO": 0.186,
+  "Dollarama": 0.102,
+  "Shoppers Drug Mart": 0.276,
+  "Canadian Tire": 0.351,
+  "McDonald's": 0.177
  },
- "log_sd": 1.25,
- "p10_factor": 0.2,
- "p90_factor": 4.95,
- "chains": 9
+ "log_sd": 1.381,
+ "p10_factor": 0.17,
+ "p90_factor": 5.86,
+ "chains": 10
 }

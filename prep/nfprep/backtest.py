@@ -38,7 +38,11 @@ def norm(name: str) -> str:
 
 def same_business(a: str, b: str) -> bool:
     a, b = norm(a), norm(b)
-    return bool(a) and bool(b) and (a == b or a in b or b in a or difflib.SequenceMatcher(None, a, b).ratio() >= 0.7)
+    if not a or not b:
+        return False
+    sa, sb = a.replace(" ", ""), b.replace(" ", "")     # "No Frills" and "Joe & Cassy's NOFRILLS"
+    return (a == b or a in b or b in a or difflib.SequenceMatcher(None, a, b).ratio() >= 0.7
+            or (min(len(sa), len(sb)) >= 6 and (sa in sb or sb in sa)))
 
 
 def in_box(p: dict) -> bool:

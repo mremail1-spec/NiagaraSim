@@ -2,7 +2,7 @@
  "_meta": {
   "what": "Popularity from Google ratings and review counts: which shops people actually go to.",
   "source": "Google Places ratings and review counts (data/google_places.json, 2026-11 and 2026-12)",
-  "rated_businesses_used": 1204,
+  "rated_businesses_used": 1200,
   "rounds": 4
  },
  "by_kind_by_round": [
@@ -10,26 +10,26 @@
    "accommodation": {
     "rated": 98,
     "tourist_review_weight": 1.5,
-    "rank_match": 0.655,
+    "rank_match": 0.652,
     "log_sd": 1.46
    },
    "apparel": {
     "rated": 18,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.133,
-    "log_sd": 0.98
+    "rank_match": 0.276,
+    "log_sd": 1.04
    },
    "attraction": {
     "rated": 26,
     "tourist_review_weight": 24,
-    "rank_match": 0.271,
-    "log_sd": 2.28
+    "rank_match": 0.402,
+    "log_sd": 2.2
    },
    "auto_service": {
     "rated": 68,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.173,
-    "log_sd": 1.3
+    "rank_match": 0.259,
+    "log_sd": 1.25
    },
    "bank": {
     "rated": 14,
@@ -40,56 +40,56 @@
    "bar_pub": {
     "rated": 13,
     "tourist_review_weight": 0.25,
-    "rank_match": -0.022,
-    "log_sd": 1.68
+    "rank_match": 0.396,
+    "log_sd": 1.58
    },
    "cafe": {
-    "rated": 57,
+    "rated": 56,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.216,
-    "log_sd": 1.21
+    "rank_match": 0.207,
+    "log_sd": 1.23
    },
    "fast_food": {
     "rated": 112,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.22,
-    "log_sd": 1.29
+    "rank_match": 0.321,
+    "log_sd": 1.18
    },
    "fuel": {
     "rated": 25,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.421,
-    "log_sd": 1.45
+    "rank_match": 0.414,
+    "log_sd": 1.4
    },
    "general_merchandise": {
     "rated": 21,
     "tourist_review_weight": 24,
-    "rank_match": 0.608,
-    "log_sd": 1.41
+    "rank_match": 0.557,
+    "log_sd": 1.42
    },
    "grocery_food": {
-    "rated": 135,
+    "rated": 133,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.305,
+    "rank_match": 0.31,
     "log_sd": 1.6
    },
    "health": {
     "rated": 62,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.148,
-    "log_sd": 1.3
+    "rank_match": 0.113,
+    "log_sd": 1.31
    },
    "home_electronics": {
     "rated": 35,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.228,
-    "log_sd": 1.39
+    "rank_match": 0.333,
+    "log_sd": 1.3
    },
    "leisure_paid": {
     "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.02,
-    "log_sd": 1.92
+    "tourist_review_weight": 2,
+    "rank_match": 0.16,
+    "log_sd": 1.73
    },
    "office": {
     "rated": 16,
@@ -99,465 +99,45 @@
    },
    "parking": {
     "rated": 21,
-    "tourist_review_weight": 3,
-    "rank_match": -0.275,
-    "log_sd": 2.53
+    "tourist_review_weight": 2,
+    "rank_match": -0.057,
+    "log_sd": 2.63
    },
    "personal_services": {
     "rated": 105,
     "tourist_review_weight": 0.25,
-    "rank_match": -0.178,
+    "rank_match": -0.147,
     "log_sd": 1.17
    },
    "pharmacy": {
     "rated": 35,
-    "tourist_review_weight": 3,
-    "rank_match": 0.448,
-    "log_sd": 0.99
-   },
-   "restaurant": {
-    "rated": 197,
     "tourist_review_weight": 4,
-    "rank_match": 0.465,
-    "log_sd": 1.3
-   },
-   "retail_other": {
-    "rated": 38,
-    "tourist_review_weight": 24,
-    "rank_match": 0.033,
-    "log_sd": 2.64
-   },
-   "souvenir_gift": {
-    "rated": 20,
-    "tourist_review_weight": 0.25,
-    "rank_match": -0.32,
-    "log_sd": 1.99
-   },
-   "tobacco_cannabis": {
-    "rated": 15,
-    "tourist_review_weight": 24,
-    "rank_match": 0.089,
-    "log_sd": 1.19
-   },
-   "auto_dealer": {
-    "rated": 21,
-    "tourist_review_weight": 0.25,
-    "rank_match": -0.236,
-    "log_sd": 1.56
-   }
-  },
-  {
-   "accommodation": {
-    "rated": 98,
-    "tourist_review_weight": 1.5,
-    "rank_match": 0.655,
-    "log_sd": 1.46
-   },
-   "apparel": {
-    "rated": 18,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.62,
-    "log_sd": 0.68
-   },
-   "attraction": {
-    "rated": 26,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.678,
-    "log_sd": 2.0
-   },
-   "auto_service": {
-    "rated": 68,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.527,
-    "log_sd": 1.02
-   },
-   "bank": {
-    "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.178,
-    "log_sd": 1.0
-   },
-   "bar_pub": {
-    "rated": 13,
-    "tourist_review_weight": 24,
-    "rank_match": 0.522,
-    "log_sd": 1.43
-   },
-   "cafe": {
-    "rated": 57,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.47,
-    "log_sd": 1.03
-   },
-   "fast_food": {
-    "rated": 112,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.444,
-    "log_sd": 1.09
-   },
-   "fuel": {
-    "rated": 25,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.464,
-    "log_sd": 1.36
-   },
-   "general_merchandise": {
-    "rated": 21,
-    "tourist_review_weight": 24,
-    "rank_match": 0.714,
-    "log_sd": 1.16
-   },
-   "grocery_food": {
-    "rated": 135,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.574,
-    "log_sd": 1.37
-   },
-   "health": {
-    "rated": 62,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.621,
-    "log_sd": 0.99
-   },
-   "home_electronics": {
-    "rated": 35,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.432,
-    "log_sd": 1.1
-   },
-   "leisure_paid": {
-    "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.38,
-    "log_sd": 1.6
-   },
-   "office": {
-    "rated": 16,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.097,
-    "log_sd": 0.84
-   },
-   "parking": {
-    "rated": 21,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.274,
-    "log_sd": 2.21
-   },
-   "personal_services": {
-    "rated": 105,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.686,
-    "log_sd": 0.9
-   },
-   "pharmacy": {
-    "rated": 35,
-    "tourist_review_weight": 3,
-    "rank_match": 0.692,
-    "log_sd": 0.78
-   },
-   "restaurant": {
-    "rated": 197,
-    "tourist_review_weight": 24,
-    "rank_match": 0.756,
-    "log_sd": 1.05
-   },
-   "retail_other": {
-    "rated": 38,
-    "tourist_review_weight": 24,
-    "rank_match": 0.179,
-    "log_sd": 2.37
-   },
-   "souvenir_gift": {
-    "rated": 20,
-    "tourist_review_weight": 3,
-    "rank_match": 0.068,
-    "log_sd": 1.66
-   },
-   "tobacco_cannabis": {
-    "rated": 15,
-    "tourist_review_weight": 24,
-    "rank_match": 0.55,
-    "log_sd": 0.93
-   },
-   "auto_dealer": {
-    "rated": 21,
-    "tourist_review_weight": 0.25,
-    "rank_match": -0.236,
-    "log_sd": 1.56
-   }
-  },
-  {
-   "accommodation": {
-    "rated": 98,
-    "tourist_review_weight": 1.5,
-    "rank_match": 0.655,
-    "log_sd": 1.46
-   },
-   "apparel": {
-    "rated": 18,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.884,
-    "log_sd": 0.41
-   },
-   "attraction": {
-    "rated": 26,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.782,
-    "log_sd": 1.73
-   },
-   "auto_service": {
-    "rated": 68,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.781,
-    "log_sd": 0.79
-   },
-   "bank": {
-    "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.178,
-    "log_sd": 1.0
-   },
-   "bar_pub": {
-    "rated": 13,
-    "tourist_review_weight": 24,
-    "rank_match": 0.802,
-    "log_sd": 1.2
-   },
-   "cafe": {
-    "rated": 57,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.675,
-    "log_sd": 0.85
-   },
-   "fast_food": {
-    "rated": 112,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.616,
-    "log_sd": 0.93
-   },
-   "fuel": {
-    "rated": 25,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.529,
-    "log_sd": 1.3
-   },
-   "general_merchandise": {
-    "rated": 21,
-    "tourist_review_weight": 24,
-    "rank_match": 0.774,
-    "log_sd": 0.93
-   },
-   "grocery_food": {
-    "rated": 135,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.738,
-    "log_sd": 1.16
-   },
-   "health": {
-    "rated": 62,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.864,
-    "log_sd": 0.72
-   },
-   "home_electronics": {
-    "rated": 35,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.603,
-    "log_sd": 0.85
-   },
-   "leisure_paid": {
-    "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.538,
-    "log_sd": 1.32
-   },
-   "office": {
-    "rated": 16,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.097,
-    "log_sd": 0.84
-   },
-   "parking": {
-    "rated": 21,
-    "tourist_review_weight": 4,
-    "rank_match": 0.583,
-    "log_sd": 1.9
-   },
-   "personal_services": {
-    "rated": 105,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.867,
-    "log_sd": 0.67
-   },
-   "pharmacy": {
-    "rated": 35,
-    "tourist_review_weight": 2,
-    "rank_match": 0.804,
-    "log_sd": 0.62
-   },
-   "restaurant": {
-    "rated": 197,
-    "tourist_review_weight": 24,
-    "rank_match": 0.866,
-    "log_sd": 0.84
-   },
-   "retail_other": {
-    "rated": 38,
-    "tourist_review_weight": 24,
-    "rank_match": 0.241,
-    "log_sd": 2.11
-   },
-   "souvenir_gift": {
-    "rated": 20,
-    "tourist_review_weight": 24,
-    "rank_match": 0.579,
-    "log_sd": 1.35
-   },
-   "tobacco_cannabis": {
-    "rated": 15,
-    "tourist_review_weight": 24,
-    "rank_match": 0.896,
-    "log_sd": 0.71
-   },
-   "auto_dealer": {
-    "rated": 21,
-    "tourist_review_weight": 0.25,
-    "rank_match": -0.236,
-    "log_sd": 1.56
-   }
-  },
-  {
-   "accommodation": {
-    "rated": 98,
-    "tourist_review_weight": 1.5,
-    "rank_match": 0.655,
-    "log_sd": 1.46
-   },
-   "apparel": {
-    "rated": 18,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.965,
-    "log_sd": 0.23
-   },
-   "attraction": {
-    "rated": 26,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.828,
-    "log_sd": 1.47
-   },
-   "auto_service": {
-    "rated": 68,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.92,
-    "log_sd": 0.6
-   },
-   "bank": {
-    "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.178,
-    "log_sd": 1.0
-   },
-   "bar_pub": {
-    "rated": 13,
-    "tourist_review_weight": 24,
-    "rank_match": 0.852,
-    "log_sd": 1.01
-   },
-   "cafe": {
-    "rated": 57,
-    "tourist_review_weight": 0.5,
-    "rank_match": 0.79,
-    "log_sd": 0.7
-   },
-   "fast_food": {
-    "rated": 112,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.714,
-    "log_sd": 0.81
-   },
-   "fuel": {
-    "rated": 25,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.575,
-    "log_sd": 1.27
-   },
-   "general_merchandise": {
-    "rated": 21,
-    "tourist_review_weight": 24,
-    "rank_match": 0.864,
-    "log_sd": 0.74
-   },
-   "grocery_food": {
-    "rated": 135,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.819,
-    "log_sd": 0.99
-   },
-   "health": {
-    "rated": 62,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.94,
-    "log_sd": 0.51
-   },
-   "home_electronics": {
-    "rated": 35,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.737,
-    "log_sd": 0.63
-   },
-   "leisure_paid": {
-    "rated": 14,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.705,
-    "log_sd": 1.06
-   },
-   "office": {
-    "rated": 16,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.097,
-    "log_sd": 0.84
-   },
-   "parking": {
-    "rated": 21,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.782,
-    "log_sd": 1.61
-   },
-   "personal_services": {
-    "rated": 105,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.932,
-    "log_sd": 0.48
-   },
-   "pharmacy": {
-    "rated": 35,
-    "tourist_review_weight": 1.5,
-    "rank_match": 0.825,
-    "log_sd": 0.52
-   },
-   "restaurant": {
-    "rated": 197,
-    "tourist_review_weight": 24,
-    "rank_match": 0.921,
-    "log_sd": 0.67
-   },
-   "retail_other": {
-    "rated": 38,
-    "tourist_review_weight": 24,
-    "rank_match": 0.433,
-    "log_sd": 1.87
-   },
-   "souvenir_gift": {
-    "rated": 20,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.823,
+    "rank_match": 0.349,
     "log_sd": 1.08
    },
+   "restaurant": {
+    "rated": 196,
+    "tourist_review_weight": 4,
+    "rank_match": 0.459,
+    "log_sd": 1.29
+   },
+   "retail_other": {
+    "rated": 38,
+    "tourist_review_weight": 24,
+    "rank_match": 0.057,
+    "log_sd": 2.68
+   },
+   "souvenir_gift": {
+    "rated": 20,
+    "tourist_review_weight": 12,
+    "rank_match": -0.235,
+    "log_sd": 1.88
+   },
    "tobacco_cannabis": {
     "rated": 15,
     "tourist_review_weight": 24,
-    "rank_match": 0.957,
-    "log_sd": 0.55
+    "rank_match": 0.207,
+    "log_sd": 0.96
    },
    "auto_dealer": {
     "rated": 21,
@@ -570,26 +150,306 @@
    "accommodation": {
     "rated": 98,
     "tourist_review_weight": 1.5,
-    "rank_match": 0.655,
+    "rank_match": 0.652,
     "log_sd": 1.46
    },
    "apparel": {
     "rated": 18,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.988,
-    "log_sd": 0.15
+    "rank_match": 0.606,
+    "log_sd": 0.73
    },
    "attraction": {
     "rated": 26,
+    "tourist_review_weight": 24,
+    "rank_match": 0.778,
+    "log_sd": 1.91
+   },
+   "auto_service": {
+    "rated": 68,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.874,
-    "log_sd": 1.35
+    "rank_match": 0.595,
+    "log_sd": 0.99
+   },
+   "bank": {
+    "rated": 14,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.178,
+    "log_sd": 1.0
+   },
+   "bar_pub": {
+    "rated": 13,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.665,
+    "log_sd": 1.33
+   },
+   "cafe": {
+    "rated": 56,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.446,
+    "log_sd": 1.04
+   },
+   "fast_food": {
+    "rated": 112,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.603,
+    "log_sd": 0.95
+   },
+   "fuel": {
+    "rated": 25,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.515,
+    "log_sd": 1.2
+   },
+   "general_merchandise": {
+    "rated": 21,
+    "tourist_review_weight": 24,
+    "rank_match": 0.671,
+    "log_sd": 1.16
+   },
+   "grocery_food": {
+    "rated": 133,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.616,
+    "log_sd": 1.33
+   },
+   "health": {
+    "rated": 62,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.567,
+    "log_sd": 1.0
+   },
+   "home_electronics": {
+    "rated": 35,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.505,
+    "log_sd": 1.01
+   },
+   "leisure_paid": {
+    "rated": 14,
+    "tourist_review_weight": 0.5,
+    "rank_match": 0.442,
+    "log_sd": 1.4
+   },
+   "office": {
+    "rated": 16,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.097,
+    "log_sd": 0.84
+   },
+   "parking": {
+    "rated": 21,
+    "tourist_review_weight": 8,
+    "rank_match": 0.422,
+    "log_sd": 2.31
+   },
+   "personal_services": {
+    "rated": 105,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.715,
+    "log_sd": 0.89
+   },
+   "pharmacy": {
+    "rated": 35,
+    "tourist_review_weight": 6,
+    "rank_match": 0.564,
+    "log_sd": 0.81
+   },
+   "restaurant": {
+    "rated": 196,
+    "tourist_review_weight": 24,
+    "rank_match": 0.782,
+    "log_sd": 1.01
+   },
+   "retail_other": {
+    "rated": 38,
+    "tourist_review_weight": 24,
+    "rank_match": 0.153,
+    "log_sd": 2.36
+   },
+   "souvenir_gift": {
+    "rated": 20,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.236,
+    "log_sd": 1.56
+   },
+   "tobacco_cannabis": {
+    "rated": 15,
+    "tourist_review_weight": 24,
+    "rank_match": 0.693,
+    "log_sd": 0.67
+   },
+   "auto_dealer": {
+    "rated": 21,
+    "tourist_review_weight": 0.25,
+    "rank_match": -0.236,
+    "log_sd": 1.56
+   }
+  },
+  {
+   "accommodation": {
+    "rated": 98,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.652,
+    "log_sd": 1.46
+   },
+   "apparel": {
+    "rated": 18,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.889,
+    "log_sd": 0.49
+   },
+   "attraction": {
+    "rated": 26,
+    "tourist_review_weight": 24,
+    "rank_match": 0.849,
+    "log_sd": 1.63
+   },
+   "auto_service": {
+    "rated": 68,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.842,
+    "log_sd": 0.77
+   },
+   "bank": {
+    "rated": 14,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.178,
+    "log_sd": 1.0
+   },
+   "bar_pub": {
+    "rated": 13,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.802,
+    "log_sd": 1.11
+   },
+   "cafe": {
+    "rated": 56,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.662,
+    "log_sd": 0.85
+   },
+   "fast_food": {
+    "rated": 112,
+    "tourist_review_weight": 0.5,
+    "rank_match": 0.809,
+    "log_sd": 0.74
+   },
+   "fuel": {
+    "rated": 25,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.588,
+    "log_sd": 1.04
+   },
+   "general_merchandise": {
+    "rated": 21,
+    "tourist_review_weight": 24,
+    "rank_match": 0.771,
+    "log_sd": 0.93
+   },
+   "grocery_food": {
+    "rated": 133,
+    "tourist_review_weight": 1,
+    "rank_match": 0.803,
+    "log_sd": 1.08
+   },
+   "health": {
+    "rated": 62,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.849,
+    "log_sd": 0.73
+   },
+   "home_electronics": {
+    "rated": 35,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.644,
+    "log_sd": 0.76
+   },
+   "leisure_paid": {
+    "rated": 14,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.635,
+    "log_sd": 1.09
+   },
+   "office": {
+    "rated": 16,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.097,
+    "log_sd": 0.84
+   },
+   "parking": {
+    "rated": 21,
+    "tourist_review_weight": 4,
+    "rank_match": 0.573,
+    "log_sd": 2.02
+   },
+   "personal_services": {
+    "rated": 105,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.912,
+    "log_sd": 0.64
+   },
+   "pharmacy": {
+    "rated": 35,
+    "tourist_review_weight": 6,
+    "rank_match": 0.81,
+    "log_sd": 0.59
+   },
+   "restaurant": {
+    "rated": 196,
+    "tourist_review_weight": 24,
+    "rank_match": 0.907,
+    "log_sd": 0.79
+   },
+   "retail_other": {
+    "rated": 38,
+    "tourist_review_weight": 24,
+    "rank_match": 0.225,
+    "log_sd": 2.05
+   },
+   "souvenir_gift": {
+    "rated": 20,
+    "tourist_review_weight": 1,
+    "rank_match": 0.598,
+    "log_sd": 1.28
+   },
+   "tobacco_cannabis": {
+    "rated": 15,
+    "tourist_review_weight": 24,
+    "rank_match": 0.943,
+    "log_sd": 0.43
+   },
+   "auto_dealer": {
+    "rated": 21,
+    "tourist_review_weight": 0.25,
+    "rank_match": -0.236,
+    "log_sd": 1.56
+   }
+  },
+  {
+   "accommodation": {
+    "rated": 98,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.652,
+    "log_sd": 1.46
+   },
+   "apparel": {
+    "rated": 18,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.957,
+    "log_sd": 0.32
+   },
+   "attraction": {
+    "rated": 26,
+    "tourist_review_weight": 3,
+    "rank_match": 0.906,
+    "log_sd": 1.39
    },
    "auto_service": {
     "rated": 68,
     "tourist_review_weight": 0.25,
     "rank_match": 0.948,
-    "log_sd": 0.52
+    "log_sd": 0.59
    },
    "bank": {
     "rated": 14,
@@ -599,57 +459,57 @@
    },
    "bar_pub": {
     "rated": 13,
-    "tourist_review_weight": 24,
-    "rank_match": 0.857,
-    "log_sd": 0.93
+    "tourist_review_weight": 2,
+    "rank_match": 0.896,
+    "log_sd": 0.94
    },
    "cafe": {
-    "rated": 57,
-    "tourist_review_weight": 1,
-    "rank_match": 0.836,
-    "log_sd": 0.65
+    "rated": 56,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.815,
+    "log_sd": 0.72
    },
    "fast_food": {
     "rated": 112,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.76,
-    "log_sd": 0.75
+    "tourist_review_weight": 1,
+    "rank_match": 0.914,
+    "log_sd": 0.57
    },
    "fuel": {
     "rated": 25,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.575,
-    "log_sd": 1.26
+    "rank_match": 0.639,
+    "log_sd": 0.93
    },
    "general_merchandise": {
     "rated": 21,
     "tourist_review_weight": 24,
-    "rank_match": 0.886,
-    "log_sd": 0.65
+    "rank_match": 0.887,
+    "log_sd": 0.72
    },
    "grocery_food": {
-    "rated": 135,
-    "tourist_review_weight": 0.25,
-    "rank_match": 0.836,
-    "log_sd": 0.93
+    "rated": 133,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.887,
+    "log_sd": 0.85
    },
    "health": {
     "rated": 62,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.956,
-    "log_sd": 0.41
+    "rank_match": 0.942,
+    "log_sd": 0.5
    },
    "home_electronics": {
     "rated": 35,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.785,
-    "log_sd": 0.54
+    "rank_match": 0.815,
+    "log_sd": 0.57
    },
    "leisure_paid": {
     "rated": 14,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.864,
-    "log_sd": 0.95
+    "rank_match": 0.802,
+    "log_sd": 0.82
    },
    "office": {
     "rated": 16,
@@ -659,45 +519,185 @@
    },
    "parking": {
     "rated": 21,
-    "tourist_review_weight": 4,
-    "rank_match": 0.788,
-    "log_sd": 1.49
+    "tourist_review_weight": 2,
+    "rank_match": 0.629,
+    "log_sd": 1.74
    },
    "personal_services": {
     "rated": 105,
     "tourist_review_weight": 0.25,
-    "rank_match": 0.943,
-    "log_sd": 0.41
+    "rank_match": 0.97,
+    "log_sd": 0.44
    },
    "pharmacy": {
     "rated": 35,
-    "tourist_review_weight": 1,
-    "rank_match": 0.843,
-    "log_sd": 0.48
+    "tourist_review_weight": 6,
+    "rank_match": 0.931,
+    "log_sd": 0.42
    },
    "restaurant": {
-    "rated": 197,
+    "rated": 196,
     "tourist_review_weight": 24,
-    "rank_match": 0.94,
+    "rank_match": 0.965,
     "log_sd": 0.61
    },
    "retail_other": {
     "rated": 38,
     "tourist_review_weight": 24,
-    "rank_match": 0.5,
+    "rank_match": 0.415,
     "log_sd": 1.76
    },
    "souvenir_gift": {
     "rated": 20,
+    "tourist_review_weight": 2,
+    "rank_match": 0.788,
+    "log_sd": 1.02
+   },
+   "tobacco_cannabis": {
+    "rated": 15,
+    "tourist_review_weight": 24,
+    "rank_match": 0.986,
+    "log_sd": 0.24
+   },
+   "auto_dealer": {
+    "rated": 21,
+    "tourist_review_weight": 0.25,
+    "rank_match": -0.236,
+    "log_sd": 1.56
+   }
+  },
+  {
+   "accommodation": {
+    "rated": 98,
     "tourist_review_weight": 1.5,
-    "rank_match": 0.853,
-    "log_sd": 0.97
+    "rank_match": 0.652,
+    "log_sd": 1.46
+   },
+   "apparel": {
+    "rated": 18,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.973,
+    "log_sd": 0.24
+   },
+   "attraction": {
+    "rated": 26,
+    "tourist_review_weight": 1,
+    "rank_match": 0.915,
+    "log_sd": 1.28
+   },
+   "auto_service": {
+    "rated": 68,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.971,
+    "log_sd": 0.51
+   },
+   "bank": {
+    "rated": 14,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.178,
+    "log_sd": 1.0
+   },
+   "bar_pub": {
+    "rated": 13,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.912,
+    "log_sd": 0.86
+   },
+   "cafe": {
+    "rated": 56,
+    "tourist_review_weight": 0.5,
+    "rank_match": 0.855,
+    "log_sd": 0.65
+   },
+   "fast_food": {
+    "rated": 112,
+    "tourist_review_weight": 2,
+    "rank_match": 0.947,
+    "log_sd": 0.49
+   },
+   "fuel": {
+    "rated": 25,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.661,
+    "log_sd": 0.88
+   },
+   "general_merchandise": {
+    "rated": 21,
+    "tourist_review_weight": 24,
+    "rank_match": 0.916,
+    "log_sd": 0.64
+   },
+   "grocery_food": {
+    "rated": 133,
+    "tourist_review_weight": 1.5,
+    "rank_match": 0.909,
+    "log_sd": 0.76
+   },
+   "health": {
+    "rated": 62,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.961,
+    "log_sd": 0.41
+   },
+   "home_electronics": {
+    "rated": 35,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.846,
+    "log_sd": 0.48
+   },
+   "leisure_paid": {
+    "rated": 14,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.859,
+    "log_sd": 0.7
+   },
+   "office": {
+    "rated": 16,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.097,
+    "log_sd": 0.84
+   },
+   "parking": {
+    "rated": 21,
+    "tourist_review_weight": 6,
+    "rank_match": 0.679,
+    "log_sd": 1.62
+   },
+   "personal_services": {
+    "rated": 105,
+    "tourist_review_weight": 0.25,
+    "rank_match": 0.983,
+    "log_sd": 0.35
+   },
+   "pharmacy": {
+    "rated": 35,
+    "tourist_review_weight": 6,
+    "rank_match": 0.96,
+    "log_sd": 0.35
+   },
+   "restaurant": {
+    "rated": 196,
+    "tourist_review_weight": 24,
+    "rank_match": 0.978,
+    "log_sd": 0.53
+   },
+   "retail_other": {
+    "rated": 38,
+    "tourist_review_weight": 24,
+    "rank_match": 0.508,
+    "log_sd": 1.64
+   },
+   "souvenir_gift": {
+    "rated": 20,
+    "tourist_review_weight": 2,
+    "rank_match": 0.863,
+    "log_sd": 0.91
    },
    "tobacco_cannabis": {
     "rated": 15,
     "tourist_review_weight": 24,
     "rank_match": 0.989,
-    "log_sd": 0.49
+    "log_sd": 0.16
    },
    "auto_dealer": {
     "rated": 21,
@@ -707,17 +707,17 @@
    }
   }
  ],
- "rating_vs_pull_change_corr": 0.069,
+ "rating_vs_pull_change_corr": 0.077,
  "still_unexplained": [
   {
-   "name": "Tesla Supercharger",
-   "address": "3770 Montrose Rd",
-   "kind": "fuel",
-   "reviews": 245,
-   "rating": 4.6,
-   "pull_change": 1.0,
-   "reviews_vs_model": 110.39,
-   "tourist_share_model": 0.39
+   "name": "Canadian Niagara Hotels",
+   "address": "5685 Falls Avenue",
+   "kind": "accommodation",
+   "reviews": 27,
+   "rating": 3.6,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.0,
+   "tourist_share_model": 1.0
   },
   {
    "name": "ANGEL'S HIDEAWAY",
@@ -730,13 +730,23 @@
    "tourist_share_model": 1.0
   },
   {
+   "name": "Niagara City Cruises Group Booth",
+   "address": "5900 Niagara River Py",
+   "kind": "retail_other",
+   "reviews": 16362,
+   "rating": 4.8,
+   "pull_change": 4.0,
+   "reviews_vs_model": 65.17,
+   "tourist_share_model": 0.28
+  },
+  {
    "name": "Great Wolf Lodge",
    "address": "3950 victoria Avenue",
    "kind": "parking",
    "reviews": 14877,
    "rating": 4.4,
    "pull_change": 4.0,
-   "reviews_vs_model": 72.41,
+   "reviews_vs_model": 62.54,
    "tourist_share_model": 1.0
   },
   {
@@ -746,8 +756,18 @@
    "reviews": 18874,
    "rating": 4.6,
    "pull_change": 4.0,
-   "reviews_vs_model": 61.17,
-   "tourist_share_model": 0.29
+   "reviews_vs_model": 56.85,
+   "tourist_share_model": 0.28
+  },
+  {
+   "name": "Easy Parking Niagara Falls – Fallsview Boulevard",
+   "address": "6170 Fallsview Boulevard",
+   "kind": "parking",
+   "reviews": 8,
+   "rating": 3.1,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.02,
+   "tourist_share_model": 1.0
   },
   {
    "name": "Nigara City Cruises Ticket Booth",
@@ -756,38 +776,28 @@
    "reviews": 16362,
    "rating": 4.8,
    "pull_change": 4.0,
-   "reviews_vs_model": 42.81,
-   "tourist_share_model": 0.29
+   "reviews_vs_model": 46.22,
+   "tourist_share_model": 0.28
   },
   {
-   "name": "Niagara City Cruises Group Booth",
-   "address": "5900 Niagara River Py",
-   "kind": "retail_other",
-   "reviews": 16362,
-   "rating": 4.8,
+   "name": "Tesla Supercharger",
+   "address": "3770 Montrose Rd",
+   "kind": "fuel",
+   "reviews": 245,
+   "rating": 4.6,
    "pull_change": 4.0,
-   "reviews_vs_model": 42.2,
-   "tourist_share_model": 0.29
+   "reviews_vs_model": 33.97,
+   "tourist_share_model": 0.4
   },
   {
-   "name": "RIVERVIEW PARADISE",
-   "address": "5127 River Rd",
-   "kind": "accommodation",
-   "reviews": 5,
-   "rating": 5.0,
+   "name": "Global Pet Foods",
+   "address": "3643-3739 Portage Rd",
+   "kind": "retail_other",
+   "reviews": 77,
+   "rating": 4.7,
    "pull_change": 0.25,
    "reviews_vs_model": 0.03,
-   "tourist_share_model": 1.0
-  },
-  {
-   "name": "Pizza Pizza",
-   "address": "5619 Stanley Av",
-   "kind": "fast_food",
-   "reviews": 8,
-   "rating": 2.9,
-   "pull_change": 0.28,
-   "reviews_vs_model": 0.03,
-   "tourist_share_model": 0.79
+   "tourist_share_model": 0.18
   },
   {
    "name": "Olympic Motors (on) Ii Corporation -o/a Olympic Hyundai Niagara Falls",
@@ -800,41 +810,11 @@
    "tourist_share_model": 0.0
   },
   {
-   "name": "Falls Manor Motel",
-   "address": "7104 Lundy's Ln",
+   "name": "RIVERVIEW PARADISE",
+   "address": "5127 River Rd",
    "kind": "accommodation",
-   "reviews": 2228,
-   "rating": 4.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 25.56,
-   "tourist_share_model": 1.0
-  },
-  {
-   "name": "Falls Manor Resort",
-   "address": "7104 Lundys Lane",
-   "kind": "accommodation",
-   "reviews": 2228,
-   "rating": 4.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 25.56,
-   "tourist_share_model": 1.0
-  },
-  {
-   "name": "Money Mart",
-   "address": "5885 Ferry Street",
-   "kind": "retail_other",
-   "reviews": 533,
-   "rating": 4.8,
-   "pull_change": 1.0,
-   "reviews_vs_model": 25.5,
-   "tourist_share_model": 0.24
-  },
-  {
-   "name": "Canadian Niagara Hotels",
-   "address": "5685 Falls Avenue",
-   "kind": "accommodation",
-   "reviews": 27,
-   "rating": 3.6,
+   "reviews": 5,
+   "rating": 5.0,
    "pull_change": 0.25,
    "reviews_vs_model": 0.04,
    "tourist_share_model": 1.0
@@ -860,24 +840,24 @@
    "tourist_share_model": 1.0
   },
   {
-   "name": "Bulk Barn",
-   "address": "7481 Oakwood Dr",
-   "kind": "grocery_food",
-   "reviews": 56,
-   "rating": 4.3,
-   "pull_change": 0.43,
-   "reviews_vs_model": 0.04,
-   "tourist_share_model": 0.29
+   "name": "Falls Manor Motel",
+   "address": "7104 Lundy's Ln",
+   "kind": "accommodation",
+   "reviews": 2228,
+   "rating": 4.5,
+   "pull_change": 4.0,
+   "reviews_vs_model": 22.54,
+   "tourist_share_model": 1.0
   },
   {
-   "name": "Batl",
-   "address": "4431-4455 Queen St",
-   "kind": "grocery_food",
-   "reviews": 1764,
-   "rating": 4.9,
+   "name": "Falls Manor Resort",
+   "address": "7104 Lundys Lane",
+   "kind": "accommodation",
+   "reviews": 2228,
+   "rating": 4.5,
    "pull_change": 4.0,
-   "reviews_vs_model": 22.95,
-   "tourist_share_model": 0.25
+   "reviews_vs_model": 22.54,
+   "tourist_share_model": 1.0
   },
   {
    "name": "Niagara City Cruises Ticket Kiosks",
@@ -886,18 +866,8 @@
    "reviews": 16362,
    "rating": 4.8,
    "pull_change": 4.0,
-   "reviews_vs_model": 20.6,
-   "tourist_share_model": 0.29
-  },
-  {
-   "name": "Sterling Inn",
-   "address": "5191 Magdalen Street",
-   "kind": "accommodation",
-   "reviews": 2445,
-   "rating": 4.6,
-   "pull_change": 4.0,
-   "reviews_vs_model": 20.31,
-   "tourist_share_model": 1.0
+   "reviews_vs_model": 21.45,
+   "tourist_share_model": 0.28
   },
   {
    "name": "Incline Railway",
@@ -910,24 +880,54 @@
    "tourist_share_model": 0.94
   },
   {
-   "name": "Niagara Speedway tickets",
-   "address": "5771 Victoria Av",
-   "kind": "retail_other",
-   "reviews": 5947,
-   "rating": 4.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 18.9,
-   "tourist_share_model": 0.3
+   "name": "Luxe Lines",
+   "address": "6150 Valley Way #106",
+   "kind": "cafe",
+   "reviews": 9,
+   "rating": 5.0,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.05,
+   "tourist_share_model": 0.64
   },
   {
-   "name": "Battle Ground Hotel Museum",
-   "address": "6151 Lundys Lane",
-   "kind": "attraction",
-   "reviews": 8,
-   "rating": 4.4,
+   "name": "Bulk Barn",
+   "address": "7481 Oakwood Dr",
+   "kind": "grocery_food",
+   "reviews": 56,
+   "rating": 4.3,
    "pull_change": 0.25,
-   "reviews_vs_model": 0.06,
-   "tourist_share_model": 0.92
+   "reviews_vs_model": 0.05,
+   "tourist_share_model": 0.2
+  },
+  {
+   "name": "Batl",
+   "address": "4431-4455 Queen St",
+   "kind": "grocery_food",
+   "reviews": 1764,
+   "rating": 4.9,
+   "pull_change": 4.0,
+   "reviews_vs_model": 19.92,
+   "tourist_share_model": 0.19
+  },
+  {
+   "name": "Sterling Inn",
+   "address": "5191 Magdalen Street",
+   "kind": "accommodation",
+   "reviews": 2445,
+   "rating": 4.6,
+   "pull_change": 4.0,
+   "reviews_vs_model": 17.9,
+   "tourist_share_model": 1.0
+  },
+  {
+   "name": "Mandarin",
+   "address": "7555 Montrose Road",
+   "kind": "restaurant",
+   "reviews": 33745,
+   "rating": 4.9,
+   "pull_change": 4.0,
+   "reviews_vs_model": 16.9,
+   "tourist_share_model": 0.86
   },
   {
    "name": "1904 Bar",
@@ -937,7 +937,7 @@
    "rating": 4.8,
    "pull_change": 0.25,
    "reviews_vs_model": 0.06,
-   "tourist_share_model": 0.87
+   "tourist_share_model": 0.86
   },
   {
    "name": "ADEMOY AFRICA GROCERY STORE",
@@ -947,77 +947,17 @@
    "rating": 4.5,
    "pull_change": 0.25,
    "reviews_vs_model": 0.06,
+   "tourist_share_model": 0.22
+  },
+  {
+   "name": "Niagara Speedway tickets",
+   "address": "5771 Victoria Av",
+   "kind": "retail_other",
+   "reviews": 5947,
+   "rating": 4.5,
+   "pull_change": 4.0,
+   "reviews_vs_model": 16.0,
    "tourist_share_model": 0.29
-  },
-  {
-   "name": "Pizza Hut",
-   "address": "5905 Victoria Av",
-   "kind": "restaurant",
-   "reviews": 131,
-   "rating": 2.8,
-   "pull_change": 1.0,
-   "reviews_vs_model": 0.06,
-   "tourist_share_model": 0.9
-  },
-  {
-   "name": "Great Room",
-   "address": "6755 Fallsview Bv",
-   "kind": "restaurant",
-   "reviews": 10,
-   "rating": 4.9,
-   "pull_change": 0.25,
-   "reviews_vs_model": 0.06,
-   "tourist_share_model": 0.75
-  },
-  {
-   "name": "Niagara Lodge & Suites",
-   "address": "7720 Lundys Lane",
-   "kind": "accommodation",
-   "reviews": 1408,
-   "rating": 2.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 15.74,
-   "tourist_share_model": 1.0
-  },
-  {
-   "name": "Dollar Tree",
-   "address": "6840 McLeod Rd",
-   "kind": "grocery_food",
-   "reviews": 173,
-   "rating": 4.2,
-   "pull_change": 1.0,
-   "reviews_vs_model": 15.54,
-   "tourist_share_model": 0.14
-  },
-  {
-   "name": "Niagara Falls Supercharger",
-   "address": "6767-6847 Morrison St",
-   "kind": "fuel",
-   "reviews": 23,
-   "rating": 4.7,
-   "pull_change": 1.0,
-   "reviews_vs_model": 15.35,
-   "tourist_share_model": 0.42
-  },
-  {
-   "name": "Hershey's Chocolate World",
-   "address": "5685 Falls Avenue",
-   "kind": "souvenir_gift",
-   "reviews": 3452,
-   "rating": 4.3,
-   "pull_change": 4.0,
-   "reviews_vs_model": 15.01,
-   "tourist_share_model": 1.0
-  },
-  {
-   "name": "Oakes Hotel Parking",
-   "address": "6546 Fallsview Bv",
-   "kind": "parking",
-   "reviews": 5201,
-   "rating": 3.4,
-   "pull_change": 4.0,
-   "reviews_vs_model": 14.69,
-   "tourist_share_model": 1.0
   },
   {
    "name": "The Craig House",
@@ -1030,24 +970,14 @@
    "tourist_share_model": 1.0
   },
   {
-   "name": "Duck Tank",
-   "address": "4967 Clifton Hl",
-   "kind": "leisure_paid",
+   "name": "Battle Ground Hotel Museum",
+   "address": "6151 Lundys Lane",
+   "kind": "attraction",
    "reviews": 8,
-   "rating": 3.3,
+   "rating": 4.4,
    "pull_change": 0.25,
    "reviews_vs_model": 0.07,
-   "tourist_share_model": 0.86
-  },
-  {
-   "name": "Goodwill",
-   "address": "6767-6847 Morrison St",
-   "kind": "retail_other",
-   "reviews": 211,
-   "rating": 3.9,
-   "pull_change": 0.25,
-   "reviews_vs_model": 0.07,
-   "tourist_share_model": 0.22
+   "tourist_share_model": 0.91
   },
   {
    "name": "Cardinal Kia",
@@ -1060,13 +990,13 @@
    "tourist_share_model": 0.0
   },
   {
-   "name": "Comfort Hotel",
-   "address": "5700 Stanley Avenue",
+   "name": "Niagara Lodge & Suites",
+   "address": "7720 Lundys Lane",
    "kind": "accommodation",
-   "reviews": 1118,
-   "rating": 3.4,
-   "pull_change": 0.25,
-   "reviews_vs_model": 0.08,
+   "reviews": 1408,
+   "rating": 2.5,
+   "pull_change": 4.0,
+   "reviews_vs_model": 13.72,
    "tourist_share_model": 1.0
   },
   {
@@ -1075,19 +1005,29 @@
    "kind": "bank",
    "reviews": 5,
    "rating": 2.8,
-   "pull_change": 1.0,
+   "pull_change": 0.25,
    "reviews_vs_model": 0.08,
    "tourist_share_model": 0.0
   },
   {
-   "name": "Player's Bar & Grill",
-   "address": "8201-8209 Lundy's Ln",
+   "name": "Pizza Pizza",
+   "address": "5619 Stanley Av",
+   "kind": "fast_food",
+   "reviews": 8,
+   "rating": 2.9,
+   "pull_change": 0.23,
+   "reviews_vs_model": 0.08,
+   "tourist_share_model": 0.7
+  },
+  {
+   "name": "Chinmaya Mission Niagara ( Canada)",
+   "address": "5743 Valley Wy",
    "kind": "restaurant",
-   "reviews": 12,
-   "rating": 2.6,
+   "reviews": 13,
+   "rating": 4.8,
    "pull_change": 0.25,
    "reviews_vs_model": 0.08,
-   "tourist_share_model": 0.72
+   "tourist_share_model": 0.55
   },
   {
    "name": "Rust Check",
@@ -1110,64 +1050,54 @@
    "tourist_share_model": 0.0
   },
   {
-   "name": "Crumbl Cookies",
-   "address": "5846 Drummond Rd",
-   "kind": "grocery_food",
-   "reviews": 1456,
-   "rating": 4.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 11.28,
-   "tourist_share_model": 0.24
-  },
-  {
    "name": "The Niagara SkyWheel",
    "address": "4950 Clifton Hill",
    "kind": "attraction",
    "reviews": 18865,
    "rating": 4.6,
    "pull_change": 4.0,
-   "reviews_vs_model": 11.16,
-   "tourist_share_model": 0.95
+   "reviews_vs_model": 11.4,
+   "tourist_share_model": 0.94
   },
   {
-   "name": "The Falls Hotel",
-   "address": "5657 Victoria Av",
-   "kind": "accommodation",
-   "reviews": 1340,
-   "rating": 3.2,
-   "pull_change": 4.0,
-   "reviews_vs_model": 11.13,
-   "tourist_share_model": 1.0
-  },
-  {
-   "name": "Bell",
-   "address": "7885 McLeod Rd",
-   "kind": "retail_other",
-   "reviews": 775,
-   "rating": 4.7,
-   "pull_change": 1.0,
-   "reviews_vs_model": 11.08,
-   "tourist_share_model": 0.21
-  },
-  {
-   "name": "Luxe Lines",
-   "address": "6150 Valley Way #106",
-   "kind": "cafe",
-   "reviews": 9,
-   "rating": 5.0,
+   "name": "High Tech Auto Repair",
+   "address": "5552 George Street",
+   "kind": "auto_service",
+   "reviews": 5,
+   "rating": 4.6,
    "pull_change": 0.25,
-   "reviews_vs_model": 0.1,
-   "tourist_share_model": 0.53
+   "reviews_vs_model": 0.09,
+   "tourist_share_model": 0.0
   },
   {
-   "name": "INS Market",
-   "address": "6380 Fallsview Bv",
-   "kind": "grocery_food",
-   "reviews": 16,
-   "rating": 3.5,
-   "pull_change": 1.0,
-   "reviews_vs_model": 0.1,
-   "tourist_share_model": 0.4
+   "name": "Great Room",
+   "address": "6755 Fallsview Bv",
+   "kind": "restaurant",
+   "reviews": 10,
+   "rating": 4.9,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.09,
+   "tourist_share_model": 0.7
+  },
+  {
+   "name": "Taco  N Tequila",
+   "address": "6405 Stanley Av",
+   "kind": "fast_food",
+   "reviews": 10659,
+   "rating": 4.7,
+   "pull_change": 4.0,
+   "reviews_vs_model": 10.82,
+   "tourist_share_model": 0.91
+  },
+  {
+   "name": "Oakes Hotel Parking",
+   "address": "6546 Fallsview Bv",
+   "kind": "parking",
+   "reviews": 5201,
+   "rating": 3.4,
+   "pull_change": 4.0,
+   "reviews_vs_model": 10.73,
+   "tourist_share_model": 1.0
   },
   {
    "name": "Adda Kitchen",
@@ -1177,7 +1107,37 @@
    "rating": 3.8,
    "pull_change": 0.25,
    "reviews_vs_model": 0.1,
-   "tourist_share_model": 0.73
+   "tourist_share_model": 0.72
+  },
+  {
+   "name": "Hershey's Chocolate World",
+   "address": "5685 Falls Avenue",
+   "kind": "souvenir_gift",
+   "reviews": 3452,
+   "rating": 4.3,
+   "pull_change": 4.0,
+   "reviews_vs_model": 9.11,
+   "tourist_share_model": 1.0
+  },
+  {
+   "name": "Maple Haven",
+   "address": "7770 Lundys Lane",
+   "kind": "accommodation",
+   "reviews": 11,
+   "rating": 3.8,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.11,
+   "tourist_share_model": 1.0
+  },
+  {
+   "name": "Player's Bar & Grill",
+   "address": "8201-8209 Lundy's Ln",
+   "kind": "restaurant",
+   "reviews": 12,
+   "rating": 2.6,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.11,
+   "tourist_share_model": 0.66
   },
   {
    "name": "Secret Garden Gifts",
@@ -1186,18 +1146,8 @@
    "reviews": 1386,
    "rating": 4.1,
    "pull_change": 4.0,
-   "reviews_vs_model": 9.95,
+   "reviews_vs_model": 8.53,
    "tourist_share_model": 1.0
-  },
-  {
-   "name": "Taco  N Tequila",
-   "address": "6405 Stanley Av",
-   "kind": "fast_food",
-   "reviews": 10659,
-   "rating": 4.7,
-   "pull_change": 4.0,
-   "reviews_vs_model": 9.71,
-   "tourist_share_model": 0.91
   },
   {
    "name": "Skywheel",
@@ -1206,28 +1156,8 @@
    "reviews": 18865,
    "rating": 4.6,
    "pull_change": 4.0,
-   "reviews_vs_model": 9.68,
-   "tourist_share_model": 0.95
-  },
-  {
-   "name": "Mandarin",
-   "address": "7555 Montrose Road",
-   "kind": "restaurant",
-   "reviews": 33745,
-   "rating": 4.9,
-   "pull_change": 4.0,
-   "reviews_vs_model": 9.67,
-   "tourist_share_model": 0.86
-  },
-  {
-   "name": "Skyline Hotel",
-   "address": "4800 Bender Street",
-   "kind": "accommodation",
-   "reviews": 3801,
-   "rating": 3.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 9.43,
-   "tourist_share_model": 1.0
+   "reviews_vs_model": 8.4,
+   "tourist_share_model": 0.94
   },
   {
    "name": "AMBIANCE BY THE FALLS BED & BREAKFAST/COZY SUITE",
@@ -1236,8 +1166,38 @@
    "reviews": 49,
    "rating": 4.8,
    "pull_change": 0.25,
-   "reviews_vs_model": 0.11,
+   "reviews_vs_model": 0.12,
    "tourist_share_model": 1.0
+  },
+  {
+   "name": "2815811 Ontario Inc. O/a Straightline Auto Sales",
+   "address": "4874-4878 Bridge St",
+   "kind": "auto_dealer",
+   "reviews": 12,
+   "rating": 4.6,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.12,
+   "tourist_share_model": 0.0
+  },
+  {
+   "name": "Service Ontario",
+   "address": "6754-6788 Thorold Stone Rd",
+   "kind": "office",
+   "reviews": 471,
+   "rating": 3.2,
+   "pull_change": 4.0,
+   "reviews_vs_model": 7.94,
+   "tourist_share_model": 0.0
+  },
+  {
+   "name": "Bittersweet Symphony",
+   "address": "6240 Thorold Stone Rd",
+   "kind": "grocery_food",
+   "reviews": 947,
+   "rating": 4.8,
+   "pull_change": 4.0,
+   "reviews_vs_model": 7.84,
+   "tourist_share_model": 0.16
   },
   {
    "name": "Canadian Tire",
@@ -1246,28 +1206,18 @@
    "reviews": 67,
    "rating": 3.9,
    "pull_change": 1.0,
-   "reviews_vs_model": 0.11,
-   "tourist_share_model": 0.46
+   "reviews_vs_model": 0.13,
+   "tourist_share_model": 0.45
   },
   {
-   "name": "EB Games",
-   "address": "7190 Morrison Street",
-   "kind": "retail_other",
-   "reviews": 321,
-   "rating": 4.3,
-   "pull_change": 0.25,
-   "reviews_vs_model": 0.11,
-   "tourist_share_model": 0.23
-  },
-  {
-   "name": "Netherby Variety",
-   "address": "7600 Durliat Rd",
+   "name": "Wholesale Club",
+   "address": "5772 Main St",
    "kind": "grocery_food",
-   "reviews": 263,
-   "rating": 4.5,
-   "pull_change": 4.0,
-   "reviews_vs_model": 8.71,
-   "tourist_share_model": 0.31
+   "reviews": 266,
+   "rating": 4.2,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.13,
+   "tourist_share_model": 0.26
   },
   {
    "name": "CHEF OF INDIA INC.",
@@ -1276,7 +1226,17 @@
    "reviews": 2877,
    "rating": 4.0,
    "pull_change": 4.0,
-   "reviews_vs_model": 8.55,
+   "reviews_vs_model": 7.54,
+   "tourist_share_model": 1.0
+  },
+  {
+   "name": "Kings Inn",
+   "address": "5525 Ferry Street",
+   "kind": "accommodation",
+   "reviews": 736,
+   "rating": 4.2,
+   "pull_change": 4.0,
+   "reviews_vs_model": 7.45,
    "tourist_share_model": 1.0
   },
   {
@@ -1286,27 +1246,67 @@
    "reviews": 8,
    "rating": 4.4,
    "pull_change": 0.25,
-   "reviews_vs_model": 0.12,
+   "reviews_vs_model": 0.14,
    "tourist_share_model": 0.0
   },
   {
-   "name": "Easy Parking Niagara Falls – Convention Centre",
-   "address": "6737 Stanley Avenue",
-   "kind": "parking",
-   "reviews": 8,
-   "rating": 4.0,
+   "name": "Auto Credit Canada",
+   "address": "7960 Oakwood Drive",
+   "kind": "auto_dealer",
+   "reviews": 14,
+   "rating": 4.1,
    "pull_change": 0.25,
-   "reviews_vs_model": 0.12,
-   "tourist_share_model": 1.0
+   "reviews_vs_model": 0.14,
+   "tourist_share_model": 0.0
   },
   {
-   "name": "Easy Parking Niagara Falls – Fallsview Boulevard",
-   "address": "6170 Fallsview Boulevard",
-   "kind": "parking",
-   "reviews": 8,
-   "rating": 3.1,
+   "name": "Freedom Mobile",
+   "address": "4025 Dorchester Road",
+   "kind": "home_electronics",
+   "reviews": 484,
+   "rating": 4.7,
+   "pull_change": 4.0,
+   "reviews_vs_model": 7.11,
+   "tourist_share_model": 0.0
+  },
+  {
+   "name": "Lapennaco Liquidation Super Centre",
+   "address": "5515 Stanley Av",
+   "kind": "general_merchandise",
+   "reviews": 332,
+   "rating": 3.7,
    "pull_change": 0.25,
-   "reviews_vs_model": 0.12,
+   "reviews_vs_model": 0.15,
+   "tourist_share_model": 0.09
+  },
+  {
+   "name": "Pink Lotus Therapy",
+   "address": "4786 Queen Street",
+   "kind": "health",
+   "reviews": 5,
+   "rating": 5.0,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.15,
+   "tourist_share_model": 0.0
+  },
+  {
+   "name": "9015698 Canada Inc O/a Niagara Cars",
+   "address": "8688 Lundy's Ln",
+   "kind": "auto_dealer",
+   "reviews": 15,
+   "rating": 4.3,
+   "pull_change": 0.25,
+   "reviews_vs_model": 0.15,
+   "tourist_share_model": 0.0
+  },
+  {
+   "name": "Falcon Inn",
+   "address": "7865 Lundys Lane",
+   "kind": "accommodation",
+   "reviews": 421,
+   "rating": 2.8,
+   "pull_change": 4.0,
+   "reviews_vs_model": 6.63,
    "tourist_share_model": 1.0
   }
  ]

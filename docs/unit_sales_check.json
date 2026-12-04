@@ -3,12 +3,12 @@
   "what": "Model revenue of chain branches in Niagara Falls against the chains' published sales per location."
  },
  "summary": {
-  "median_ratio_model_to_published": 0.99,
+  "median_ratio_model_to_published": 1.0,
   "branches_above_brand_best": 1,
-  "site_error_log_sd": 0.034,
+  "site_error_log_sd": 0.024,
   "site_range_p10_p90": [
-   0.96,
-   1.04
+   0.97,
+   1.03
   ]
  },
  "brands": {
@@ -16,32 +16,28 @@
    "branches": [
     {
      "address": "5200 Robinson St",
-     "model_revenue": 1095305
+     "model_revenue": 785883
     },
     {
      "address": "4945 Clifton Hl",
-     "model_revenue": 773153
+     "model_revenue": 767030
     },
     {
      "address": "3643-3739 Portage Rd",
-     "model_revenue": 771073
+     "model_revenue": 960313
     },
     {
      "address": "5619 Stanley Av",
-     "model_revenue": 208371
+     "model_revenue": 157037
     },
     {
      "address": "6225 Lundy's Ln",
-     "model_revenue": 2001028
-    },
-    {
-     "address": "5200 Robinson St",
-     "model_revenue": 292443
+     "model_revenue": 4524299
     }
    ],
-   "model_median": 772113,
+   "model_median": 785883,
    "published_average": 789000,
-   "ratio": 0.98,
+   "ratio": 1.0,
    "above_brand_best_unit": 0,
    "source_quality": "company filing"
   },
@@ -49,14 +45,14 @@
    "branches": [
     {
      "address": "5950 Victoria Av",
-     "model_revenue": 11131514
+     "model_revenue": 10767662
     },
     {
      "address": "6455 Fallsview Bv",
-     "model_revenue": 2900981
+     "model_revenue": 3231766
     }
    ],
-   "model_median": 7016248,
+   "model_median": 6999714,
    "published_average": 7176000,
    "ratio": 0.98,
    "above_brand_best_unit": 0,
@@ -66,24 +62,20 @@
    "branches": [
     {
      "address": "4950 Clifton Hill",
-     "model_revenue": 11905391
+     "model_revenue": 13603708
     },
     {
      "address": "6962 Optimist Ln",
-     "model_revenue": 2444831
+     "model_revenue": 2418183
     },
     {
      "address": "8444 Lundy's Ln",
-     "model_revenue": 2499045
-    },
-    {
-     "address": "8444 Lundy's Ln",
-     "model_revenue": 758567
+     "model_revenue": 2432956
     }
    ],
-   "model_median": 2471938,
+   "model_median": 2432956,
    "published_average": 2505000,
-   "ratio": 0.99,
+   "ratio": 0.97,
    "above_brand_best_unit": 0,
    "source_quality": "filing sales / analyst count"
   },
@@ -91,86 +83,86 @@
    "branches": [
     {
      "address": "7307 Oakwood Dr",
-     "model_revenue": 431767
+     "model_revenue": 368904
     },
     {
      "address": "6948 McLeod Rd",
-     "model_revenue": 1036708
+     "model_revenue": 1135803
     },
     {
      "address": "8089 Portage Road",
-     "model_revenue": 664508
+     "model_revenue": 1130535
     },
     {
      "address": "7311 Pin Oak Dr",
-     "model_revenue": 1180958
+     "model_revenue": 929581
     },
     {
      "address": "5233 Stanley Av",
-     "model_revenue": 2283029
+     "model_revenue": 2668553
     },
     {
      "address": "6192 Lundy's Ln",
-     "model_revenue": 493045
+     "model_revenue": 477953
     },
     {
      "address": "6345 Niagara River Py",
-     "model_revenue": 2238036
+     "model_revenue": 3506910
     },
     {
      "address": "5687 Stanley Av",
-     "model_revenue": 1632783
+     "model_revenue": 1563550
     },
     {
      "address": "6380 Fallsview Bv",
-     "model_revenue": 1918075
+     "model_revenue": 2044516
     },
     {
      "address": "5551 Murray Street",
-     "model_revenue": 3968517
+     "model_revenue": 3988586
     },
     {
      "address": "8159 Lundy's Ln",
-     "model_revenue": 1988736
+     "model_revenue": 2280006
     },
     {
      "address": "3930 Montrose Rd",
-     "model_revenue": 795071
+     "model_revenue": 403910
     },
     {
      "address": "4835 Victoria Av",
-     "model_revenue": 2018627
+     "model_revenue": 1348302
     },
     {
      "address": "6907 Morrison St",
-     "model_revenue": 1198607
+     "model_revenue": 1076044
     },
     {
      "address": "6161 Thorold Stone Road",
-     "model_revenue": 532576
+     "model_revenue": 687362
     },
     {
      "address": "5470 Drummond Rd",
-     "model_revenue": 391799
+     "model_revenue": 247113
     },
     {
      "address": "5546 Portage Rd",
-     "model_revenue": 246580
+     "model_revenue": 310072
     },
     {
      "address": "6363 Lundy's Ln",
-     "model_revenue": 261633
+     "model_revenue": 239540
     },
     {
      "address": "7107 Kalar Rd #7",
-     "model_revenue": 526444
+     "model_revenue": 402821
     },
     {
      "address": "4950 Clifton Hl",
-     "model_revenue": 1205343
+     "model_revenue": 1582348
     }
    ],
-   "model_median": 1108833,
+   "model_median": 1103290,
    "published_average": 1117000,
    "ratio": 0.99,
    "above_brand_best_unit": 1,
@@ -180,16 +172,16 @@
    "branches": [
     {
      "address": "6980-7000 McLeod Rd",
-     "model_revenue": 1857675
+     "model_revenue": 1712240
     },
     {
      "address": "7665 Thorold Stone Rd",
-     "model_revenue": 1431600
+     "model_revenue": 1532341
     }
    ],
-   "model_median": 1644638,
+   "model_median": 1622290,
    "published_average": 1670000,
-   "ratio": 0.98,
+   "ratio": 0.97,
    "above_brand_best_unit": 0,
    "source_quality": "estimate from system sales and approximate count"
   },
@@ -197,22 +189,22 @@
    "branches": [
     {
      "address": "7481 Oakwood Dr",
-     "model_revenue": 11024762
+     "model_revenue": 7403270
     },
     {
      "address": "3714 Portage Rd",
-     "model_revenue": 6760375
+     "model_revenue": 10337682
     },
     {
      "address": "4694 Victoria Avenue",
-     "model_revenue": 2361775
+     "model_revenue": 5789929
     },
     {
      "address": "5389 Ferry Street",
-     "model_revenue": 36405220
+     "model_revenue": 70856010
     }
    ],
-   "model_median": 8892568,
+   "model_median": 8870476,
    "published_average": 8630000,
    "ratio": 1.03,
    "above_brand_best_unit": 0,
@@ -222,44 +214,40 @@
    "branches": [
     {
      "address": "7481 Oakwood Dr",
-     "model_revenue": 4083768
+     "model_revenue": 3931776
     },
     {
      "address": "7555 Montrose Road",
-     "model_revenue": 1459219
+     "model_revenue": 3377766
     },
     {
      "address": "7190 Morrison Street",
-     "model_revenue": 5736914
+     "model_revenue": 6089629
     },
     {
      "address": "5175 Victoria Av",
-     "model_revenue": 4046496
+     "model_revenue": 4101721
     },
     {
      "address": "6240 Lundy's Ln",
-     "model_revenue": 11368323
+     "model_revenue": 10724943
     },
     {
      "address": "6767-6847 Morrison St",
-     "model_revenue": 4712548
-    },
-    {
-     "address": "6767-6847 Morrison St",
-     "model_revenue": 1422516
+     "model_revenue": 4694624
     },
     {
      "address": "3463-3551 Portage Rd",
-     "model_revenue": 569802
+     "model_revenue": 979227
     },
     {
      "address": "3770 Montrose Road",
-     "model_revenue": 689793
+     "model_revenue": 955156
     }
    ],
-   "model_median": 4046496,
+   "model_median": 4016748,
    "published_average": 3970000,
-   "ratio": 1.02,
+   "ratio": 1.01,
    "above_brand_best_unit": 0,
    "source_quality": "company filing"
   },
@@ -267,24 +255,24 @@
    "branches": [
     {
      "address": "3643-3739 Portage Rd",
-     "model_revenue": 10094145
+     "model_revenue": 9769271
     },
     {
      "address": "5175 Victoria Avenue",
-     "model_revenue": 12903725
+     "model_revenue": 13626315
     },
     {
      "address": "5125 Montrose Road",
-     "model_revenue": 15355231
+     "model_revenue": 13482001
     },
     {
      "address": "6565 Lundys Lane",
-     "model_revenue": 41184633
+     "model_revenue": 31929020
     }
    ],
-   "model_median": 14129478,
+   "model_median": 13554158,
    "published_average": 12950000,
-   "ratio": 1.09,
+   "ratio": 1.05,
    "above_brand_best_unit": 0,
    "source_quality": "company filing"
   },
@@ -292,14 +280,43 @@
    "branches": [
     {
      "address": "7190 Morrison Street",
-     "model_revenue": 25224215
+     "model_revenue": 25134224
     }
    ],
-   "model_median": 25224215,
+   "model_median": 25134224,
    "published_average": 24800000,
-   "ratio": 1.02,
+   "ratio": 1.01,
    "above_brand_best_unit": 0,
    "source_quality": "company filing"
+  },
+  "McDonald's": {
+   "branches": [
+    {
+     "address": "7481 Oakwood Dr",
+     "model_revenue": 3523393
+    },
+    {
+     "address": "7275 Oakwood Drive",
+     "model_revenue": 1872820
+    },
+    {
+     "address": "5486 Stanley Avenue",
+     "model_revenue": 12224027
+    },
+    {
+     "address": "6348 Lundy's Lane",
+     "model_revenue": 8296139
+    },
+    {
+     "address": "6161 Thorold Stone Road",
+     "model_revenue": 4173976
+    }
+   ],
+   "model_median": 4173976,
+   "published_average": 4140000,
+   "ratio": 1.01,
+   "above_brand_best_unit": 0,
+   "source_quality": "trade research firm (Technomic) system sales over published restaurant count; lower bound"
   }
  }
 }
