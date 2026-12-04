@@ -1,0 +1,20 @@
+{
+ "_meta": {
+  "what": "Niagara Falls hotel rooms leased by the federal government (IRCC) to house asylum seekers, 2022-2025. These rooms count as occupied in hotel occupancy figures but bring no visitor spending: meals, services and security were provided under the contract. Yearly averages are estimates built from the dated counts below.",
+  "label": "Government figures (IRCC, Niagara Region) and press reports of them; the yearly averages are the project's own interpolation.",
+  "hotel_rooms_in_city": 16000,
+  "dated_counts": [
+   {"date": "2022-07", "rooms": 87, "hotels": 1, "source": "Niagara Region report COM 9-2023, Asylum Seekers Transferred to Niagara Falls (pub-niagararegion.escribemeetings.com, DocumentId=30317)"},
+   {"date": "2023-02", "rooms": 1800, "hotels": 9, "source": "Niagara Region report COM 9-2023"},
+   {"date": "2023-02-19", "rooms_occupied": 951, "source": "IRCC, quoted by CBC (cbc.ca/news/canada/niagara-falls-asylum-seekers-hotels-services-1.6759752); occupied rooms, fewer than the rooms leased"},
+   {"date": "2023-02 to 2024-02", "people": 5000, "average_stay_days": 113, "cost_per_person_day": 208, "total_cost": 115000000, "source": "IRCC answer to an order paper question, Global News 2024-03-26 (globalnews.ca/news/10384149); cost covers rooms, meals, services and security"},
+   {"date": "2024-03", "beds_in_use": 2018, "beds_leased": 2787, "source": "Niagara Falls Review 2024-04-01 (via search summary; one to six beds a room)"},
+   {"date": "2025-03-25", "rooms": 1367, "hotels": 6, "source": "press report via search summary: the most rooms leased of any Ontario city"},
+   {"date": "2025-09", "rooms": 0, "source": "IRCC, July 2025: federal funding for hotel rooms ends in September (CBC 1.7593668)"}
+  ],
+  "method": "Rooms leased, averaged over each calendar year: 2022 ramps from 87 (July) to about 1,800 (February 2023); 2023 falls from 1,800 to about 1,100 after Roxham Road closed (March 2023); 2024 about 1,100-1,400 (2,787 beds leased at about two beds a room); 2025 1,367 until wind-down by September. Low and high bound the yearly average."
+ },
+ "rooms_leased_yearly_average": {"2019": 0, "2020": 0, "2021": 0, "2022": 450, "2023": 1300, "2024": 1250, "2025": 950},
+ "low": {"2019": 0, "2020": 0, "2021": 0, "2022": 300, "2023": 950, "2024": 1000, "2025": 700},
+ "high": {"2019": 0, "2020": 0, "2021": 0, "2022": 700, "2023": 1800, "2024": 1400, "2025": 1100}
+}

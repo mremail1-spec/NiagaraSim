@@ -56,8 +56,24 @@ BASE_ENTRY = 0.09             # yearly openings as a share of businesses, in a n
 WAGE_LINKED_TO_MINIMUM = {"722": 0.6, "721": 0.5, "713": 0.5, "445": 0.5, "812": 0.4, "621": 0.15}
 
 
+# Hotel rooms leased for asylum seekers (2022-2025) count as occupied. Removing them from occupancy (cases
+# "rooms_leased_yearly_average", "low", "high") was tested against the employer counts and fitted worse (rms error
+# 0.087 against 0.080): left off. The guests also spent locally (groceries, phones), so they are not pure noise.
+ASYLUM_CASE = "none"
+
+
+def tourist_occupancy(cond: dict, y: str, case: str | None = None) -> float:
+    """Hotel occupancy from visitors only: rooms the federal government leased for asylum seekers (2022-2025) count
+    as occupied but bring no visitor spending (data/asylum_hotel_rooms.json; government figures)."""
+    case = case or ASYLUM_CASE
+    if case == "none":
+        return cond["hotel_occupancy"][y]
+    a = json.loads((DATA_DIR / "asylum_hotel_rooms.json").read_text())
+    return cond["hotel_occupancy"][y] - a[case].get(y, 0) / a["_meta"]["hotel_rooms_in_city"]
+
+
 def scenario(cond: dict, pop: dict, y: str) -> str:
-    v = cond["hotel_occupancy"][y] / cond["hotel_occupancy"]["2025"]
+    v = tourist_occupancy(cond, y) / tourist_occupancy(cond, "2025")
     us, ov = cond["us"][y], cond["overseas"][y]
     res = cond["resident"][y] * pop[y] / pop["2025"]
     dom = (v * sum(SHARE.values()) - us * SHARE["us"] - ov * SHARE["overseas"]) / SHARE["domestic"]
@@ -241,7 +257,7 @@ def main() -> dict:
     cats, b = city["sim_categories"], city["businesses"]
     keep = [i for i in range(len(b["name"])) if not b["external"][i] and b["employer"][i]]
     naics_all = [CATEGORY_NAICS.get(cats[c], "") for c in b["sim_category"]]
-    revenue = yearly_revenue(city_path, "city")
+    revenue = yearly_revenue(city_path, "city" if ASYLUM_CASE == "none" else "city_" + ASYLUM_CASE)
     rev = {y: v[keep] for y, v in revenue.items()}
     naics = [naics_all[i] for i in keep]
     rf = location_factors([b["lat"][i] for i in keep], [b["lon"][i] for i in keep])
