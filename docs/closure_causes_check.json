@@ -1,0 +1,2075 @@
+{
+ "_meta": {
+  "what": "Why did real Niagara Falls businesses close? Site evidence for every closure on record, against open businesses.",
+  "sources": "Google Places listing status (measured third-party, checked 2026-11); City of Niagara Falls building permits, zoning, planning applications and 2026 business licences (government data); court files (data/insolvency_cases.json)",
+  "limits": "Permits stop at 2023 and only current planning applications are published, so land evidence is a floor. Google lists closures it still knows about: old closures on demolished sites drop out of Google, so the closed sample under-counts land closures too. Undated: Google does not say when a place closed.",
+  "matched": 1663,
+  "unmatched_addresses": 346
+ },
+ "closed": {
+  "n": 100,
+  "land_evidence": 0.25,
+  "relet_now": 0.62,
+  "land_and_not_relet": 0.09
+ },
+ "open": {
+  "n": 1563,
+  "land_evidence": 0.111,
+  "relet_now": 0.615,
+  "land_and_not_relet": 0.05
+ },
+ "closed_tourist_zone": {
+  "n": 45,
+  "land_evidence": 0.333,
+  "relet_now": 0.711,
+  "land_and_not_relet": 0.089
+ },
+ "open_tourist_zone": {
+  "n": 430,
+  "land_evidence": 0.219,
+  "relet_now": 0.679,
+  "land_and_not_relet": 0.093
+ },
+ "closed_elsewhere": {
+  "n": 55,
+  "land_evidence": 0.182,
+  "relet_now": 0.545,
+  "land_and_not_relet": 0.091
+ },
+ "open_elsewhere": {
+  "n": 1133,
+  "land_evidence": 0.071,
+  "relet_now": 0.59,
+  "land_and_not_relet": 0.034
+ },
+ "closure_share_of_listings": {
+  "tourist_zone": 0.095,
+  "elsewhere": 0.046,
+  "on_land_evidence_sites": 0.126,
+  "other_sites": 0.051
+ },
+ "closed_by_site": {
+  "re-let: another business trades there now": 46,
+  "no evidence either way": 29,
+  "land evidence, but another business trades there now": 16,
+  "displaced: land evidence, nothing trading there now": 9
+ },
+ "closed_by_site_tourist_zone": {
+  "re-let: another business trades there now": 21,
+  "land evidence, but another business trades there now": 11,
+  "no evidence either way": 9,
+  "displaced: land evidence, nothing trading there now": 4
+ },
+ "open_by_site": {
+  "re-let: another business trades there now": 865,
+  "no evidence either way": 524,
+  "land evidence, but another business trades there now": 96,
+  "displaced: land evidence, nothing trading there now": 78
+ },
+ "land_share_observed_vs_model": {
+  "observed_citywide": {
+   "closure_rate_land_sites": 0.126,
+   "closure_rate_other_sites": 0.051,
+   "land_share_of_closures": 0.148,
+   "range_90pct": [
+    0.07,
+    0.232
+   ]
+  },
+  "observed_tourist_zone": {
+   "closure_rate_land_sites": 0.138,
+   "closure_rate_other_sites": 0.082,
+   "land_share_of_closures": 0.135,
+   "range_90pct": [
+    0.0,
+    0.28
+   ]
+  },
+  "observed_elsewhere": {
+   "closure_rate_land_sites": 0.111,
+   "closure_rate_other_sites": 0.041,
+   "land_share_of_closures": 0.115,
+   "range_90pct": [
+    0.024,
+    0.21
+   ]
+  },
+  "model_citywide_mean_2020_2025": 0.14,
+  "model_tourist_core_mean_2020_2025": 0.243,
+  "note": "Google's closures are undated, so they are compared with the model's average over 2020-2025."
+ },
+ "kind_of_evidence_on_closed_sites": {
+  "rezoned": 20,
+  "applications": 5,
+  "permits": 3
+ },
+ "closed_sites": [
+  {
+   "name": "Surfside Inn",
+   "address": "3665 MACKLEM ST",
+   "closed": true,
+   "zone": "R5C",
+   "tourist_zone": false,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [
+     "2022 Demolition",
+     "2022 Demolition"
+    ],
+    "rezoned": [
+     2026
+    ],
+    "applications": [
+     "AM-2025-020"
+    ],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Downtown Goodies",
+   "address": "4299 QUEEN ST",
+   "closed": true,
+   "zone": "CB",
+   "tourist_zone": false,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [
+     "AM-2025-001",
+     "2026-029",
+     "Amendment No. 1",
+     "AM-2026-010",
+     "2026-004 & 2026-005",
+     "Official Plan Amendment. No. 195",
+     "AM-2026-012"
+    ],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Falls Auto Body",
+   "address": "4414 BRIDGE ST",
+   "closed": true,
+   "zone": "CB5",
+   "tourist_zone": false,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2021
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Henri'S Motel",
+   "address": "4671 RIVER RD",
+   "closed": true,
+   "zone": "CB2",
+   "tourist_zone": false,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2021
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Cavalier Men'S Hairstyling",
+   "address": "4698 BUCKLEY AV",
+   "closed": true,
+   "zone": "CB2",
+   "tourist_zone": false,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2021
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Admiral Inn",
+   "address": "5320 FERRY ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Thai Express",
+   "address": "5320 FERRY ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Pay Less Souvenirs",
+   "address": "5380 FERRY ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "The America'S Hospitality Inn",
+   "address": "7070 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [
+     "AM-2026-005"
+    ],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "displaced: land evidence, nothing trading there now"
+  },
+  {
+   "name": "Tango Boutique",
+   "address": "3770 MONTROSE RD",
+   "closed": true,
+   "zone": "SC",
+   "tourist_zone": false,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [
+     "2022 Demolition",
+     "2022 Demolition"
+    ],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "CASA D'PIZZA",
+    "CASWELL'S FINE MENSWEAR",
+    "DOLLARAMA"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Subtle Images Medical Esthetics",
+   "address": "3770 MONTROSE RD",
+   "closed": true,
+   "zone": "SC",
+   "tourist_zone": false,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [
+     "2022 Demolition",
+     "2022 Demolition"
+    ],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "CASA D'PIZZA",
+    "CASWELL'S FINE MENSWEAR",
+    "DOLLARAMA"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Chili Roots",
+   "address": "3777 PORTAGE RD",
+   "closed": true,
+   "zone": "R5F-1307",
+   "tourist_zone": false,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2025
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "WELLNESS MASAGES"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Don Wong Burritos & Tacos",
+   "address": "4025 DORCHESTER RD",
+   "closed": true,
+   "zone": "NC",
+   "tourist_zone": false,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "7-ELEVEN",
+    "7-ELEVEN CANADA INC. (OPERATING AS 7-ELEVEN)",
+    "BEAUTY BY TARA NIAGARA"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Afghan Kabob",
+   "address": "5284 FERRY ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2024
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "2858078 ONTARIO INC. O/A NIAGARA'S BEST INN",
+    "5284 FERRY ST.",
+    "DELHI JUNCTION"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Delhi Junction",
+   "address": "5284 FERRY ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2024
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "2858078 ONTARIO INC. O/A NIAGARA'S BEST INN",
+    "5284 FERRY ST.",
+    "NIAGARA'S BEST INN"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Cheetal Indian Cuisine",
+   "address": "5951 CLARK AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1293800 ONTARIO INC.",
+    "16816274 CANADA INC. O/A KALAVARA BY THE FALLS",
+    "EMPRESS INN & SUITES"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Moksha Indian Bistro",
+   "address": "5993 STANLEY AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "LA RAMONA | CANTINA MEXICANA"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "The Universal Inn And Suites",
+   "address": "6000 STANLEY AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "2676900 ONTARIO LTD",
+    "FALLS LODGE & SUITES"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Brother'S Tiffin And Restaurant",
+   "address": "6179 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [
+     "AM-2023-032"
+    ],
+    "court": false
+   },
+   "trading_now": [
+    "THE HIGHLANDER INN"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Rodeway Inn Fallsview",
+   "address": "6663 STANLEY AV",
+   "closed": true,
+   "zone": "TC-H",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2019,
+     2022
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "ZAPPI'S PIZZA & PASTA"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Embassy Suites By Hilton Niagara Falls Fallsview",
+   "address": "6700 FALLSVIEW BV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2022
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "HYATT REGENCY NIAGARA FALLS FALLSVIEW",
+    "STARBUCK'S",
+    "STARBUCKS COFFEE COMPANY"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Days Inn By Wyndham Niagara Falls Lundys Lane",
+   "address": "7280 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2022
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "NIAGARA FALLS INN NEAR THE FALLS"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Westlodge Inn & Suites",
+   "address": "7701 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2025
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "NIAGARA EXECUTIVE SUITES"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Travelodge By Wyndham Niagara Falls Lundy'S Lane",
+   "address": "7737 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2025
+    ],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "THE TERRACE"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "Avenue Inn",
+   "address": "7800 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": true,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [
+     2026
+    ],
+    "applications": [
+     "AM-2025-024",
+     "AM-2025-024"
+    ],
+    "court": false
+   },
+   "trading_now": [
+    "ADDA KITCHEN",
+    "ADDA SPORTS BAR"
+   ],
+   "site": "land evidence, but another business trades there now"
+  },
+  {
+   "name": "People'S Variety",
+   "address": "3566 PORTAGE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Stamford Convenience",
+   "address": "3600 PORTAGE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Crossfit Queenston Heights",
+   "address": "4478 MONTROSE RD",
+   "closed": true,
+   "zone": "LI",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Usmania Grill",
+   "address": "4740 VALLEY WY",
+   "closed": true,
+   "zone": "CB2",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Kk Lash Advanced Artistry And Aesthetics",
+   "address": "4911 VICTORIA AV",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "River Road Manor",
+   "address": "5007 RIVER RD",
+   "closed": true,
+   "zone": "R2",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Icon Nightlife By Sparks",
+   "address": "5019 CENTRE ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Rock Legends Wax Museum",
+   "address": "5020 CENTRE ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Us Tea Bubble Tea Shop",
+   "address": "5024 CENTRE ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Only Beautiful Nails And Eyelashs",
+   "address": "5066 VICTORIA AV",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Sandstone Grillhouse",
+   "address": "5467 VICTORIA AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Hologram Zoo Niagara",
+   "address": "5530 VICTORIA AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Fallsway Automotive & Industrial Supply Ltd",
+   "address": "5583 DESSON AV",
+   "closed": true,
+   "zone": "DTC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Niagara'S Sweet And Spicy, Trinidad & Caribbean Restaurant",
+   "address": "5703 FERRY ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Cippy'S Place",
+   "address": "5784 STANLEY AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Maple Leaf Tavern",
+   "address": "5831 FERRY ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Demol'S Tire Sales & Service",
+   "address": "5844 TEMPERANCE AV",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Penny'S Hairstyling",
+   "address": "6091 MAIN ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Nova Tile & Carpet",
+   "address": "6102 PERKINS ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Care Partners",
+   "address": "6117 BIAMONTE PY",
+   "closed": true,
+   "zone": "I",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Lube-King",
+   "address": "6644 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Gale'S",
+   "address": "6644 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Electronic Depot",
+   "address": "6710 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Modern Crane",
+   "address": "6750 MONTROSE RD",
+   "closed": true,
+   "zone": "LI",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Johnny Rocco'S Italian Grill",
+   "address": "6889 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Dragon Mountain",
+   "address": "7657 PORTAGE RD",
+   "closed": true,
+   "zone": "OS",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Alpine Motel",
+   "address": "7742 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Gibbos Carribean Cuisine",
+   "address": "7891 PORTAGE RD",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Oaklands Golf Course",
+   "address": "8970 STANLEY AV",
+   "closed": true,
+   "zone": "IW",
+   "tourist_zone": false,
+   "land": false,
+   "relet": false,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [],
+   "site": "no evidence either way"
+  },
+  {
+   "name": "Lee'S Restaurant & Tavern",
+   "address": "3521 PORTAGE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "HUMMINGBIRD COFFEE CO.",
+    "KINETIX PHYSIOTHERAPY & WELLNESS",
+    "KOFFEE KORNER NIAGARA FALLS"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Kfc",
+   "address": "3567 PORTAGE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "NORCINI & CO. BUTCHERY & DELI"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Vita Health Foods",
+   "address": "3714 PORTAGE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BULK BARN",
+    "EYEWEAR STUDIO -EYE DOCTOR NIAGARA FALLS",
+    "FIRST CHOICE HAIR"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Jasmine Chinese Cuisine",
+   "address": "3930 MONTROSE RD",
+   "closed": true,
+   "zone": "SC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BOZICEVIC NICK DR",
+    "HARVEY'S",
+    "HARVEY'S RESTAURANT"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Niagara Indian Bistro",
+   "address": "4400 QUEEN ST",
+   "closed": true,
+   "zone": "CB",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1001606641 ONTARIO INC. O/A DESI ADDA"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Big Bee Convenience & Food Mart",
+   "address": "4497 DRUMMOND RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "REN'S ASIAN RESTAURANT"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "The Source",
+   "address": "4725 DORCHESTER RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BIG BEE CONVENIENCE & FOODMART",
+    "BOSTON PIZZA",
+    "EXPEDIA CRUISES"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Gnc - General Nutrition Centres",
+   "address": "4725 DORCHESTER RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BIG BEE CONVENIENCE & FOODMART",
+    "BOSTON PIZZA",
+    "EXPEDIA CRUISES"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Coco Fresh Tea & Juice",
+   "address": "4955 CLIFTON HL",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "APPLEBEE'S GRILL + BAR",
+    "BENIHANA NIAGARA FALLS",
+    "IHOP"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Rumours Night Club",
+   "address": "4960 CLIFTON HL",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "CARNIVAL CHAOS",
+    "CLIFTON HILL NIAGARA FALLS ATTRACTIONS",
+    "CLIFTON HILL NIAGARA FALLS BIA"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Fusion Wrap",
+   "address": "4967 CLIFTON HL",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BEAVERTAILS- QUEUES DE CASTOR (NIAGARA FALLS)",
+    "BURGER KING",
+    "CHATIME"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Spicy Olive Bar And Grille",
+   "address": "5026 CENTRE ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "INDIAN SPICE ROUTE | INDIAN & HAKKA CHINESE CUISINE"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Pizza Pizza",
+   "address": "5200 ROBINSON ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1837759 ONTARIO INC.",
+    "4D THEATRE",
+    "DAIRY QUEEN"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "1837759 Ontario Inc",
+   "address": "5200 ROBINSON ST",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "4D THEATRE",
+    "DAIRY QUEEN",
+    "ORANGE JULIUS"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Turnpike 420 Pub & Eatery",
+   "address": "5274 VICTORIA AV",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "17619383 CANADA LIMITED O/A ADDA STRIKER SPORTS BAR"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Chubbies Jerk House-Jamaican Caribbean Dine In Cuisine Restaurant Online Food, Best Oxtail, Stewed Chicken, Pork, Escovitch",
+   "address": "5442 VICTORIA AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "MOMO2GO NIAGARA"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Kothu Labs Niagara",
+   "address": "5448 VICTORIA AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1001004827 ONTARIO INC. O/A MOMO 2 GO"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Virsa Fine Indian Cuisine",
+   "address": "5677 VICTORIA AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "THE FALLS A FAMILY LODGE"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Mounted Police Trading Post",
+   "address": "5685 FALLS AV",
+   "closed": true,
+   "zone": "BYLAW 5335",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "ALWAYS REFRESHING SODA SHOP",
+    "BROCK STARBUCKS",
+    "CANADIAN NIAGARA HOTELS INC"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Vip Korean Restaurant",
+   "address": "5703 FERRY ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "NIAGARA SWEET & SPICY RESTAURANT"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Koutouki Greek Cuisine",
+   "address": "5745 FERRY ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "KAASHI RESTAURANT INC."
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "The Regal Diner",
+   "address": "5924 MAIN ST",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "KANTAHARI SOUTH INDIAN RESTAURANT"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Min E Mart",
+   "address": "5930 VICTORIA AV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "CASABLANCA HALAL RESTAURANT & PATIO",
+    "DESI ROAD - NIAGARA FALLS"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Spa Lash Beauty Bar",
+   "address": "6080 MCLEOD RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "ALLEMARA HAIR CO. UNIT 6, SUITE 3 -  REF FILE #: LHA1008",
+    "ANGEL NAILS STUDIO - 6080 MCLEOD RD UNIT 6, SUITE 2",
+    "BELLE HAIR"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Milano'S Family Hair Salon",
+   "address": "6161 THOROLD STONE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1788741 ONTARIO INC O/A COMMISSO'S FRESH FOODS",
+    "COMMISSO'S FRESH FOODS",
+    "DOLLAR TREE"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Fiction Addiction Books & Games",
+   "address": "6161 THOROLD STONE RD",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1788741 ONTARIO INC O/A COMMISSO'S FRESH FOODS",
+    "COMMISSO'S FRESH FOODS",
+    "DOLLAR TREE"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Sunrise Inn",
+   "address": "6267 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "PERSEPOLIS INN"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Tim Hortons",
+   "address": "6345 NIAGARA RIVER PY",
+   "closed": true,
+   "zone": "OS",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "FLORAL GARDEN",
+    "ILLUMINATION TOWER",
+    "NIAGARA PARKS COMMISSION"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Grand Buffet",
+   "address": "6380 FALLSVIEW BV",
+   "closed": true,
+   "zone": "OS",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "18196702 CANADA CORPORATION O/A INS FALLSVIEW - UNIT 260",
+    "1899130 ONTARIO INC O/A HAZUKIDO",
+    "21 CLUB ( NIAGARA FALLSVIEW CASINO RESORT)"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Reds Kitchen + Wine Bar",
+   "address": "6380 FALLSVIEW BV",
+   "closed": true,
+   "zone": "OS",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "18196702 CANADA CORPORATION O/A INS FALLSVIEW - UNIT 260",
+    "1899130 ONTARIO INC O/A HAZUKIDO",
+    "21 CLUB ( NIAGARA FALLSVIEW CASINO RESORT)"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "East Side Mario'S Niagara Falls",
+   "address": "6455 FALLSVIEW BV",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1584537 ONTARIO LIMITED O/A THE KEG",
+    "NIAGARA FALLS FUN ZONE",
+    "NIAGARA FALLS FUN ZONE - FALLSVIEW LOCATION"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Afghan Horsemen Kabob",
+   "address": "6530 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "THE FRY"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Niagara'S Fury",
+   "address": "6650 NIAGARA RIVER PY",
+   "closed": true,
+   "zone": "OS",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "JOURNEY BEHIND THE FALLS",
+    "NIAGARA ZIPLINE STARBUCKS #86625",
+    "TABLE ROCK BISTRO + WINE BAR"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Palms Shawarma & Mediterranean Cafe",
+   "address": "6734 LUNDY'S LN",
+   "closed": true,
+   "zone": "GC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "PATEL GROCERS",
+    "PATEL GROCERS & CONVENIENCE MART INC.",
+    "POPEYE'S CHICKEN & BISCUITS"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Ardene",
+   "address": "7190 MORRISON ST",
+   "closed": true,
+   "zone": "SC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "AL'S HOT ROD BBQ",
+    "CANADIAN TIRE",
+    "DOLLARAMA"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Factory Direct",
+   "address": "7190 MORRISON ST",
+   "closed": true,
+   "zone": "SC",
+   "tourist_zone": false,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "AL'S HOT ROD BBQ",
+    "CANADIAN TIRE",
+    "DOLLARAMA"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Alia N Tan Jay",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BUDS 4 LESS CANNABIS OUTLET NIAGARA FALLS",
+    "CANADA ONE",
+    "CARTER'S OSHKOSH"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Dynamite",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BUDS 4 LESS CANNABIS OUTLET NIAGARA FALLS",
+    "CANADA ONE",
+    "CARTER'S OSHKOSH"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Garage",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BUDS 4 LESS CANNABIS OUTLET NIAGARA FALLS",
+    "CANADA ONE",
+    "CARTER'S OSHKOSH"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Le Château Entrepôt | Outlet | Clearance Clothing",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "CANADA ONE",
+    "CARTER'S OSHKOSH",
+    "COUTURE PARFUMS"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Ryn'S Furniture",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BUDS 4 LESS CANNABIS OUTLET NIAGARA FALLS",
+    "CANADA ONE",
+    "CARTER'S OSHKOSH"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Stokes",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BUDS 4 LESS CANNABIS OUTLET NIAGARA FALLS",
+    "CANADA ONE",
+    "CARTER'S OSHKOSH"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Adidas Outlet Store Niagara Falls, Canada One Factory Outlets",
+   "address": "7500 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "CANADA ONE",
+    "CARTER'S OSHKOSH",
+    "COUTURE PARFUMS"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Don'S Convenience Store",
+   "address": "7572 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BOMBAY MART"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Advantage Inn",
+   "address": "7797 LUNDY'S LN",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "BADAZZCUT"
+   ],
+   "site": "re-let: another business trades there now"
+  },
+  {
+   "name": "Simon'S Roadhouse Bar And Wings",
+   "address": "7990 PORTAGE RD",
+   "closed": true,
+   "zone": "TC",
+   "tourist_zone": true,
+   "land": false,
+   "relet": true,
+   "evidence": {
+    "permits": [],
+    "rezoned": [],
+    "applications": [],
+    "court": false
+   },
+   "trading_now": [
+    "1001550974 ONTARIO CORPORATION O/A MASIL NIAGARA",
+    "MASIL NIAGARA"
+   ],
+   "site": "re-let: another business trades there now"
+  }
+ ]
+}
