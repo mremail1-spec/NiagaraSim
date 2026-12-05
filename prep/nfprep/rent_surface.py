@@ -103,4 +103,4 @@ def for_web() -> dict:
     return {"lat": [round(float(x), 6) for x in rs.lat], "lon": [round(float(x), 6) for x in rs.lon],
             "psf": [round(float(x), 2) for x in rs.v], "median_psf": rs.median, "radius_km": RADIUS_KM,
             "prior_listings": PRIOR_LISTINGS,
-            "source": "Retail and office asking rents (lease listings) and rents tenants pay (businesses and buildings for sale), Niagara Falls, November 2026"}
+            "source": "Retail and office asking rents (lease listings) and rents tenants pay (businesses and buildings for sale), Niagara Falls, November-December 2026"}
