@@ -12,7 +12,8 @@ Kept, with their licences in ATTRIBUTION.md: OpenStreetMap, City of Niagara Fall
 NRCan lidar, Mapillary and KartaView photos (CC BY-SA 4.0), the owner's own photos and the model's own numbers.
 
 Usage (from the repository root): python3 prep/scripts/export_public_site.py
-Writes dist/niagara-public/ and dist/niagara-public.zip.
+Writes dist/niagara-public/ and dist/niagara-public.zip, and the private overlay (the original versions of every
+file the public build changes or leaves out) as dist/niagara-private-overlay.zip, for private copies only.
 """
 import csv
 import json
@@ -124,8 +125,49 @@ def main() -> None:
     (OUT / "ATTRIBUTION.md").write_text(ATTRIBUTION)
     (OUT / "README.md").write_text(README)
     zip_path = shutil.make_archive(str(OUT), "zip", OUT.parent, OUT.name)
+    private_overlay()
     print(f"Google-only businesses renamed: {len(google_only)} (tile entries {n_names}); road pieces re-timed: {changed}; "
           f"street speeds removed: {n_rs} in {n_tiles} tiles\n{zip_path} {Path(zip_path).stat().st_size / 1e6:.0f} MB")
+
+
+PRIVATE = ROOT / "dist" / "niagara-private-overlay"
+
+
+def private_overlay() -> None:
+    """Every file the public build changed or left out, as it is in the private build. Unzipped over the public
+    folder it gives the full game back. Never to be put on a public server."""
+    if PRIVATE.exists():
+        shutil.rmtree(PRIVATE)
+    n = 0
+    for f in WEB.rglob("*"):
+        if not f.is_file():
+            continue
+        rel = f.relative_to(WEB)
+        pub = OUT / rel
+        if pub.exists() and pub.read_bytes() == f.read_bytes():
+            continue
+        dst = PRIVATE / OUT.name / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(f, dst)
+        n += 1
+    (PRIVATE / OUT.name / "PRIVATE_README.md").write_text(PRIVATE_README)
+    z = shutil.make_archive(str(PRIVATE), "zip", PRIVATE, OUT.name)
+    print(f"private overlay: {n} files\n{z} {Path(z).stat().st_size / 1e6:.0f} MB")
+
+
+PRIVATE_README = """# Private overlay: NOT for a public server
+
+These are the files of the private build that the public build changes or leaves out:
+- city.json: the 37 businesses known only from Google's listings, with their names and positions; road minutes
+  using TomTom's measured street speeds.
+- storefronts.json: Google ratings, reviews and listing status.
+- world/tiles/*.json and world/index.json: TomTom's measured street speeds on the 3D city's roads;
+  world/world.json (older whole-city file).
+- tally/ and capture/: the street counter and wall capture pages (they need claude.ai's storage).
+
+Google and TomTom data may not be republished. Use this only on a private copy: unzip it over the public folder
+(niagara-public/) and it becomes the full private game.
+"""
 
 
 ATTRIBUTION = """# Data and licences
