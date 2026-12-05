@@ -125,7 +125,8 @@ button.primary { background: var(--sign); border-color: #fff; color: #fff; }
       <dt>P</dt><dd>Send photos of the building in front of you, for its 3D model</dd>
     </dl>
     <p>On a phone: the left circle walks, drag anywhere else to look.</p>
-    <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><button class="primary" id="btnStart">Start walking</button></div>
+    <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><button class="primary" id="btnStart">Start walking</button><button class="primary" id="btnVR" hidden>Enter VR</button></div>
+    <p id="vrHelp" style="font-size:13px;opacity:.85">In a VR headset's browser (Meta Quest Browser): Enter VR, then left thumbstick walks where you look, right thumbstick turns, a trigger held runs; the building card is on your left wrist.</p>
   </div>
 </div>
 
@@ -166,6 +167,7 @@ import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { SMAAPass } from "three/addons/postprocessing/SMAAPass.js";
+import { XRControllerModelFactory } from "three/addons/webxr/XRControllerModelFactory.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
 import { N8AOPass } from "n8ao";
 
@@ -2344,10 +2346,129 @@ if (FX) composer.addPass(bloom);
 composer.addPass(new OutputPass());
 const smaa = new SMAAPass(1, 1); if (FX) composer.addPass(smaa);
 function resize() {
+  if (renderer.xr.isPresenting) return;            // the headset sets its own size
   renderer.setSize(innerWidth, innerHeight, false); composer.setPixelRatio(renderer.getPixelRatio()); composer.setSize(innerWidth, innerHeight);
   camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
 }
 addEventListener("resize", resize); resize();
+
+// ---------------------------------------------------------------- VR (WebXR: Meta Quest Browser and other headset browsers)
+// In a headset you stand in the city at its real size. Left thumbstick walks where you look, right thumbstick turns
+// in 30-degree steps, either trigger held runs. The card of the building you face is on your left wrist.
+renderer.xr.enabled = true;
+renderer.xr.setReferenceSpaceType("local-floor");
+const rig = new THREE.Group(); rig.name = "vr-rig"; scene.add(rig); rig.add(camera);
+const vr = { on: false, yaw: 0, turnHeld: false, panel: null, panelCtx: null, panelTex: null, panelKey: "", panelT: 0, hands: [] };
+{
+  const factory = new XRControllerModelFactory();
+  for (let i = 0; i < 2; i++) {
+    const grip = renderer.xr.getControllerGrip(i);
+    grip.add(factory.createControllerModel(grip));
+    rig.add(grip);
+    const ctl = renderer.xr.getController(i); rig.add(ctl);
+    grip.addEventListener("connected", (e) => { grip.userData.hand = e.data.handedness; if (e.data.handedness === "left" && vr.panel) grip.add(vr.panel); });
+    vr.hands.push(grip);
+  }
+  // the wrist panel: the building card drawn on a canvas
+  const cv = document.createElement("canvas"); cv.width = 768; cv.height = 640;
+  vr.panelCtx = cv.getContext("2d"); vr.panelTex = new THREE.CanvasTexture(cv); vr.panelTex.colorSpace = THREE.SRGBColorSpace;
+  vr.panel = new THREE.Mesh(new THREE.PlaneGeometry(0.30, 0.25), new THREE.MeshBasicMaterial({ map: vr.panelTex, transparent: true, toneMapped: false, fog: false }));
+  vr.panel.position.set(0.02, 0.10, -0.06); vr.panel.rotation.set(-0.9, 0, 0);
+}
+function drawVRPanel() {
+  const c = vr.panelCtx, W = 768, Hh = 640;
+  const lines = [];
+  lines.push(["street", $("street").textContent || ""]);
+  const card = $("card");
+  if (card && !card.hidden) {
+    const h = card.querySelector("h2"); if (h) lines.push(["title", h.textContent]);
+    for (const li of card.querySelectorAll("li")) { lines.push(["name", li.querySelector(".n")?.textContent || ""]); lines.push(["meta", (li.querySelector(".k")?.innerText || "").replace(/\n/g, " · ")]); }
+    if (!card.querySelector("li")) lines.push(["meta", "No business listed here."]);
+  } else lines.push(["meta", "Walk up to a building to see its businesses."]);
+  const key = lines.map((l) => l[1]).join("|"); if (key === vr.panelKey) return; vr.panelKey = key;
+  c.clearRect(0, 0, W, Hh); c.fillStyle = "rgba(20,24,28,0.86)"; c.beginPath(); c.roundRect(0, 0, W, Hh, 28); c.fill();
+  let y = 54; const pad = 30;
+  const font = { street: "600 30px sans-serif", title: "700 40px sans-serif", name: "600 30px sans-serif", meta: "26px sans-serif" };
+  const col = { street: "#9fc3dc", title: "#ffffff", name: "#ffffff", meta: "#c9d2d9" };
+  for (const [kind, text] of lines) {
+    c.font = font[kind]; c.fillStyle = col[kind];
+    const words = String(text).split(" "); let line = "";
+    for (const w of words) {
+      const t = line ? line + " " + w : w;
+      if (c.measureText(t).width > W - 2 * pad && line) { c.fillText(line, pad, y); y += kind === "title" ? 46 : 34; line = w; } else line = t;
+      if (y > Hh - 20) break;
+    }
+    if (line && y <= Hh - 20) { c.fillText(line, pad, y); y += kind === "title" ? 52 : kind === "meta" ? 42 : 36; }
+    if (y > Hh - 20) break;
+  }
+  vr.panelTex.needsUpdate = true;
+}
+function stepVR(dt) {
+  const session = renderer.xr.getSession(); if (!session) return;
+  let mx = 0, my = 0, turn = 0, run = false;
+  for (const src of session.inputSources) {
+    const gp = src.gamepad; if (!gp) continue;
+    const ax = gp.axes.length >= 4 ? [gp.axes[2], gp.axes[3]] : [gp.axes[0] || 0, gp.axes[1] || 0];
+    if (src.handedness === "left") { mx = ax[0]; my = ax[1]; }
+    else if (src.handedness === "right") turn = ax[0];
+    if (gp.buttons[0]?.pressed) run = true;
+  }
+  // snap turn about the head, so the view does not slide
+  if (Math.abs(turn) > 0.7 && !vr.turnHeld) {
+    vr.turnHeld = true;
+    const head = new THREE.Vector3(); camera.getWorldPosition(head);
+    const a = -Math.sign(turn) * Math.PI / 6;
+    vr.yaw += a;
+    const dx = head.x - rig.position.x, dz = head.z - rig.position.z;
+    const c = Math.cos(a), s = Math.sin(a);
+    rig.position.x = head.x - (dx * c + dz * s); rig.position.z = head.z - (-dx * s + dz * c);
+    player.x = rig.position.x; player.z = rig.position.z;
+  } else if (Math.abs(turn) < 0.3) vr.turnHeld = false;
+  // walk where the head looks (level), at walking or running pace; same walls and cliffs as on foot
+  const mag = Math.min(1, Math.hypot(mx, my));
+  if (mag > 0.15) {
+    const q = new THREE.Quaternion(); camera.getWorldQuaternion(q);
+    const f = new THREE.Vector3(0, 0, -1).applyQuaternion(q); f.y = 0; f.normalize();
+    const r = new THREE.Vector3(-f.z, 0, f.x);
+    const sp = (run ? 8 : 3.6) * mag;
+    const dx = (f.x * -my + r.x * mx) / mag * sp * dt, dz = (f.z * -my + r.z * mx) / mag * sp * dt;
+    const [nx2, nz2] = collide(player.x + dx, player.z + dz, 0.38);
+    if (groundAt(nx2, nz2) - groundAt(player.x, player.z) < 1.0) { player.x = nx2; player.z = nz2; }
+    player.heading = Math.atan2(f.x, f.z);
+  }
+  rig.position.set(player.x, groundAt(player.x, player.z), player.z);
+  rig.rotation.y = vr.yaw;
+  sun.position.set(player.x + SUN_DIR.x * 300, rig.position.y + SUN_DIR.y * 300, player.z + SUN_DIR.z * 300); sun.target.position.set(player.x, rig.position.y, player.z);
+}
+renderer.xr.addEventListener("sessionstart", () => {
+  vr.on = true; vr.yaw = cam.yaw + Math.PI; vr.panelKey = "";
+  if (player.car) { player.car = null; $("speed").hidden = true; }
+  player.mesh.visible = false; renderer.shadowMap.enabled = false;
+  camera.near = 0.08; camera.updateProjectionMatrix();     // controllers held close stay visible
+  $("help").hidden = true; document.exitPointerLock?.();
+  rig.position.set(player.x, groundAt(player.x, player.z), player.z); rig.rotation.y = vr.yaw;
+});
+renderer.xr.addEventListener("sessionend", () => {
+  vr.on = false; player.mesh.visible = true; renderer.shadowMap.enabled = true;
+  camera.near = 0.3; camera.updateProjectionMatrix();
+  rig.position.set(0, 0, 0); rig.rotation.set(0, 0, 0); camera.position.set(0, 0, 0); camera.quaternion.identity();
+  cam.yaw = vr.yaw - Math.PI; resize();
+});
+async function setupVRButton() {
+  const btn = $("btnVR"); if (!btn) return;
+  let ok = false;
+  try { ok = !!(navigator.xr && await navigator.xr.isSessionSupported("immersive-vr")); } catch { ok = false; }
+  if (!ok) { btn.hidden = true; return; }
+  btn.hidden = false;
+  btn.onclick = async () => {
+    if (renderer.xr.isPresenting) { renderer.xr.getSession()?.end(); return; }
+    try {
+      const session = await navigator.xr.requestSession("immersive-vr", { optionalFeatures: ["local-floor", "bounded-floor", "hand-tracking"] });
+      renderer.xr.setFoveation?.(1);
+      await renderer.xr.setSession(session);
+    } catch (e) { flash("VR could not start here (" + (e.message || e.name) + "). Open this page directly in the headset's browser."); }
+  };
+}
 
 async function boot() {
   const bar = $("loadbar");
@@ -2386,20 +2507,21 @@ async function boot() {
   let last = performance.now(), hudT = 0, spawnT = 0;
   function frame(now) {
     const ms = now - last, dt = Math.min(0.05, ms / 1000); last = now;
-    adaptResolution(ms, now);
+    if (!vr.on) adaptResolution(ms, now);
     U.time.value = now / 1000; U.player.value.set(player.x, 0, player.z); stepMist(now / 1000);
     sky.position.set(camera.position.x, 0, camera.position.z);
-    if ($("photo").hidden && $("bigmap").hidden) { stepPlayer(dt); }
-    stepCars(dt); stepPeds(dt); stepCamera();
+    if (vr.on) stepVR(dt);
+    else if ($("photo").hidden && $("bigmap").hidden) { stepPlayer(dt); }
+    stepCars(dt); stepPeds(dt); if (!vr.on) stepCamera();
     updateChunks(player.x, player.z, 1);
     if (Math.hypot(player.x - nearby.at[0], player.z - nearby.at[1]) > 80) refreshNearby(player.x, player.z);
     if (now - spawnT > 150) { spawnT = now; if (cars.length - (player.car ? 1 : 0) < nearby.carTarget) spawnCar(); if (peds.length < nearby.pedTarget) spawnPed(); }
-    if (now - hudT > 250) { hudT = now; if (now > flashT) updateHUD(); drawMini(); }
-    updateLabels();
-    composer.render();
-    requestAnimationFrame(frame);
+    if (now - hudT > 250) { hudT = now; if (now > flashT) updateHUD(); drawMini(); if (vr.on) drawVRPanel(); }
+    if (vr.on) renderer.render(scene, camera);        // screen effects (bloom, ambient occlusion) do not run in a headset
+    else { updateLabels(); composer.render(); }
   }
-  requestAnimationFrame(frame);
+  renderer.setAnimationLoop(frame);
+  setupVRButton();
 }
 boot().catch((e) => {
   console.error(e);
